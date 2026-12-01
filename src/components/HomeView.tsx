@@ -2,12 +2,12 @@
 
 import React, { useMemo, useState } from "react";
 import { motion } from "motion/react";
-import { Map, GraduationCap } from "lucide-react";
+import { Map, GraduationCap, KeyRound, BookOpen, Compass } from "lucide-react";
 import { Hero } from "./Hero";
 import AreaExplorer, { type CountyItem } from "./AreaExplorer";
 import InstitutionExplorer, { type InstitutionItem } from "./InstitutionExplorer";
 import ApiDocs from "./ApiDocs";
-import type { ApiVersion } from "@/lib/config";
+import { AREAS_API_KEY, INSTITUTIONS_API_KEY, type ApiVersion } from "@/lib/config";
 import areasJson from "../../public/data/areas.json";
 import coordinatesJson from "../../public/data/coordinates.json";
 import institutionsJson from "../../public/data/institutions.json";
@@ -103,9 +103,63 @@ export function HomeView({
     <div className="flex-1 flex flex-col">
       <Hero />
 
-      <main id="explorer" className="max-w-6xl w-full mx-auto px-4 py-6 space-y-8">
-        <section className="space-y-3">
-          <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="max-w-7xl w-full mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        {/* Desktop Sidebar */}
+        <aside className="hidden lg:block lg:col-span-3 sticky top-20 space-y-4">
+          <div className="p-3.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] space-y-1">
+            <div className="px-2 pb-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">
+              Navigation
+            </div>
+            <a
+              href="#explorer"
+              onClick={() => setActiveTab("areas")}
+              className="flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] transition-colors"
+            >
+              <Compass className="w-4 h-4 text-[#BB0000]" />
+              <span>Explore Areas</span>
+            </a>
+            <a
+              href="#explorer"
+              onClick={() => setActiveTab("institutions")}
+              className="flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] transition-colors"
+            >
+              <GraduationCap className="w-4 h-4 text-[#006600]" />
+              <span>Institutions</span>
+            </a>
+            <a
+              href="#api-docs"
+              className="flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] transition-colors"
+            >
+              <BookOpen className="w-4 h-4 text-[var(--text-secondary)]" />
+              <span>API & Filters</span>
+            </a>
+          </div>
+
+          <div className="p-3.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] space-y-3">
+            <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[var(--text-muted)]">
+              <KeyRound className="w-3.5 h-3.5 text-[#006600]" />
+              <span>Public Keys</span>
+            </div>
+            <div className="space-y-2 text-xs">
+              <div>
+                <div className="font-medium text-[var(--text-secondary)]">Areas Key</div>
+                <div className="mt-0.5 px-2 py-1 rounded bg-[var(--bg-subtle)] font-mono text-[var(--text-primary)] break-all">
+                  {AREAS_API_KEY}
+                </div>
+              </div>
+              <div>
+                <div className="font-medium text-[var(--text-secondary)]">Institutions Key</div>
+                <div className="mt-0.5 px-2 py-1 rounded bg-[var(--bg-subtle)] font-mono text-[var(--text-primary)] break-all">
+                  {INSTITUTIONS_API_KEY}
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        {/* Main Content */}
+        <main id="explorer" className="lg:col-span-9 w-full space-y-8 min-w-0">
+          <section className="space-y-3">
             <div className="inline-flex p-1 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-subtle)]">
               <button
                 type="button"
@@ -143,26 +197,20 @@ export function HomeView({
                   />
                 )}
                 <GraduationCap className="w-4 h-4 relative z-10 text-[#006600]" />
-                <span className="relative z-10">Explore Institutions</span>
+                <span className="relative z-10">Institutions</span>
               </button>
             </div>
 
-            <div className="text-xs text-[var(--text-muted)]">
-              {activeTab === "areas"
-                ? "Pick a county from the dropdown, choose a constituency, and click a ward to inspect on the map."
-                : "Filter accredited universities, colleges, and TVETs."}
-            </div>
-          </div>
+            {activeTab === "areas" ? (
+              <AreaExplorer counties={counties} version={version} />
+            ) : (
+              <InstitutionExplorer institutions={institutions} />
+            )}
+          </section>
 
-          {activeTab === "areas" ? (
-            <AreaExplorer counties={counties} version={version} />
-          ) : (
-            <InstitutionExplorer institutions={institutions} />
-          )}
-        </section>
-
-        <ApiDocs version={version} />
-      </main>
+          <ApiDocs version={version} dataset={activeTab} />
+        </main>
+      </div>
     </div>
   );
 }

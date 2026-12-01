@@ -2,17 +2,9 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import {
-  ChevronDown,
-  MapPin,
-  Copy,
-  Check,
-  Building2,
-  Layers,
-  Navigation,
-} from "lucide-react";
+import { ChevronDown, MapPin, Copy, Check, Navigation } from "lucide-react";
 import { MapView } from "./MapView";
-import type { ApiVersion } from "@/lib/config";
+import { AREAS_API_KEY, type ApiVersion } from "@/lib/config";
 
 export interface WardItem {
   name: string;
@@ -58,8 +50,7 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
 
   useEffect(() => {
     if (constituencies.length > 0) {
-      const exists = constituencies.some((c) => c.name === selectedConstituencyName);
-      if (!exists) {
+      if (!constituencies.some((c) => c.name === selectedConstituencyName)) {
         setSelectedConstituencyName(constituencies[0].name);
       }
     } else {
@@ -86,8 +77,7 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
 
   useEffect(() => {
     if (wards.length > 0) {
-      const exists = wards.some((w) => w.name === selectedWardName);
-      if (!exists) {
+      if (!wards.some((w) => w.name === selectedWardName)) {
         setSelectedWardName(wards[0].name);
       }
     } else {
@@ -100,7 +90,6 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
     [wards, selectedWardName]
   );
 
-  // Best available coordinates for map: Ward -> Constituency -> County
   const activeCoords = useMemo(() => {
     if (activeWard?.lat != null && activeWard?.lng != null) {
       return {
@@ -138,6 +127,7 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
   const requestUrl = useMemo(() => {
     if (!activeCounty) return "";
     const params = new URLSearchParams();
+    params.set("api_key", AREAS_API_KEY);
     params.set("county", activeCounty.name);
     if (activeConstituency) params.set("constituency", activeConstituency.name);
     if (activeWard) params.set("ward", activeWard.name);
@@ -154,85 +144,129 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
 
   return (
     <div className="space-y-4">
-      {/* Step 1: County Dropdown + Live API Request Bar */}
-      <div className="p-3.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-        <div className="flex flex-col sm:flex-row sm:items-center gap-2.5 flex-1">
+      {/* Horizontal Selector Bar: County, Constituency, Ward */}
+      <div className="p-3.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] grid grid-cols-1 md:grid-cols-3 gap-3">
+        {/* County Dropdown */}
+        <div className="space-y-1">
           <label
-            htmlFor="county-select"
-            className="text-sm font-semibold text-[var(--text-primary)] whitespace-nowrap"
+            htmlFor="county-dropdown"
+            className="block text-xs font-semibold text-[var(--text-secondary)]"
           >
-            1. Select County:
+            County
           </label>
-          <div className="relative flex-1 max-w-sm">
+          <div className="relative">
             <select
-              id="county-select"
+              id="county-dropdown"
               value={activeCounty?.name || ""}
               onChange={(e) => {
                 setSelectedCountyName(e.target.value);
                 setSelectedConstituencyName("");
                 setSelectedWardName("");
               }}
-              className="w-full appearance-none pl-3.5 pr-9 py-2 text-sm font-medium rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)] cursor-pointer"
+              className="w-full appearance-none pl-3 pr-8 py-2 text-sm font-medium rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)] cursor-pointer"
             >
               {counties.map((county) => (
                 <option key={county.name} value={county.name}>
-                  {county.code ? `${String(county.code).padStart(3, "0")} — ` : ""}
-                  {county.name} ({county.constituencies.length} constituencies)
+                  {county.name}
                 </option>
               ))}
             </select>
-            <ChevronDown className="w-4 h-4 text-[var(--text-secondary)] pointer-events-none absolute right-3 top-1/2 -translate-y-1/2" />
+            <ChevronDown className="w-4 h-4 text-[var(--text-secondary)] pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2" />
           </div>
         </div>
 
-        {requestUrl && (
-          <div className="flex items-center justify-between gap-2 px-3 py-2 rounded-lg bg-[var(--bg-subtle)] border border-[var(--border-hairline)] text-xs font-mono">
-            <span className="text-[var(--text-secondary)] truncate max-w-[280px] sm:max-w-[420px]">
-              {requestUrl}
-            </span>
-            <button
-              type="button"
-              onClick={() => handleCopy("url", requestUrl)}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[var(--bg-surface)] border border-[var(--border-hairline)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)] transition-colors shrink-0 cursor-pointer"
+        {/* Constituency Dropdown */}
+        <div className="space-y-1">
+          <label
+            htmlFor="constituency-dropdown"
+            className="block text-xs font-semibold text-[var(--text-secondary)]"
+          >
+            Constituency
+          </label>
+          <div className="relative">
+            <select
+              id="constituency-dropdown"
+              value={activeConstituency?.name || ""}
+              onChange={(e) => {
+                setSelectedConstituencyName(e.target.value);
+                setSelectedWardName("");
+              }}
+              className="w-full appearance-none pl-3 pr-8 py-2 text-sm font-medium rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)] cursor-pointer"
             >
-              {copiedKey === "url" ? (
-                <>
-                  <Check className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>Copied</span>
-                </>
-              ) : (
-                <>
-                  <Copy className="w-3.5 h-3.5" />
-                  <span>Copy URL</span>
-                </>
-              )}
-            </button>
+              {constituencies.map((con) => (
+                <option key={con.name} value={con.name}>
+                  {con.name}
+                </option>
+              ))}
+            </select>
+            <ChevronDown className="w-4 h-4 text-[var(--text-secondary)] pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2" />
           </div>
-        )}
+        </div>
+
+        {/* Ward Dropdown */}
+        <div className="space-y-1">
+          <label
+            htmlFor="ward-dropdown"
+            className="block text-xs font-semibold text-[var(--text-secondary)]"
+          >
+            Ward
+          </label>
+          <div className="relative">
+            <select
+              id="ward-dropdown"
+              value={activeWard?.name || ""}
+              onChange={(e) => setSelectedWardName(e.target.value)}
+              className="w-full appearance-none pl-3 pr-8 py-2 text-sm font-medium rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)] cursor-pointer"
+            >
+              {wards.map((w) => (
+                <option key={w.name} value={w.name}>
+                  {w.name}
+                </option>
+              ))}
+            </select>
+            <ChevronDown className="w-4 h-4 text-[var(--text-secondary)] pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2" />
+          </div>
+        </div>
       </div>
 
-      {/* Step 2 & 3: Constituencies + Wards alongside Live Map */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
-        {/* Step 2: Constituency Selector */}
-        <div className="lg:col-span-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] overflow-hidden flex flex-col h-[390px]">
-          <div className="px-3.5 py-2.5 border-b border-[var(--border-hairline)] bg-[var(--bg-subtle)]/50 flex items-center justify-between">
-            <span className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--text-primary)]">
-              <Building2 className="w-4 h-4 text-[#006600]" />
-              <span>2. Constituencies</span>
-            </span>
-            <span className="text-xs font-mono px-2 py-0.5 rounded bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
-              {constituencies.length}
-            </span>
-          </div>
+      {/* Live API URL with Prefilled Public Key */}
+      {requestUrl && (
+        <div className="px-3.5 py-2.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs font-mono">
+          <span className="text-[var(--text-secondary)] truncate">{requestUrl}</span>
+          <button
+            type="button"
+            onClick={() => handleCopy("url", requestUrl)}
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-[var(--bg-subtle)] border border-[var(--border-hairline)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)] transition-colors shrink-0 cursor-pointer self-end sm:self-auto"
+          >
+            {copiedKey === "url" ? (
+              <>
+                <Check className="w-3.5 h-3.5 text-emerald-600" />
+                <span>Copied</span>
+              </>
+            ) : (
+              <>
+                <Copy className="w-3.5 h-3.5" />
+                <span>Copy URL</span>
+              </>
+            )}
+          </button>
+        </div>
+      )}
 
+      {/* Horizontal Panels: Constituencies + Wards + Map */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div className="lg:col-span-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] overflow-hidden flex flex-col h-[340px]">
+          <div className="px-3.5 py-2.5 border-b border-[var(--border-hairline)] bg-[var(--bg-subtle)]/50 text-sm font-semibold text-[var(--text-primary)]">
+            Constituencies
+          </div>
           <div className="overflow-y-auto flex-1 divide-y divide-[var(--border-hairline)]/60">
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeCounty?.name || "county"}
-                initial={{ opacity: 0, y: 6 }}
+                initial={{ opacity: 0, y: 4 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -6 }}
-                transition={{ duration: 0.16 }}
+                exit={{ opacity: 0, y: -4 }}
+                transition={{ duration: 0.15 }}
               >
                 {constituencies.map((con) => {
                   const selected = activeConstituency?.name === con.name;
@@ -244,20 +278,13 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
                         setSelectedConstituencyName(con.name);
                         setSelectedWardName("");
                       }}
-                      className={`w-full px-3.5 py-2.5 text-left flex items-center justify-between gap-2 transition-colors cursor-pointer ${
+                      className={`w-full px-3.5 py-2.5 text-left text-sm font-medium transition-colors cursor-pointer block truncate ${
                         selected
                           ? "bg-emerald-600 text-white"
                           : "hover:bg-[var(--bg-subtle)] text-[var(--text-primary)]"
                       }`}
                     >
-                      <span className="text-sm font-medium truncate">{con.name}</span>
-                      <span
-                        className={`text-xs font-mono shrink-0 ${
-                          selected ? "text-emerald-100" : "text-[var(--text-muted)]"
-                        }`}
-                      >
-                        {con.wards.length} wards
-                      </span>
+                      {con.name}
                     </button>
                   );
                 })}
@@ -266,26 +293,18 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
           </div>
         </div>
 
-        {/* Step 3: Wards List */}
-        <div className="lg:col-span-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] overflow-hidden flex flex-col h-[390px]">
-          <div className="px-3.5 py-2.5 border-b border-[var(--border-hairline)] bg-[var(--bg-subtle)]/50 flex items-center justify-between">
-            <span className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--text-primary)] truncate">
-              <Layers className="w-4 h-4 text-[#BB0000] shrink-0" />
-              <span className="truncate">3. Wards</span>
-            </span>
-            <span className="text-xs font-mono px-2 py-0.5 rounded bg-[var(--bg-subtle)] text-[var(--text-secondary)]">
-              {wards.length}
-            </span>
+        <div className="lg:col-span-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] overflow-hidden flex flex-col h-[340px]">
+          <div className="px-3.5 py-2.5 border-b border-[var(--border-hairline)] bg-[var(--bg-subtle)]/50 text-sm font-semibold text-[var(--text-primary)]">
+            Wards
           </div>
-
           <div className="overflow-y-auto flex-1 p-2 space-y-1.5">
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeConstituency?.name || "constituency"}
-                initial={{ opacity: 0, y: 6 }}
+                initial={{ opacity: 0, y: 4 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: -6 }}
-                transition={{ duration: 0.16 }}
+                exit={{ opacity: 0, y: -4 }}
+                transition={{ duration: 0.15 }}
                 className="space-y-1.5"
               >
                 {wards.map((ward) => {
@@ -329,7 +348,7 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
                             coordText ? `${ward.name} (${coordText})` : ward.name
                           );
                         }}
-                        title="Copy ward name"
+                        title="Copy ward"
                         className="p-1.5 rounded-md border border-[var(--border-hairline)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:text-[var(--text-primary)] shrink-0 cursor-pointer"
                       >
                         {copiedKey === ward.name ? (
@@ -346,7 +365,6 @@ export function AreaExplorer({ counties = [], version = "v2" }: AreaExplorerProp
           </div>
         </div>
 
-        {/* Live Map Panel */}
         <div className="lg:col-span-4 flex flex-col">
           <MapView
             lat={activeCoords.lat}
