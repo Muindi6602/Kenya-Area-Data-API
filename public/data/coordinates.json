@@ -1,0 +1,8396 @@
+{
+  "Mombasa": {
+    "coords": {
+      "lat": -4.02125,
+      "lng": 39.65063
+    },
+    "constituencies": {
+      "Changamwe": {
+        "coords": {
+          "lat": -4.02935,
+          "lng": 39.61519
+        },
+        "wards": {
+          "Port Reitz": {
+            "lat": -4.03301,
+            "lng": 39.6126
+          },
+          "Kipevu": {
+            "lat": -4.02552,
+            "lng": 39.62153
+          },
+          "Airport": {
+            "lat": -4.02792,
+            "lng": 39.60074
+          },
+          "Changamwe": {
+            "lat": -4.01392,
+            "lng": 39.62081
+          },
+          "Chaani": {
+            "lat": -4.03423,
+            "lng": 39.63137
+          }
+        }
+      },
+      "Jomvu": {
+        "coords": {
+          "lat": -3.9986,
+          "lng": 39.60474
+        },
+        "wards": {
+          "Jomvu Kuu": {
+            "lat": -3.98311,
+            "lng": 39.59577
+          },
+          "Miritini": {
+            "lat": -4.01342,
+            "lng": 39.58245
+          },
+          "Mikindani": {
+            "lat": -4.00819,
+            "lng": 39.63629
+          }
+        }
+      },
+      "Kisauni": {
+        "coords": {
+          "lat": -3.97386,
+          "lng": 39.68588
+        },
+        "wards": {
+          "Mjambere": {
+            "lat": -4.02669,
+            "lng": 39.68084
+          },
+          "Junda": {
+            "lat": -4.0076,
+            "lng": 39.67415
+          },
+          "Bamburi": {
+            "lat": -3.97009,
+            "lng": 39.70585
+          },
+          "Mwakirunge": {
+            "lat": -3.95382,
+            "lng": 39.66571
+          },
+          "Mtopanga": {
+            "lat": -3.99344,
+            "lng": 39.68919
+          },
+          "Magogoni": {
+            "lat": -4.01166,
+            "lng": 39.68746
+          },
+          "Shanzu": {
+            "lat": -3.97803,
+            "lng": 39.73061
+          }
+        }
+      },
+      "Nyali": {
+        "coords": {
+          "lat": -4.03275,
+          "lng": 39.70406
+        },
+        "wards": {
+          "Frere Town": {
+            "lat": -4.02669,
+            "lng": 39.68757
+          },
+          "Ziwa La Ng'Ombe": {
+            "lat": -4.02564,
+            "lng": 39.71026
+          },
+          "Mkomani": {
+            "lat": -4.04962,
+            "lng": 39.69654
+          },
+          "Kongowea": {
+            "lat": -4.03992,
+            "lng": 39.68958
+          },
+          "Kadzandani": {
+            "lat": -4.01167,
+            "lng": 39.70521
+          }
+        }
+      },
+      "Likoni": {
+        "coords": {
+          "lat": -4.0966,
+          "lng": 39.63364
+        },
+        "wards": {
+          "Mtongwe": {
+            "lat": -4.07914,
+            "lng": 39.61291
+          },
+          "Shika Adabu": {
+            "lat": -4.11495,
+            "lng": 39.63737
+          },
+          "Bofu": {
+            "lat": -4.07896,
+            "lng": 39.65291
+          },
+          "Likoni": {
+            "lat": -4.08989,
+            "lng": 39.64414
+          },
+          "Timbwani": {
+            "lat": -4.0958,
+            "lng": 39.65844
+          }
+        }
+      },
+      "Mvita": {
+        "coords": {
+          "lat": -4.05401,
+          "lng": 39.66201
+        },
+        "wards": {
+          "Mji Wa Kale/Makadara": {
+            "lat": -4.06458,
+            "lng": 39.67401
+          },
+          "Tudor": {
+            "lat": -4.03458,
+            "lng": 39.66226
+          },
+          "Tononoka": {
+            "lat": -4.04593,
+            "lng": 39.6682
+          },
+          "Shimanzi/Ganjoni": {
+            "lat": -4.05364,
+            "lng": 39.65482
+          },
+          "Majengo": {
+            "lat": -4.05021,
+            "lng": 39.66116
+          }
+        }
+      }
+    }
+  },
+  "Kwale": {
+    "coords": {
+      "lat": -4.18315,
+      "lng": 39.19041
+    },
+    "constituencies": {
+      "Msambweni": {
+        "coords": {
+          "lat": -4.43763,
+          "lng": 39.51327
+        },
+        "wards": {
+          "Gombato Bongwe": {
+            "lat": -4.2836,
+            "lng": 39.54258
+          },
+          "Ukunda": {
+            "lat": -4.31209,
+            "lng": 39.5538
+          },
+          "Kinondo": {
+            "lat": -4.3773,
+            "lng": 39.49304
+          },
+          "Ramisi": {
+            "lat": -4.46049,
+            "lng": 39.41286
+          }
+        }
+      },
+      "Lungalunga": {
+        "coords": {
+          "lat": -4.46402,
+          "lng": 39.11043
+        },
+        "wards": {
+          "Pongwe/Kikoneni": {
+            "lat": -4.53291,
+            "lng": 39.32762
+          },
+          "Dzombo": {
+            "lat": -4.4517,
+            "lng": 39.21917
+          },
+          "Mwereni": {
+            "lat": -4.35253,
+            "lng": 38.95994
+          },
+          "Vanga": {
+            "lat": -4.56321,
+            "lng": 39.13669
+          }
+        }
+      },
+      "Matuga": {
+        "coords": {
+          "lat": -4.24723,
+          "lng": 39.43447
+        },
+        "wards": {
+          "Tsimba Golini": {
+            "lat": -4.18829,
+            "lng": 39.49237
+          },
+          "Waa": {
+            "lat": -4.14933,
+            "lng": 39.59939
+          },
+          "Tiwi": {
+            "lat": -4.21926,
+            "lng": 39.57931
+          },
+          "Kubo South": {
+            "lat": -4.353,
+            "lng": 39.34751
+          },
+          "Mkongani": {
+            "lat": -4.2677,
+            "lng": 39.38384
+          }
+        }
+      },
+      "Kinango": {
+        "coords": {
+          "lat": -3.98213,
+          "lng": 39.10559
+        },
+        "wards": {
+          "Ndavaya": {
+            "lat": -4.19672,
+            "lng": 38.94654
+          },
+          "Puma": {
+            "lat": -4.07108,
+            "lng": 38.95005
+          },
+          "Kinango": {
+            "lat": -4.08613,
+            "lng": 39.41914
+          },
+          "Mackinnon Road": {
+            "lat": -3.80343,
+            "lng": 39.1248
+          },
+          "Chengoni/Samburu": {
+            "lat": -3.77009,
+            "lng": 39.27192
+          },
+          "Mwavumbo": {
+            "lat": -3.89353,
+            "lng": 39.4079
+          },
+          "Kasemeni": null
+        }
+      }
+    }
+  },
+  "Kilifi": {
+    "coords": {
+      "lat": -3.17534,
+      "lng": 39.68668
+    },
+    "constituencies": {
+      "Kilifi North": {
+        "coords": {
+          "lat": -3.46344,
+          "lng": 39.88955
+        },
+        "wards": {
+          "Tezo": {
+            "lat": -3.54429,
+            "lng": 39.8802
+          },
+          "Sokoni": {
+            "lat": -3.62278,
+            "lng": 39.85971
+          },
+          "Kibarani": {
+            "lat": -3.56303,
+            "lng": 39.81763
+          },
+          "Dabaso": {
+            "lat": -3.29292,
+            "lng": 39.97468
+          },
+          "Matsangoni": {
+            "lat": -3.412,
+            "lng": 39.87236
+          },
+          "Watamu": {
+            "lat": -3.30648,
+            "lng": 40.05546
+          },
+          "Mnarani": {
+            "lat": -3.68549,
+            "lng": 39.81913
+          }
+        }
+      },
+      "Kilifi South": {
+        "coords": {
+          "lat": -3.80514,
+          "lng": 39.746
+        },
+        "wards": {
+          "Junju": {
+            "lat": -3.8251,
+            "lng": 39.77527
+          },
+          "Mwarakaya": {
+            "lat": -3.79193,
+            "lng": 39.71718
+          },
+          "Shimo La Tewa": {
+            "lat": -3.93171,
+            "lng": 39.73026
+          },
+          "Chasimba": {
+            "lat": -3.72027,
+            "lng": 39.72649
+          },
+          "Mtepeni": {
+            "lat": -3.89394,
+            "lng": 39.75345
+          }
+        }
+      },
+      "Kaloleni": {
+        "coords": {
+          "lat": -3.76284,
+          "lng": 39.52653
+        },
+        "wards": {
+          "Mariakani": {
+            "lat": -3.83407,
+            "lng": 39.47053
+          },
+          "Kayafungo": {
+            "lat": -3.75181,
+            "lng": 39.43342
+          },
+          "Kaloleni": {
+            "lat": -3.78584,
+            "lng": 39.6298
+          },
+          "Mwanamwinga": {
+            "lat": -3.69701,
+            "lng": 39.55565
+          }
+        }
+      },
+      "Rabai": {
+        "coords": {
+          "lat": -3.90646,
+          "lng": 39.60763
+        },
+        "wards": {
+          "Mwawesa": {
+            "lat": -3.9259,
+            "lng": 39.61785
+          },
+          "Ruruma": {
+            "lat": -3.87393,
+            "lng": 39.58774
+          },
+          "Kambe/Ribe": {
+            "lat": -3.88059,
+            "lng": 39.65789
+          },
+          "Rabai/Kisurutini": {
+            "lat": -3.9401,
+            "lng": 39.55977
+          }
+        }
+      },
+      "Ganze": {
+        "coords": {
+          "lat": -3.45509,
+          "lng": 39.5108
+        },
+        "wards": {
+          "Ganze": {
+            "lat": -3.45935,
+            "lng": 39.61976
+          },
+          "Bamba": {
+            "lat": -3.49976,
+            "lng": 39.35065
+          },
+          "Jaribuni": {
+            "lat": -3.61229,
+            "lng": 39.68084
+          },
+          "Sokoke": {
+            "lat": -3.31929,
+            "lng": 39.65722
+          }
+        }
+      },
+      "Malindi": {
+        "coords": {
+          "lat": -3.21404,
+          "lng": 39.91426
+        },
+        "wards": {
+          "Jilore": {
+            "lat": -3.21268,
+            "lng": 39.82867
+          },
+          "Kakuyuni": {
+            "lat": -3.19688,
+            "lng": 39.98734
+          },
+          "Ganda": {
+            "lat": -3.24188,
+            "lng": 40.06632
+          },
+          "Malindi Town": {
+            "lat": -3.21507,
+            "lng": 40.08781
+          },
+          "Shella": {
+            "lat": -3.23519,
+            "lng": 40.11807
+          }
+        }
+      },
+      "Magarini": {
+        "coords": {
+          "lat": -2.90205,
+          "lng": 39.7337
+        },
+        "wards": {
+          "Marafa": {
+            "lat": -2.99158,
+            "lng": 39.87776
+          },
+          "Magarini": {
+            "lat": -3.11939,
+            "lng": 40.09361
+          },
+          "Gongoni": {
+            "lat": -2.97354,
+            "lng": 40.11764
+          },
+          "Adu": {
+            "lat": -2.86337,
+            "lng": 39.6755
+          },
+          "Garashi": {
+            "lat": -3.0916,
+            "lng": 39.88804
+          },
+          "Sabaki": {
+            "lat": -3.17446,
+            "lng": 40.10644
+          }
+        }
+      }
+    }
+  },
+  "Tana River": {
+    "coords": {
+      "lat": -1.52637,
+      "lng": 39.41787
+    },
+    "constituencies": {
+      "Garsen": {
+        "coords": {
+          "lat": -2.33807,
+          "lng": 39.51078
+        },
+        "wards": {
+          "Kipini East": {
+            "lat": -2.48726,
+            "lng": 40.52761
+          },
+          "Garsen South": {
+            "lat": -2.42445,
+            "lng": 40.09016
+          },
+          "Kipini West": {
+            "lat": -2.55085,
+            "lng": 40.26525
+          },
+          "Garsen Central": {
+            "lat": -2.3261,
+            "lng": 40.20696
+          },
+          "Garsen West": {
+            "lat": -2.36592,
+            "lng": 39.31844
+          },
+          "Garsen North": {
+            "lat": -2.00815,
+            "lng": 39.99968
+          }
+        }
+      },
+      "Galole": {
+        "coords": {
+          "lat": -1.49518,
+          "lng": 39.50298
+        },
+        "wards": {
+          "Kinakomba": {
+            "lat": -1.73928,
+            "lng": 40.02087
+          },
+          "Mikinduni": {
+            "lat": -1.58932,
+            "lng": 39.92365
+          },
+          "Chewani": {
+            "lat": -1.35952,
+            "lng": 40.00926
+          },
+          "Wayu": {
+            "lat": -1.46709,
+            "lng": 39.38675
+          }
+        }
+      },
+      "Bura": {
+        "coords": {
+          "lat": -0.60013,
+          "lng": 39.2483
+        },
+        "wards": {
+          "Chewele": {
+            "lat": -0.8638,
+            "lng": 39.69715
+          },
+          "Hirimani": {
+            "lat": -0.97328,
+            "lng": 39.33724
+          },
+          "Bangale": {
+            "lat": -0.41624,
+            "lng": 38.93325
+          },
+          "Sala": {
+            "lat": -0.5787,
+            "lng": 39.57233
+          },
+          "Madogo": {
+            "lat": -0.27135,
+            "lng": 39.30704
+          }
+        }
+      }
+    }
+  },
+  "Lamu": {
+    "coords": {
+      "lat": -2.07868,
+      "lng": 40.88286
+    },
+    "constituencies": {
+      "Lamu East": {
+        "coords": {
+          "lat": -1.93544,
+          "lng": 41.16595
+        },
+        "wards": {
+          "Faza": {
+            "lat": -2.11762,
+            "lng": 41.01513
+          },
+          "Kiunga": {
+            "lat": -1.78661,
+            "lng": 41.33067
+          },
+          "Basuba": {
+            "lat": -1.84507,
+            "lng": 40.99549
+          }
+        }
+      },
+      "Lamu West": {
+        "coords": {
+          "lat": -2.20272,
+          "lng": 40.63808
+        },
+        "wards": {
+          "Shella": null,
+          "Mkomani": {
+            "lat": -2.28636,
+            "lng": 40.85972
+          },
+          "Hindi": {
+            "lat": -2.03279,
+            "lng": 40.73738
+          },
+          "Mkunumbi": {
+            "lat": -2.13898,
+            "lng": 40.56532
+          },
+          "Hongwe": {
+            "lat": -2.3889,
+            "lng": 40.61538
+          },
+          "Witu": {
+            "lat": -2.22264,
+            "lng": 40.36839
+          },
+          "Bahari": {
+            "lat": -2.40774,
+            "lng": 40.73006
+          }
+        }
+      }
+    }
+  },
+  "Taita Taveta": {
+    "coords": {
+      "lat": -3.43473,
+      "lng": 38.4186
+    },
+    "constituencies": {
+      "Taveta": {
+        "coords": {
+          "lat": -3.42753,
+          "lng": 37.95963
+        },
+        "wards": {
+          "Chala": {
+            "lat": -3.22077,
+            "lng": 37.97928
+          },
+          "Mahoo": {
+            "lat": -3.3606,
+            "lng": 37.69838
+          },
+          "Bomani": {
+            "lat": -3.38868,
+            "lng": 37.68135
+          },
+          "Mboghoni": {
+            "lat": -3.45861,
+            "lng": 37.66365
+          },
+          "Mata": {
+            "lat": -3.60983,
+            "lng": 37.97416
+          }
+        }
+      },
+      "Wundanyi": {
+        "coords": {
+          "lat": -3.28727,
+          "lng": 38.28318
+        },
+        "wards": {
+          "Wundanyi/Mbale": {
+            "lat": -3.38828,
+            "lng": 38.37914
+          },
+          "Werugha": {
+            "lat": -3.35852,
+            "lng": 38.32636
+          },
+          "Wuming everybody/Kishushe": null,
+          "Mwanda/Mgange": {
+            "lat": -3.3542,
+            "lng": 38.22863
+          }
+        }
+      },
+      "Mwatate": {
+        "coords": {
+          "lat": -3.72171,
+          "lng": 38.33891
+        },
+        "wards": {
+          "Rong'E": {
+            "lat": -3.41727,
+            "lng": 38.44336
+          },
+          "Mwatate": {
+            "lat": -3.58621,
+            "lng": 38.46128
+          },
+          "Bura": {
+            "lat": -3.58071,
+            "lng": 38.22055
+          },
+          "Chawia": {
+            "lat": -3.85718,
+            "lng": 38.36341
+          },
+          "Wusi/Kishamba": {
+            "lat": -3.43995,
+            "lng": 38.36468
+          }
+        }
+      },
+      "Voi": {
+        "coords": {
+          "lat": -3.36597,
+          "lng": 38.64887
+        },
+        "wards": {
+          "Mbololo": {
+            "lat": -3.22358,
+            "lng": 38.87065
+          },
+          "Sagalla": {
+            "lat": -3.53243,
+            "lng": 38.78545
+          },
+          "Kaloleni": {
+            "lat": -3.43156,
+            "lng": 38.57484
+          },
+          "Marungu": {
+            "lat": -3.73867,
+            "lng": 38.8721
+          },
+          "Kasigau": {
+            "lat": -3.89419,
+            "lng": 38.68452
+          },
+          "Ngolia": {
+            "lat": -2.9828,
+            "lng": 38.26174
+          }
+        }
+      }
+    }
+  },
+  "Garissa": {
+    "coords": {
+      "lat": -0.48891,
+      "lng": 40.19928
+    },
+    "constituencies": {
+      "Garissa Township": {
+        "coords": {
+          "lat": -0.42232,
+          "lng": 39.75138
+        },
+        "wards": {
+          "Waberi": {
+            "lat": -0.36223,
+            "lng": 39.74383
+          },
+          "Galbet": {
+            "lat": -0.40604,
+            "lng": 39.65521
+          },
+          "Township": {
+            "lat": -0.45028,
+            "lng": 39.64139
+          },
+          "Iftin": {
+            "lat": -0.45411,
+            "lng": 39.78916
+          }
+        }
+      },
+      "Balambala": {
+        "coords": {
+          "lat": 0.06403,
+          "lng": 39.20136
+        },
+        "wards": {
+          "Balambala": {
+            "lat": 0.18256,
+            "lng": 39.23687
+          },
+          "Danyere": {
+            "lat": 0.12521,
+            "lng": 38.81774
+          },
+          "Jara Jara": {
+            "lat": 0.18449,
+            "lng": 38.95409
+          },
+          "Saka": {
+            "lat": -0.00603,
+            "lng": 39.25416
+          },
+          "Sankuri": {
+            "lat": -0.16469,
+            "lng": 39.59801
+          }
+        }
+      },
+      "Lagdera": {
+        "coords": {
+          "lat": 0.49066,
+          "lng": 39.34788
+        },
+        "wards": {
+          "Modogashe": {
+            "lat": 0.60122,
+            "lng": 39.12448
+          },
+          "Benane": {
+            "lat": 0.42828,
+            "lng": 38.85122
+          },
+          "Goreale": {
+            "lat": 0.31762,
+            "lng": 39.59959
+          },
+          "Maalimin": {
+            "lat": 0.53645,
+            "lng": 39.24567
+          },
+          "Sabena": {
+            "lat": 0.77916,
+            "lng": 39.4799
+          },
+          "Baraki": {
+            "lat": 0.5317,
+            "lng": 39.61284
+          }
+        }
+      },
+      "Dadaab": {
+        "coords": {
+          "lat": 0.06319,
+          "lng": 40.37285
+        },
+        "wards": {
+          "Dertu": {
+            "lat": 0.02575,
+            "lng": 39.76962
+          },
+          "Dadaab": {
+            "lat": 0.05552,
+            "lng": 40.28275
+          },
+          "Labasigale": {
+            "lat": 0.18181,
+            "lng": 40.20546
+          },
+          "Damajale": {
+            "lat": -0.05725,
+            "lng": 40.73062
+          },
+          "Liboi": {
+            "lat": 0.23814,
+            "lng": 40.79128
+          },
+          "Abakaile": {
+            "lat": 0.16751,
+            "lng": 40.01229
+          }
+        }
+      },
+      "Fafi": {
+        "coords": {
+          "lat": -0.7485,
+          "lng": 40.40852
+        },
+        "wards": {
+          "Bura": {
+            "lat": -1.15318,
+            "lng": 40.35775
+          },
+          "Dekaharia": {
+            "lat": -1.05857,
+            "lng": 40.82126
+          },
+          "Jarajila": {
+            "lat": -0.44837,
+            "lng": 40.6706
+          },
+          "Fafi": {
+            "lat": -0.4091,
+            "lng": 40.26246
+          },
+          "Nanighi": {
+            "lat": -0.68488,
+            "lng": 40.08781
+          }
+        }
+      },
+      "Ijara": {
+        "coords": {
+          "lat": -1.52211,
+          "lng": 40.82265
+        },
+        "wards": {
+          "Hulugho": {
+            "lat": -1.35274,
+            "lng": 41.16223
+          },
+          "Sangailu": {
+            "lat": -1.53027,
+            "lng": 40.88319
+          },
+          "Ijara": {
+            "lat": -1.67536,
+            "lng": 40.56701
+          },
+          "Masalani": {
+            "lat": -1.71681,
+            "lng": 40.26619
+          }
+        }
+      }
+    }
+  },
+  "Wajir": {
+    "coords": {
+      "lat": 1.80814,
+      "lng": 40.03499
+    },
+    "constituencies": {
+      "Wajir North": {
+        "coords": {
+          "lat": 2.96819,
+          "lng": 39.64676
+        },
+        "wards": {
+          "Gurar": {
+            "lat": 3.38875,
+            "lng": 39.64853
+          },
+          "Bute": {
+            "lat": 3.29495,
+            "lng": 39.44514
+          },
+          "Korondile": {
+            "lat": 2.70708,
+            "lng": 39.15632
+          },
+          "Malkagufu": {
+            "lat": 2.77398,
+            "lng": 39.47273
+          },
+          "Batalu": {
+            "lat": 2.82644,
+            "lng": 39.96441
+          },
+          "Danaba": {
+            "lat": 3.12334,
+            "lng": 39.79313
+          },
+          "Godoma": {
+            "lat": 3.29868,
+            "lng": 39.36752
+          }
+        }
+      },
+      "Wajir East": {
+        "coords": {
+          "lat": 1.9444,
+          "lng": 40.64188
+        },
+        "wards": {
+          "Wagberi": {
+            "lat": 1.77797,
+            "lng": 40.07699
+          },
+          "Township": {
+            "lat": 1.72388,
+            "lng": 40.07027
+          },
+          "Barwago": {
+            "lat": 1.75343,
+            "lng": 40.02172
+          },
+          "Khorof/Harar": {
+            "lat": 1.95346,
+            "lng": 40.66021
+          }
+        }
+      },
+      "Tarbaj": {
+        "coords": {
+          "lat": 2.3535,
+          "lng": 40.23315
+        },
+        "wards": {
+          "Elben": {
+            "lat": 2.61638,
+            "lng": 40.33008
+          },
+          "Sarman": {
+            "lat": 2.44574,
+            "lng": 40.01766
+          },
+          "Tarbaj": {
+            "lat": 2.07336,
+            "lng": 40.07879
+          },
+          "Wargadud": {
+            "lat": 2.25426,
+            "lng": 40.45294
+          }
+        }
+      },
+      "Wajir West": {
+        "coords": {
+          "lat": 1.65733,
+          "lng": 39.53071
+        },
+        "wards": {
+          "Arbajahan": {
+            "lat": 2.04628,
+            "lng": 39.42142
+          },
+          "Hadado/Athibohol": {
+            "lat": 1.61615,
+            "lng": 39.49074
+          },
+          "Adamasajide": {
+            "lat": 1.28198,
+            "lng": 39.45533
+          },
+          "Ganyure/Wagalla": {
+            "lat": 1.6423,
+            "lng": 39.78881
+          }
+        }
+      },
+      "Eldas": {
+        "coords": {
+          "lat": 2.2783,
+          "lng": 39.45685
+        },
+        "wards": {
+          "Eldas": {
+            "lat": 2.44306,
+            "lng": 39.51454
+          },
+          "Della": {
+            "lat": 2.41734,
+            "lng": 39.70211
+          },
+          "Lakoley South/Basir": {
+            "lat": 2.30785,
+            "lng": 39.19424
+          },
+          "Elnur/Tula Tula": {
+            "lat": 2.05589,
+            "lng": 39.80451
+          }
+        }
+      },
+      "Wajir South": {
+        "coords": {
+          "lat": 0.98549,
+          "lng": 40.35852
+        },
+        "wards": {
+          "Benane": {
+            "lat": 0.58124,
+            "lng": 40.44989
+          },
+          "Burder": {
+            "lat": 1.29164,
+            "lng": 40.48757
+          },
+          "Dadaja Bulla": {
+            "lat": 0.57156,
+            "lng": 40.8898
+          },
+          "Habasswein": {
+            "lat": 0.76322,
+            "lng": 39.81058
+          },
+          "Lagboghol South": {
+            "lat": 1.19608,
+            "lng": 40.02507
+          },
+          "Ibrahim Ure": {
+            "lat": 1.4263,
+            "lng": 40.85976
+          },
+          "Diif": {
+            "lat": 1.07616,
+            "lng": 40.83189
+          }
+        }
+      }
+    }
+  },
+  "Mandera": {
+    "coords": {
+      "lat": 3.43647,
+      "lng": 40.73881
+    },
+    "constituencies": {
+      "Mandera West": {
+        "coords": {
+          "lat": 3.42468,
+          "lng": 40.1479
+        },
+        "wards": {
+          "Takaba South": {
+            "lat": 3.20312,
+            "lng": 40.32544
+          },
+          "Takaba": {
+            "lat": 3.4929,
+            "lng": 40.12597
+          },
+          "Lagsure": {
+            "lat": 3.62069,
+            "lng": 40.21876
+          },
+          "Dandu": {
+            "lat": 3.4484,
+            "lng": 39.89797
+          },
+          "Gither": {
+            "lat": 3.75435,
+            "lng": 39.93714
+          }
+        }
+      },
+      "Banissa": {
+        "coords": {
+          "lat": 3.99382,
+          "lng": 40.5082
+        },
+        "wards": {
+          "Banissa": {
+            "lat": 3.9423,
+            "lng": 40.37447
+          },
+          "Derkhale": {
+            "lat": 3.84454,
+            "lng": 40.18979
+          },
+          "Guba": {
+            "lat": 3.95666,
+            "lng": 40.58986
+          },
+          "Malkamari": {
+            "lat": 4.12881,
+            "lng": 40.70304
+          },
+          "Kiliwehiri": {
+            "lat": 3.97129,
+            "lng": 40.15736
+          }
+        }
+      },
+      "Mandera North": {
+        "coords": {
+          "lat": 3.64687,
+          "lng": 40.74238
+        },
+        "wards": {
+          "Ashabito": {
+            "lat": 3.38415,
+            "lng": 40.77245
+          },
+          "Guticha": {
+            "lat": 3.59217,
+            "lng": 40.57966
+          },
+          "Morothile": {
+            "lat": 3.78314,
+            "lng": 40.75157
+          },
+          "Rhamu": {
+            "lat": 3.86509,
+            "lng": 41.18443
+          },
+          "Rhamu-Dimtu": {
+            "lat": 3.9575,
+            "lng": 40.94931
+          }
+        }
+      },
+      "Mandera South": {
+        "coords": {
+          "lat": 2.79768,
+          "lng": 40.77655
+        },
+        "wards": {
+          "Wargadud": {
+            "lat": 3.0829,
+            "lng": 40.81773
+          },
+          "Kutulo": {
+            "lat": 2.56859,
+            "lng": 40.77957
+          },
+          "Elwak South": {
+            "lat": 2.79268,
+            "lng": 40.92851
+          },
+          "Elwak North": null,
+          "Shimbir Fatuma": {
+            "lat": 2.97154,
+            "lng": 41.00989
+          }
+        }
+      },
+      "Mandera East": {
+        "coords": {
+          "lat": 3.70124,
+          "lng": 41.61
+        },
+        "wards": {
+          "Arabia": {
+            "lat": 3.64973,
+            "lng": 41.52633
+          },
+          "Township": {
+            "lat": 3.94851,
+            "lng": 41.85773
+          },
+          "Neboi": {
+            "lat": 3.96637,
+            "lng": 41.7308
+          },
+          "Khalalio": {
+            "lat": 3.92216,
+            "lng": 41.65918
+          },
+          "Libehia": {
+            "lat": 3.81713,
+            "lng": 41.3785
+          }
+        }
+      },
+      "Lafey": {
+        "coords": {
+          "lat": 3.50302,
+          "lng": 41.24798
+        },
+        "wards": {
+          "Sala": null,
+          "Fino": {
+            "lat": 3.40778,
+            "lng": 41.26803
+          },
+          "Lafey": {
+            "lat": 3.17907,
+            "lng": 41.2058
+          },
+          "Waranqara": {
+            "lat": 3.48072,
+            "lng": 41.07406
+          },
+          "Alango Gof": {
+            "lat": 3.10306,
+            "lng": 41.04808
+          }
+        }
+      }
+    }
+  },
+  "Marsabit": {
+    "coords": {
+      "lat": 2.97866,
+      "lng": 37.56954
+    },
+    "constituencies": {
+      "Moyale": {
+        "coords": {
+          "lat": 3.1389,
+          "lng": 38.82383
+        },
+        "wards": {
+          "Butiye": {
+            "lat": 3.05513,
+            "lng": 38.99923
+          },
+          "Sololo": {
+            "lat": 3.55401,
+            "lng": 38.68347
+          },
+          "Heillu/Manyatta": {
+            "lat": 3.49987,
+            "lng": 39.11157
+          },
+          "Golbo": {
+            "lat": 3.23645,
+            "lng": 39.21079
+          },
+          "Moyale Township": {
+            "lat": 3.50019,
+            "lng": 39.06131
+          },
+          "Uran": {
+            "lat": 3.10319,
+            "lng": 38.58113
+          },
+          "Obbu": {
+            "lat": 3.17314,
+            "lng": 38.78507
+          }
+        }
+      },
+      "North Horr": {
+        "coords": {
+          "lat": 3.37796,
+          "lng": 37.38532
+        },
+        "wards": {
+          "Dukana": {
+            "lat": 4.03728,
+            "lng": 37.09574
+          },
+          "Maikona": {
+            "lat": 3.2361,
+            "lng": 37.70267
+          },
+          "Turbi": {
+            "lat": 2.58453,
+            "lng": 38.45242
+          },
+          "North Horr": {
+            "lat": 3.53875,
+            "lng": 36.71612
+          },
+          "Illeret": {
+            "lat": 4.11228,
+            "lng": 36.31434
+          }
+        }
+      },
+      "Saku": {
+        "coords": {
+          "lat": 2.33376,
+          "lng": 37.94836
+        },
+        "wards": {
+          "Sagante/Jaldesa": {
+            "lat": 2.33346,
+            "lng": 38.06272
+          },
+          "Karare": {
+            "lat": 2.23525,
+            "lng": 37.87532
+          },
+          "Marsabit Central": {
+            "lat": 2.45008,
+            "lng": 37.9
+          }
+        }
+      },
+      "Laisamis": {
+        "coords": {
+          "lat": 2.29764,
+          "lng": 37.36123
+        },
+        "wards": {
+          "Loiyangalani": {
+            "lat": 2.8714,
+            "lng": 36.66658
+          },
+          "Kargi/South Horr": {
+            "lat": 2.44943,
+            "lng": 37.27297
+          },
+          "Korr/Ngurunit": {
+            "lat": 2.08662,
+            "lng": 37.47004
+          },
+          "Logo Logo": {
+            "lat": 1.9689,
+            "lng": 38.10818
+          },
+          "Laisamis": {
+            "lat": 1.60226,
+            "lng": 37.9047
+          }
+        }
+      }
+    }
+  },
+  "Isiolo": {
+    "coords": {
+      "lat": 1.01044,
+      "lng": 38.54215
+    },
+    "constituencies": {
+      "Isiolo North": {
+        "coords": {
+          "lat": 1.2606,
+          "lng": 38.46781
+        },
+        "wards": {
+          "Wabera": {
+            "lat": 0.36719,
+            "lng": 37.58909
+          },
+          "Bulla Pesa": {
+            "lat": 0.34319,
+            "lng": 37.56931
+          },
+          "Chari": {
+            "lat": 1.12489,
+            "lng": 38.26275
+          },
+          "Cherab": {
+            "lat": 1.52299,
+            "lng": 38.85964
+          },
+          "Ngare Mara": {
+            "lat": 0.64258,
+            "lng": 37.83477
+          },
+          "Burat": {
+            "lat": 0.43839,
+            "lng": 37.4758
+          },
+          "Oldo/Nyiro": {
+            "lat": 0.64051,
+            "lng": 37.13382
+          }
+        }
+      },
+      "Isiolo South": {
+        "coords": {
+          "lat": 0.62985,
+          "lng": 38.65523
+        },
+        "wards": {
+          "Garbatulla": {
+            "lat": 0.48994,
+            "lng": 38.56112
+          },
+          "Kinna": {
+            "lat": 0.4282,
+            "lng": 38.28673
+          },
+          "Sericho": {
+            "lat": 0.90194,
+            "lng": 38.97962
+          }
+        }
+      }
+    }
+  },
+  "Meru": {
+    "coords": {
+      "lat": 0.16678,
+      "lng": 37.76404
+    },
+    "constituencies": {
+      "Igembe South": {
+        "coords": {
+          "lat": 0.09234,
+          "lng": 38.143
+        },
+        "wards": {
+          "Maua": {
+            "lat": 0.23598,
+            "lng": 37.95385
+          },
+          "Kiegoi/Antubochiu": {
+            "lat": 0.22396,
+            "lng": 37.92818
+          },
+          "Athiru Gaiti": {
+            "lat": 0.08452,
+            "lng": 38.21705
+          },
+          "Akachiu": {
+            "lat": 0.14081,
+            "lng": 37.95105
+          },
+          "Kanuni": {
+            "lat": 0.07385,
+            "lng": 38.11868
+          }
+        }
+      },
+      "Igembe Central": {
+        "coords": {
+          "lat": 0.29989,
+          "lng": 37.99716
+        },
+        "wards": {
+          "Akirang'Ondu": {
+            "lat": 0.33979,
+            "lng": 37.87486
+          },
+          "Athiru Ruujine": {
+            "lat": 0.29369,
+            "lng": 38.06525
+          },
+          "Igembe East": {
+            "lat": 0.21874,
+            "lng": 38.13748
+          },
+          "Njia": {
+            "lat": 0.40562,
+            "lng": 37.79368
+          },
+          "Kangeta": {
+            "lat": 0.39218,
+            "lng": 37.76877
+          }
+        }
+      },
+      "Igembe North": {
+        "coords": {
+          "lat": 0.46413,
+          "lng": 37.98852
+        },
+        "wards": {
+          "Antuambui": {
+            "lat": 0.46771,
+            "lng": 37.88601
+          },
+          "Ntunene": {
+            "lat": 0.39748,
+            "lng": 37.85824
+          },
+          "Antubetwe Kiongo": {
+            "lat": 0.34566,
+            "lng": 38.06701
+          },
+          "Naathu": {
+            "lat": 0.49843,
+            "lng": 37.9475
+          },
+          "Amwathi": {
+            "lat": 0.49943,
+            "lng": 38.04863
+          }
+        }
+      },
+      "Tigania West": {
+        "coords": {
+          "lat": 0.18693,
+          "lng": 37.72148
+        },
+        "wards": {
+          "Athwana": {
+            "lat": 0.26476,
+            "lng": 37.69514
+          },
+          "Akithii": {
+            "lat": 0.20442,
+            "lng": 37.73426
+          },
+          "Kianjai": {
+            "lat": 0.22269,
+            "lng": 37.64381
+          },
+          "Nkomo": {
+            "lat": 0.12771,
+            "lng": 37.74068
+          },
+          "Mbeu": {
+            "lat": 0.06818,
+            "lng": 37.79602
+          }
+        }
+      },
+      "Tigania East": {
+        "coords": {
+          "lat": 0.27636,
+          "lng": 37.77138
+        },
+        "wards": {
+          "Thangatha": {
+            "lat": 0.0911,
+            "lng": 37.91777
+          },
+          "Mikinduri": {
+            "lat": 0.08403,
+            "lng": 37.85443
+          },
+          "Kiguchwa": {
+            "lat": 0.18719,
+            "lng": 37.87085
+          },
+          "Muthara": {
+            "lat": 0.3581,
+            "lng": 37.69085
+          },
+          "Karama": {
+            "lat": 0.36158,
+            "lng": 37.7687
+          }
+        }
+      },
+      "North Imenti": {
+        "coords": {
+          "lat": 0.05456,
+          "lng": 37.71682
+        },
+        "wards": {
+          "Municipality": {
+            "lat": 0.08747,
+            "lng": 37.62259
+          },
+          "Ntima East": {
+            "lat": 0.03254,
+            "lng": 37.67629
+          },
+          "Ntima West": {
+            "lat": 0.03288,
+            "lng": 37.63379
+          },
+          "Nyaki West": {
+            "lat": 0.10076,
+            "lng": 37.66934
+          },
+          "Nyaki East": {
+            "lat": 0.05252,
+            "lng": 37.73705
+          }
+        }
+      },
+      "Buuri": {
+        "coords": {
+          "lat": 0.08476,
+          "lng": 37.39846
+        },
+        "wards": {
+          "Timau": {
+            "lat": -0.01536,
+            "lng": 37.22635
+          },
+          "Kisima": {
+            "lat": 0.11767,
+            "lng": 37.3885
+          },
+          "Kiirua/Naari": {
+            "lat": 0.14388,
+            "lng": 37.57121
+          },
+          "Ruiri/Rwarera": {
+            "lat": 0.2221,
+            "lng": 37.59363
+          },
+          "Kibirichia": {
+            "lat": 0.04998,
+            "lng": 37.47675
+          }
+        }
+      },
+      "Central Imenti": {
+        "coords": {
+          "lat": -0.04268,
+          "lng": 37.68345
+        },
+        "wards": {
+          "Mwanganthia": {
+            "lat": -0.02986,
+            "lng": 37.5118
+          },
+          "Abothuguchi Central": {
+            "lat": -0.02371,
+            "lng": 37.73935
+          },
+          "Abothuguchi West": {
+            "lat": -0.06916,
+            "lng": 37.83552
+          },
+          "Kiagu": {
+            "lat": 0.04998,
+            "lng": 37.47675
+          }
+        }
+      },
+      "South Imenti": {
+        "coords": {
+          "lat": -0.12614,
+          "lng": 37.60866
+        },
+        "wards": {
+          "Mitunguu": {
+            "lat": -0.12237,
+            "lng": 37.79397
+          },
+          "Igoji East": {
+            "lat": -0.17309,
+            "lng": 37.69742
+          },
+          "Igoji West": {
+            "lat": -0.16229,
+            "lng": 37.54153
+          },
+          "Abogeta East": {
+            "lat": -0.12313,
+            "lng": 37.70932
+          },
+          "Abogeta West": {
+            "lat": -0.11517,
+            "lng": 37.53021
+          },
+          "Nkuene": {
+            "lat": -0.07058,
+            "lng": 37.54222
+          }
+        }
+      }
+    }
+  },
+  "Tharaka - Nithi": {
+    "coords": {
+      "lat": -0.20706,
+      "lng": 37.8703
+    },
+    "constituencies": {
+      "Maara": {
+        "coords": {
+          "lat": -0.23614,
+          "lng": 37.63192
+        },
+        "wards": {
+          "Mitheru": {
+            "lat": -0.1948,
+            "lng": 37.40087
+          },
+          "Muthambi": {
+            "lat": -0.26449,
+            "lng": 37.64221
+          },
+          "Mwimbi": {
+            "lat": -0.22517,
+            "lng": 37.76929
+          },
+          "Ganga": {
+            "lat": -0.25405,
+            "lng": 37.71437
+          },
+          "Chogoria": {
+            "lat": -0.20971,
+            "lng": 37.5354
+          }
+        }
+      },
+      "Chuka/Igambang'Ombe": {
+        "coords": {
+          "lat": -0.34001,
+          "lng": 37.67282
+        },
+        "wards": {
+          "Mariani": {
+            "lat": -0.34403,
+            "lng": 37.74733
+          },
+          "Karingani": {
+            "lat": -0.22837,
+            "lng": 37.45388
+          },
+          "Magumoni": {
+            "lat": -0.32274,
+            "lng": 37.55161
+          },
+          "Mugwe": {
+            "lat": -0.32588,
+            "lng": 37.61115
+          },
+          "Igambang'Ombe": {
+            "lat": -0.37152,
+            "lng": 37.80696
+          }
+        }
+      },
+      "Tharaka": {
+        "coords": {
+          "lat": -0.1435,
+          "lng": 38.03161
+        },
+        "wards": {
+          "Gatunga": {
+            "lat": -0.12693,
+            "lng": 38.12744
+          },
+          "Mukothima": {
+            "lat": 0.00197,
+            "lng": 38.05181
+          },
+          "Nkondi": {
+            "lat": -0.04623,
+            "lng": 37.96745
+          },
+          "Chiakariga": {
+            "lat": -0.28615,
+            "lng": 37.90288
+          },
+          "Marimanti": {
+            "lat": -0.17416,
+            "lng": 37.94764
+          }
+        }
+      }
+    }
+  },
+  "Embu": {
+    "coords": {
+      "lat": -0.60397,
+      "lng": 37.6265
+    },
+    "constituencies": {
+      "Manyatta": {
+        "coords": {
+          "lat": -0.419,
+          "lng": 37.46052
+        },
+        "wards": {
+          "Ruguru/Ngandori": {
+            "lat": -0.25322,
+            "lng": 37.3927
+          },
+          "Kithimu": {
+            "lat": -0.50739,
+            "lng": 37.53507
+          },
+          "Nginda": {
+            "lat": -0.33223,
+            "lng": 37.40969
+          },
+          "Mbeti North": {
+            "lat": -0.5353,
+            "lng": 37.49551
+          },
+          "Kirimari": {
+            "lat": -0.503,
+            "lng": 37.4467
+          },
+          "Gaturi South": {
+            "lat": -0.47305,
+            "lng": 37.50385
+          }
+        }
+      },
+      "Runyenjes": {
+        "coords": {
+          "lat": -0.40544,
+          "lng": 37.56187
+        },
+        "wards": {
+          "Gaturi North": {
+            "lat": -0.42853,
+            "lng": 37.51165
+          },
+          "Kagaari South": {
+            "lat": -0.48839,
+            "lng": 37.61183
+          },
+          "Central  Ward": {
+            "lat": -0.42896,
+            "lng": 37.57249
+          },
+          "Kagaari North": {
+            "lat": -0.32606,
+            "lng": 37.47504
+          },
+          "Kyeni North": {
+            "lat": -0.33931,
+            "lng": 37.5279
+          },
+          "Kyeni South": {
+            "lat": -0.44673,
+            "lng": 37.64955
+          }
+        }
+      },
+      "Mbeere South": {
+        "coords": {
+          "lat": -0.74582,
+          "lng": 37.61001
+        },
+        "wards": {
+          "Mwea": {
+            "lat": -0.79874,
+            "lng": 37.37675
+          },
+          "Makima": {
+            "lat": -0.81024,
+            "lng": 37.53675
+          },
+          "Mbeti South": {
+            "lat": -0.6557,
+            "lng": 37.54554
+          },
+          "Mavuria": {
+            "lat": -0.73141,
+            "lng": 37.68516
+          },
+          "Kiambere": {
+            "lat": -0.71912,
+            "lng": 37.82335
+          }
+        }
+      },
+      "Mbeere North": {
+        "coords": {
+          "lat": -0.54194,
+          "lng": 37.76821
+        },
+        "wards": {
+          "Nthawa": {
+            "lat": -0.56701,
+            "lng": 37.62136
+          },
+          "Muminji": {
+            "lat": -0.60992,
+            "lng": 37.77217
+          },
+          "Evurore": {
+            "lat": -0.48903,
+            "lng": 37.81368
+          }
+        }
+      }
+    }
+  },
+  "Kitui": {
+    "coords": {
+      "lat": -1.49104,
+      "lng": 38.40692
+    },
+    "constituencies": {
+      "Mwingi North": {
+        "coords": {
+          "lat": -0.46394,
+          "lng": 38.29993
+        },
+        "wards": {
+          "Ngomeni": {
+            "lat": -0.56443,
+            "lng": 38.52335
+          },
+          "Kyuso": {
+            "lat": -0.54015,
+            "lng": 38.20815
+          },
+          "Mumoni": {
+            "lat": -0.59235,
+            "lng": 38.00109
+          },
+          "Tseikuru": {
+            "lat": -0.25725,
+            "lng": 38.34294
+          },
+          "Tharaka": {
+            "lat": -0.36508,
+            "lng": 38.05607
+          }
+        }
+      },
+      "Mwingi West": {
+        "coords": {
+          "lat": -0.97153,
+          "lng": 37.95257
+        },
+        "wards": {
+          "Kyome/Thaana": {
+            "lat": -0.97398,
+            "lng": 37.93256
+          },
+          "Nguutani": {
+            "lat": -1.09426,
+            "lng": 37.91984
+          },
+          "Migwani": {
+            "lat": -1.08365,
+            "lng": 38.07743
+          },
+          "Kiomo/Kyethani": {
+            "lat": -0.86638,
+            "lng": 37.97201
+          }
+        }
+      },
+      "Mwingi Central": {
+        "coords": {
+          "lat": -0.92509,
+          "lng": 38.45225
+        },
+        "wards": {
+          "Central": {
+            "lat": -0.98022,
+            "lng": 38.09262
+          },
+          "Kivou": {
+            "lat": -0.91809,
+            "lng": 38.12763
+          },
+          "Nguni": {
+            "lat": -0.8595,
+            "lng": 38.60855
+          },
+          "Nuu": {
+            "lat": -1.03841,
+            "lng": 38.44337
+          },
+          "Mui": {
+            "lat": -1.03262,
+            "lng": 38.22754
+          },
+          "Waita": {
+            "lat": -0.80296,
+            "lng": 38.14601
+          }
+        }
+      },
+      "Kitui West": {
+        "coords": {
+          "lat": -1.40762,
+          "lng": 37.85507
+        },
+        "wards": {
+          "Mutonguni": {
+            "lat": -1.1885,
+            "lng": 37.98337
+          },
+          "Kauwi": {
+            "lat": -1.2,
+            "lng": 37.8467
+          },
+          "Matinyani": {
+            "lat": -1.29929,
+            "lng": 37.98037
+          },
+          "Kwa Mutonga/Kithumula": {
+            "lat": -1.29396,
+            "lng": 37.88955
+          }
+        }
+      },
+      "Kitui Rural": {
+        "coords": {
+          "lat": -1.56441,
+          "lng": 38.02141
+        },
+        "wards": {
+          "Kisasi": {
+            "lat": -1.58603,
+            "lng": 37.98702
+          },
+          "Mbitini": {
+            "lat": -1.54421,
+            "lng": 38.08768
+          },
+          "Kwavonza/Yatta": {
+            "lat": -1.34796,
+            "lng": 37.769
+          },
+          "Kanyangi": {
+            "lat": -1.77422,
+            "lng": 37.93045
+          }
+        }
+      },
+      "Kitui Central": {
+        "coords": {
+          "lat": -1.37534,
+          "lng": 38.01319
+        },
+        "wards": {
+          "Miambani": {
+            "lat": -1.25456,
+            "lng": 38.11336
+          },
+          "Township": {
+            "lat": -1.36518,
+            "lng": 38.00702
+          },
+          "Kyangwithya West": {
+            "lat": -1.42005,
+            "lng": 37.92363
+          },
+          "Mulango": {
+            "lat": -1.50228,
+            "lng": 37.96158
+          },
+          "Kyangwithya East": {
+            "lat": -1.32816,
+            "lng": 38.05184
+          }
+        }
+      },
+      "Kitui East": {
+        "coords": {
+          "lat": -1.37292,
+          "lng": 38.50665
+        },
+        "wards": {
+          "Zombe/Mwitika": {
+            "lat": -1.46501,
+            "lng": 38.37057
+          },
+          "Nzambani": {
+            "lat": -1.42341,
+            "lng": 38.06402
+          },
+          "Chuluni": {
+            "lat": -1.46581,
+            "lng": 38.13841
+          },
+          "Voo/Kyamatu": {
+            "lat": -1.62656,
+            "lng": 38.3377
+          },
+          "Endau/Malalani": {
+            "lat": -1.2708,
+            "lng": 38.7114
+          },
+          "Mutito/Kaliku": {
+            "lat": -1.26814,
+            "lng": 38.29672
+          }
+        }
+      },
+      "Kitui South": {
+        "coords": {
+          "lat": -2.16782,
+          "lng": 38.54132
+        },
+        "wards": {
+          "Ikanga/Kyatune": {
+            "lat": -1.72546,
+            "lng": 38.08214
+          },
+          "Mutomo": {
+            "lat": -1.82626,
+            "lng": 38.18603
+          },
+          "Mutha": {
+            "lat": -1.84557,
+            "lng": 38.70578
+          },
+          "Ikutha": {
+            "lat": -2.21526,
+            "lng": 38.36452
+          },
+          "Kanziko": {
+            "lat": -2.11533,
+            "lng": 38.45231
+          },
+          "Athi": {
+            "lat": -2.58538,
+            "lng": 38.50078
+          }
+        }
+      }
+    }
+  },
+  "Machakos": {
+    "coords": {
+      "lat": -1.27951,
+      "lng": 37.41268
+    },
+    "constituencies": {
+      "Masinga": {
+        "coords": {
+          "lat": -0.9475,
+          "lng": 37.60763
+        },
+        "wards": {
+          "Kivaa": {
+            "lat": -0.93189,
+            "lng": 37.76392
+          },
+          "Masinga Central": {
+            "lat": -0.98145,
+            "lng": 37.63651
+          },
+          "Ekalakala": {
+            "lat": -0.97803,
+            "lng": 37.51094
+          },
+          "Muthesya": {
+            "lat": -0.96459,
+            "lng": 37.40709
+          },
+          "Ndithini": {
+            "lat": -0.8748,
+            "lng": 37.34208
+          }
+        }
+      },
+      "Yatta": {
+        "coords": {
+          "lat": -1.23758,
+          "lng": 37.58111
+        },
+        "wards": {
+          "Ndalani": {
+            "lat": -1.05966,
+            "lng": 37.45988
+          },
+          "Matuu": {
+            "lat": -1.13693,
+            "lng": 37.5566
+          },
+          "Kithimani": {
+            "lat": -1.16799,
+            "lng": 37.45552
+          },
+          "Ikombe": {
+            "lat": -1.27343,
+            "lng": 37.62102
+          },
+          "Katangi": {
+            "lat": -1.41716,
+            "lng": 37.72571
+          }
+        }
+      },
+      "Kangundo": {
+        "coords": {
+          "lat": -1.34168,
+          "lng": 37.35875
+        },
+        "wards": {
+          "Kangundo North": {
+            "lat": -1.29726,
+            "lng": 37.3823
+          },
+          "Kangundo Central": {
+            "lat": -1.31229,
+            "lng": 37.3461
+          },
+          "Kangundo East": {
+            "lat": -1.36358,
+            "lng": 37.38062
+          },
+          "Kangundo West": {
+            "lat": -1.36305,
+            "lng": 37.32596
+          }
+        }
+      },
+      "Matungulu": {
+        "coords": {
+          "lat": -1.21006,
+          "lng": 37.24908
+        },
+        "wards": {
+          "Tala": {
+            "lat": -1.27111,
+            "lng": 37.31128
+          },
+          "Matungulu North": {
+            "lat": -1.14317,
+            "lng": 37.28775
+          },
+          "Matungulu East": {
+            "lat": -1.2115,
+            "lng": 37.34385
+          },
+          "Matungulu West": {
+            "lat": -1.26396,
+            "lng": 37.20578
+          },
+          "Kyeleni": {
+            "lat": -1.1434,
+            "lng": 37.21014
+          }
+        }
+      },
+      "Kathiani": {
+        "coords": {
+          "lat": -1.4179,
+          "lng": 37.29873
+        },
+        "wards": {
+          "Mitaboni": {
+            "lat": -1.35896,
+            "lng": 37.25743
+          },
+          "Kathiani Central": {
+            "lat": -1.41096,
+            "lng": 37.30824
+          },
+          "Upper Kaewa/Iveti": {
+            "lat": -1.47054,
+            "lng": 37.31491
+          },
+          "Lower Kaewa/Kaani": {
+            "lat": -1.47995,
+            "lng": 37.35
+          }
+        }
+      },
+      "Mavoko": {
+        "coords": {
+          "lat": -1.43836,
+          "lng": 37.0594
+        },
+        "wards": {
+          "Athi River": {
+            "lat": -1.45393,
+            "lng": 36.94745
+          },
+          "Kinanie": {
+            "lat": -1.5042,
+            "lng": 37.06857
+          },
+          "Muthwani": {
+            "lat": -1.36383,
+            "lng": 37.07837
+          },
+          "Syokimau/Mulolongo": {
+            "lat": -1.36434,
+            "lng": 36.93511
+          }
+        }
+      },
+      "Machakos Town": {
+        "coords": {
+          "lat": -1.58948,
+          "lng": 37.22609
+        },
+        "wards": {
+          "Kalama": {
+            "lat": -1.60166,
+            "lng": 37.31827
+          },
+          "Mua": {
+            "lat": -1.50899,
+            "lng": 37.20314
+          },
+          "Mutituni": {
+            "lat": -1.42376,
+            "lng": 37.25084
+          },
+          "Machakos Central": {
+            "lat": -1.5075,
+            "lng": 37.28081
+          },
+          "Mumbuni North": {
+            "lat": -1.48147,
+            "lng": 37.2552
+          },
+          "Muvuti/Kiima-Kimwe": {
+            "lat": -1.53694,
+            "lng": 37.29109
+          },
+          "Kola": {
+            "lat": -1.66983,
+            "lng": 37.3242
+          }
+        }
+      },
+      "Mwala": {
+        "coords": {
+          "lat": -1.42078,
+          "lng": 37.5251
+        },
+        "wards": {
+          "Mbiuni": {
+            "lat": -1.23869,
+            "lng": 37.41656
+          },
+          "Makutano/ Mwala": {
+            "lat": -1.34663,
+            "lng": 37.47271
+          },
+          "Masii": {
+            "lat": -1.45713,
+            "lng": 37.42794
+          },
+          "Muthetheni": {
+            "lat": -1.49797,
+            "lng": 37.5299
+          },
+          "Wamunyu": {
+            "lat": -1.41125,
+            "lng": 37.58041
+          },
+          "Kibauni": {
+            "lat": -1.54326,
+            "lng": 37.66958
+          }
+        }
+      }
+    }
+  },
+  "Makueni": {
+    "coords": {
+      "lat": -2.15768,
+      "lng": 37.78825
+    },
+    "constituencies": {
+      "Mbooni": {
+        "coords": {
+          "lat": -1.65448,
+          "lng": 37.59695
+        },
+        "wards": {
+          "Tulimani": {
+            "lat": -1.57773,
+            "lng": 37.40897
+          },
+          "Mbooni": {
+            "lat": -1.64444,
+            "lng": 37.44176
+          },
+          "Kithungo/Kitundu": {
+            "lat": -1.68821,
+            "lng": 37.4779
+          },
+          "Kiteta/Kisau": {
+            "lat": -1.6049,
+            "lng": 37.52398
+          },
+          "Waia-Kako": {
+            "lat": -1.67148,
+            "lng": 37.62064
+          },
+          "Kalawa": {
+            "lat": -1.68739,
+            "lng": 37.7539
+          }
+        }
+      },
+      "Kilome": {
+        "coords": {
+          "lat": -1.84792,
+          "lng": 37.28473
+        },
+        "wards": {
+          "Kasikeu": {
+            "lat": -1.95101,
+            "lng": 37.3638
+          },
+          "Mukaa": {
+            "lat": -1.84333,
+            "lng": 37.32531
+          },
+          "Kiima Kiu/Kalanzoni": {
+            "lat": -1.78354,
+            "lng": 37.22749
+          }
+        }
+      },
+      "Kaiti": {
+        "coords": {
+          "lat": -1.77505,
+          "lng": 37.43904
+        },
+        "wards": {
+          "Ukia": {
+            "lat": -1.75918,
+            "lng": 37.51297
+          },
+          "Kee": {
+            "lat": -1.72624,
+            "lng": 37.35958
+          },
+          "Kilungu": {
+            "lat": -1.78664,
+            "lng": 37.37253
+          },
+          "Ilima": {
+            "lat": -1.82654,
+            "lng": 37.42892
+          }
+        }
+      },
+      "Makueni": {
+        "coords": {
+          "lat": -1.93207,
+          "lng": 37.71191
+        },
+        "wards": {
+          "Wote": {
+            "lat": -1.79901,
+            "lng": 37.5944
+          },
+          "Muvau/Kikuomini": {
+            "lat": -1.85734,
+            "lng": 37.65272
+          },
+          "Mavindini": {
+            "lat": -1.854,
+            "lng": 37.81064
+          },
+          "Kitise/Kithuki": {
+            "lat": -2.02572,
+            "lng": 37.87548
+          },
+          "Kathonzweni": {
+            "lat": -1.98183,
+            "lng": 37.74913
+          },
+          "Nzaui/Kilili/Kalamba": {
+            "lat": -1.91538,
+            "lng": 37.54036
+          },
+          "Mbitini": {
+            "lat": -1.97035,
+            "lng": 37.45287
+          }
+        }
+      },
+      "Kibwezi West": {
+        "coords": {
+          "lat": -2.25599,
+          "lng": 37.80484
+        },
+        "wards": {
+          "Makindu": {
+            "lat": -2.24567,
+            "lng": 37.78107
+          },
+          "Nguumo": {
+            "lat": -2.40062,
+            "lng": 37.84947
+          },
+          "Kikumbulyu North": {
+            "lat": -2.26228,
+            "lng": 38.02049
+          },
+          "Kikumbulyu South": {
+            "lat": -2.36505,
+            "lng": 37.99592
+          },
+          "Nguu/Masumba": {
+            "lat": -2.07099,
+            "lng": 37.62841
+          },
+          "Emali/Mulala": {
+            "lat": -2.03159,
+            "lng": 37.50482
+          }
+        }
+      },
+      "Kibwezi East": {
+        "coords": {
+          "lat": -2.61042,
+          "lng": 38.14571
+        },
+        "wards": {
+          "Masongaleni": {
+            "lat": -2.45139,
+            "lng": 38.16012
+          },
+          "Mtito Andei": {
+            "lat": -2.70449,
+            "lng": 38.29327
+          },
+          "Thange": {
+            "lat": -2.50821,
+            "lng": 37.9555
+          },
+          "Ivingoni/Nzambani": {
+            "lat": -2.6669,
+            "lng": 38.00544
+          }
+        }
+      }
+    }
+  },
+  "Nyandarua": {
+    "coords": {
+      "lat": -0.32208,
+      "lng": 36.48287
+    },
+    "constituencies": {
+      "Kinangop": {
+        "coords": {
+          "lat": -0.64655,
+          "lng": 36.5929
+        },
+        "wards": {
+          "Engineer": {
+            "lat": -0.61769,
+            "lng": 36.54928
+          },
+          "Gathara": {
+            "lat": -0.61934,
+            "lng": 36.63703
+          },
+          "North Kinangop": {
+            "lat": -0.51738,
+            "lng": 36.62244
+          },
+          "Murungaru": {
+            "lat": -0.53902,
+            "lng": 36.5027
+          },
+          "Njabini\\Kiburu": {
+            "lat": -0.7199,
+            "lng": 36.67663
+          },
+          "Nyakio": {
+            "lat": -0.77224,
+            "lng": 36.62635
+          },
+          "Githabai": {
+            "lat": -0.7263,
+            "lng": 36.57529
+          },
+          "Magumu": {
+            "lat": -0.84553,
+            "lng": 36.57871
+          }
+        }
+      },
+      "Kipipiri": {
+        "coords": {
+          "lat": -0.38421,
+          "lng": 36.50743
+        },
+        "wards": {
+          "Wanjohi": {
+            "lat": -0.29977,
+            "lng": 36.51276
+          },
+          "Kipipiri": {
+            "lat": -0.39839,
+            "lng": 36.46431
+          },
+          "Geta": {
+            "lat": -0.41061,
+            "lng": 36.59108
+          },
+          "Githioro": {
+            "lat": -0.47491,
+            "lng": 36.48048
+          }
+        }
+      },
+      "Ol Kalou": {
+        "coords": {
+          "lat": -0.27925,
+          "lng": 36.3348
+        },
+        "wards": {
+          "Karau": {
+            "lat": -0.31279,
+            "lng": 36.33846
+          },
+          "Kanjuiri Range": {
+            "lat": -0.29483,
+            "lng": 36.26924
+          },
+          "Mirangine": {
+            "lat": -0.19433,
+            "lng": 36.23952
+          },
+          "Kaimbaga": {
+            "lat": -0.3334,
+            "lng": 36.39819
+          },
+          "Rurii": {
+            "lat": -0.20793,
+            "lng": 36.37819
+          }
+        }
+      },
+      "Ol Jorok": {
+        "coords": {
+          "lat": -0.09328,
+          "lng": 36.33382
+        },
+        "wards": {
+          "Gathanji": {
+            "lat": -0.03594,
+            "lng": 36.30022
+          },
+          "Gatimu": {
+            "lat": -0.01529,
+            "lng": 36.37775
+          },
+          "Weru": {
+            "lat": -0.11341,
+            "lng": 36.39394
+          },
+          "Charagita": {
+            "lat": -0.1314,
+            "lng": 36.28735
+          }
+        }
+      },
+      "Ndaragwa": {
+        "coords": {
+          "lat": -0.09184,
+          "lng": 36.52972
+        },
+        "wards": {
+          "Leshau/Pondo": {
+            "lat": 0.06384,
+            "lng": 36.48488
+          },
+          "Kiriita": {
+            "lat": 0.00916,
+            "lng": 36.44037
+          },
+          "Central": {
+            "lat": -0.08166,
+            "lng": 36.50201
+          },
+          "Shamata": {
+            "lat": -0.18927,
+            "lng": 36.55245
+          }
+        }
+      }
+    }
+  },
+  "Nyeri": {
+    "coords": {
+      "lat": -0.34292,
+      "lng": 36.95648
+    },
+    "constituencies": {
+      "Tetu": {
+        "coords": {
+          "lat": -0.46011,
+          "lng": 36.83065
+        },
+        "wards": {
+          "Dedan Kimanthi": {
+            "lat": -0.43677,
+            "lng": 36.77721
+          },
+          "Wamagana": {
+            "lat": -0.48048,
+            "lng": 36.871
+          },
+          "Aguthi-Gaaki": {
+            "lat": -0.48962,
+            "lng": 37.01805
+          }
+        }
+      },
+      "Kieni": {
+        "coords": {
+          "lat": -0.22438,
+          "lng": 37.13057
+        },
+        "wards": {
+          "Mweiga": {
+            "lat": -0.36102,
+            "lng": 36.78955
+          },
+          "Naromoru Kiamathaga": {
+            "lat": -0.15636,
+            "lng": 37.11443
+          },
+          "Mwiyogo/Endarasha": {
+            "lat": -0.28543,
+            "lng": 36.85951
+          },
+          "Mugunda": {
+            "lat": -0.1802,
+            "lng": 36.74961
+          },
+          "Gatarakwa": {
+            "lat": -0.28142,
+            "lng": 36.72879
+          },
+          "Thegu River": {
+            "lat": -0.27065,
+            "lng": 37.05878
+          },
+          "Kabaru": {
+            "lat": -0.25046,
+            "lng": 37.15398
+          },
+          "Gakawa": {
+            "lat": -0.08094,
+            "lng": 37.10603
+          }
+        }
+      },
+      "Mathira": {
+        "coords": {
+          "lat": -0.39265,
+          "lng": 37.14862
+        },
+        "wards": {
+          "Ruguru": {
+            "lat": -0.28796,
+            "lng": 37.19054
+          },
+          "Magutu": {
+            "lat": -0.34213,
+            "lng": 37.17693
+          },
+          "Iriaini": {
+            "lat": -0.41626,
+            "lng": 37.18022
+          },
+          "Konyu": {
+            "lat": -0.5136,
+            "lng": 37.12371
+          },
+          "Kirimukuyu": {
+            "lat": -0.46395,
+            "lng": 37.07708
+          },
+          "Karatina Town": {
+            "lat": -0.44531,
+            "lng": 37.11111
+          }
+        }
+      },
+      "Othaya": {
+        "coords": {
+          "lat": -0.54588,
+          "lng": 36.83315
+        },
+        "wards": {
+          "Mahiga": {
+            "lat": -0.51139,
+            "lng": 36.79993
+          },
+          "Iria-Ini": {
+            "lat": -0.54135,
+            "lng": 36.83193
+          },
+          "Chinga": {
+            "lat": -0.57306,
+            "lng": 36.82966
+          },
+          "Karima": {
+            "lat": -0.5362,
+            "lng": 36.97151
+          }
+        }
+      },
+      "Mukurweini": {
+        "coords": {
+          "lat": -0.57835,
+          "lng": 37.08371
+        },
+        "wards": {
+          "Gikondi": {
+            "lat": -0.59206,
+            "lng": 37.06207
+          },
+          "Rugi": {
+            "lat": -0.59181,
+            "lng": 37.11178
+          },
+          "Mukurwe-Ini West": {
+            "lat": -0.53697,
+            "lng": 37.02086
+          },
+          "Mukurwe-Ini Central": {
+            "lat": -0.56125,
+            "lng": 37.10617
+          }
+        }
+      },
+      "Nyeri Town": {
+        "coords": {
+          "lat": -0.4214,
+          "lng": 36.96751
+        },
+        "wards": {
+          "Kiganjo/Mathari": {
+            "lat": -0.39093,
+            "lng": 36.9651
+          },
+          "Rware": {
+            "lat": -0.41486,
+            "lng": 36.95205
+          },
+          "Gatitu/Muruguru": {
+            "lat": -0.44066,
+            "lng": 37.01017
+          },
+          "Ruring'U": {
+            "lat": -0.444,
+            "lng": 36.96573
+          },
+          "Kamakwa/Mukaro": {
+            "lat": -0.43475,
+            "lng": 36.91835
+          }
+        }
+      }
+    }
+  },
+  "Kirinyaga": {
+    "coords": {
+      "lat": -0.52475,
+      "lng": 37.31987
+    },
+    "constituencies": {
+      "Mwea": {
+        "coords": {
+          "lat": -0.65907,
+          "lng": 37.36694
+        },
+        "wards": {
+          "Mutithi": {
+            "lat": -0.6973,
+            "lng": 37.28051
+          },
+          "Kangai": {
+            "lat": -0.61436,
+            "lng": 37.29808
+          },
+          "Thiba": {
+            "lat": -0.67612,
+            "lng": 37.32782
+          },
+          "Wamumu": {
+            "lat": -0.73499,
+            "lng": 37.3772
+          },
+          "Nyangati": {
+            "lat": -0.59034,
+            "lng": 37.34751
+          },
+          "Murinduko": {
+            "lat": -0.6152,
+            "lng": 37.43475
+          },
+          "Gathigiriri": {
+            "lat": -0.65773,
+            "lng": 37.3913
+          },
+          "Tebere": {
+            "lat": -0.67445,
+            "lng": 37.3659
+          }
+        }
+      },
+      "Gichugu": {
+        "coords": {
+          "lat": -0.4008,
+          "lng": 37.34855
+        },
+        "wards": {
+          "Kabare": {
+            "lat": -0.3944,
+            "lng": 37.3076
+          },
+          "Baragwi": {
+            "lat": -0.49903,
+            "lng": 37.34647
+          },
+          "Njukiini": {
+            "lat": -0.50948,
+            "lng": 37.40058
+          },
+          "Ngariama": {
+            "lat": -0.35914,
+            "lng": 37.37752
+          },
+          "Karumandi": {
+            "lat": -0.35596,
+            "lng": 37.33881
+          }
+        }
+      },
+      "Ndia": {
+        "coords": {
+          "lat": -0.54688,
+          "lng": 37.20687
+        },
+        "wards": {
+          "Mukure": {
+            "lat": -0.36985,
+            "lng": 37.22739
+          },
+          "Kiine": {
+            "lat": -0.55148,
+            "lng": 37.20415
+          },
+          "Kariti": {
+            "lat": -0.61177,
+            "lng": 37.19205
+          }
+        }
+      },
+      "Kirinyaga Central": {
+        "coords": {
+          "lat": -0.43967,
+          "lng": 37.26863
+        },
+        "wards": {
+          "Mutira": {
+            "lat": -0.37729,
+            "lng": 37.24796
+          },
+          "Kanyekini": {
+            "lat": -0.55041,
+            "lng": 37.27595
+          },
+          "Kerugoya": {
+            "lat": -0.49472,
+            "lng": 37.28502
+          },
+          "Inoi": {
+            "lat": -0.37992,
+            "lng": 37.27052
+          }
+        }
+      }
+    }
+  },
+  "Murang'A": {
+    "coords": {
+      "lat": -0.80959,
+      "lng": 37.03272
+    },
+    "constituencies": {
+      "Kangema": {
+        "coords": {
+          "lat": -0.67431,
+          "lng": 36.86598
+        },
+        "wards": {
+          "Kanyenya-Ini": {
+            "lat": -0.6881,
+            "lng": 36.83108
+          },
+          "Muguru": {
+            "lat": -0.68092,
+            "lng": 37.01605
+          },
+          "Rwathia": {
+            "lat": -0.64448,
+            "lng": 36.81674
+          }
+        }
+      },
+      "Mathioya": {
+        "coords": {
+          "lat": -0.61998,
+          "lng": 36.91049
+        },
+        "wards": {
+          "Gitugi": {
+            "lat": -0.64899,
+            "lng": 36.99991
+          },
+          "Kiru": {
+            "lat": -0.60137,
+            "lng": 36.83698
+          },
+          "Kamacharia": {
+            "lat": -0.59715,
+            "lng": 37.00791
+          }
+        }
+      },
+      "Kiharu": {
+        "coords": {
+          "lat": -0.71719,
+          "lng": 37.08892
+        },
+        "wards": {
+          "Wangu": {
+            "lat": -0.71239,
+            "lng": 37.02481
+          },
+          "Mugoiri": {
+            "lat": -0.75197,
+            "lng": 37.03284
+          },
+          "Mbiri": {
+            "lat": -0.72817,
+            "lng": 37.18849
+          },
+          "Township": {
+            "lat": -0.71835,
+            "lng": 37.15088
+          },
+          "Murarandia": {
+            "lat": -0.7269,
+            "lng": 36.92449
+          },
+          "Gaturi": {
+            "lat": -0.65682,
+            "lng": 37.11762
+          }
+        }
+      },
+      "Kigumo": {
+        "coords": {
+          "lat": -0.79189,
+          "lng": 36.92434
+        },
+        "wards": {
+          "Kahumbu": {
+            "lat": -0.85429,
+            "lng": 37.08277
+          },
+          "Muthithi": {
+            "lat": -0.83034,
+            "lng": 37.08496
+          },
+          "Kigumo": {
+            "lat": -0.80502,
+            "lng": 36.98822
+          },
+          "Kangari": {
+            "lat": -0.77061,
+            "lng": 36.83288
+          },
+          "Kinyona": {
+            "lat": -0.7429,
+            "lng": 36.86343
+          }
+        }
+      },
+      "Maragwa": {
+        "coords": {
+          "lat": -0.87458,
+          "lng": 37.18107
+        },
+        "wards": {
+          "Kimorori/Wempa": {
+            "lat": -0.94327,
+            "lng": 37.16644
+          },
+          "Makuyu": {
+            "lat": -0.90783,
+            "lng": 37.24088
+          },
+          "Kambiti": {
+            "lat": -0.80026,
+            "lng": 37.21639
+          },
+          "Kamahuha": {
+            "lat": -0.8344,
+            "lng": 37.1736
+          },
+          "Ichagaki": {
+            "lat": -0.80171,
+            "lng": 37.12233
+          },
+          "Nginda": {
+            "lat": -0.78063,
+            "lng": 37.08143
+          }
+        }
+      },
+      "Kandara": {
+        "coords": {
+          "lat": -0.88748,
+          "lng": 37.01795
+        },
+        "wards": {
+          "Ng'Araria": {
+            "lat": -0.93032,
+            "lng": 37.0259
+          },
+          "Muruka": {
+            "lat": -0.92139,
+            "lng": 37.05604
+          },
+          "Kagundu-Ini": {
+            "lat": -0.90006,
+            "lng": 37.07083
+          },
+          "Gaichanjiru": {
+            "lat": -0.86735,
+            "lng": 37.05665
+          },
+          "Ithiru": {
+            "lat": -0.87497,
+            "lng": 36.98837
+          },
+          "Ruchu": {
+            "lat": -0.82649,
+            "lng": 36.92238
+          }
+        }
+      },
+      "Gatanga": {
+        "coords": {
+          "lat": -0.88963,
+          "lng": 36.90972
+        },
+        "wards": {
+          "Ithanga": {
+            "lat": -0.98521,
+            "lng": 37.3445
+          },
+          "Kakuzi/Mitubiri": {
+            "lat": -1.01507,
+            "lng": 37.23874
+          },
+          "Mugumo-Ini": {
+            "lat": -0.97687,
+            "lng": 37.03091
+          },
+          "Kihumbu-Ini": {
+            "lat": -0.91565,
+            "lng": 36.97425
+          },
+          "Gatanga": {
+            "lat": -0.90531,
+            "lng": 36.92146
+          },
+          "Kariara": {
+            "lat": -0.80741,
+            "lng": 36.80468
+          }
+        }
+      }
+    }
+  },
+  "Kiambu": {
+    "coords": {
+      "lat": -1.06871,
+      "lng": 36.82356
+    },
+    "constituencies": {
+      "Gatundu South": {
+        "coords": {
+          "lat": -0.97226,
+          "lng": 36.82376
+        },
+        "wards": {
+          "Kiamwangi": {
+            "lat": -1.02568,
+            "lng": 36.87204
+          },
+          "Kiganjo": {
+            "lat": -0.97171,
+            "lng": 36.79791
+          },
+          "Ndarugu": {
+            "lat": -0.90882,
+            "lng": 36.76083
+          },
+          "Ngenda": {
+            "lat": -1.00536,
+            "lng": 36.89518
+          }
+        }
+      },
+      "Gatundu North": {
+        "coords": {
+          "lat": -0.90886,
+          "lng": 36.82942
+        },
+        "wards": {
+          "Gituamba": {
+            "lat": -0.87776,
+            "lng": 36.82315
+          },
+          "Githobokoni": {
+            "lat": -0.88224,
+            "lng": 36.7728
+          },
+          "Chania": {
+            "lat": -0.94963,
+            "lng": 36.92425
+          },
+          "Mang'U": {
+            "lat": -0.98575,
+            "lng": 36.93514
+          }
+        }
+      },
+      "Juja": {
+        "coords": {
+          "lat": -1.11244,
+          "lng": 37.03352
+        },
+        "wards": {
+          "Murera": {
+            "lat": -1.12717,
+            "lng": 36.98236
+          },
+          "Theta": {
+            "lat": -1.08048,
+            "lng": 36.95011
+          },
+          "Juja": {
+            "lat": -1.07044,
+            "lng": 36.98553
+          },
+          "Witeithie": {
+            "lat": -1.04119,
+            "lng": 37.00522
+          },
+          "Kalimoni": {
+            "lat": -1.13128,
+            "lng": 37.09422
+          }
+        }
+      },
+      "Thika Town": {
+        "coords": {
+          "lat": -1.06596,
+          "lng": 37.1627
+        },
+        "wards": {
+          "Township": {
+            "lat": -1.0162,
+            "lng": 37.02156
+          },
+          "Kamenu": {
+            "lat": -1.06343,
+            "lng": 37.09788
+          },
+          "Hospital": {
+            "lat": -1.05749,
+            "lng": 37.1364
+          },
+          "Gatuanyaga": {
+            "lat": -1.07464,
+            "lng": 37.17933
+          },
+          "Ngoliba": {
+            "lat": -1.05887,
+            "lng": 37.28985
+          }
+        }
+      },
+      "Ruiru": {
+        "coords": {
+          "lat": -1.18498,
+          "lng": 37.00336
+        },
+        "wards": {
+          "Gitothua": {
+            "lat": -1.14408,
+            "lng": 36.92893
+          },
+          "Biashara": {
+            "lat": -1.11444,
+            "lng": 36.90644
+          },
+          "Gatongora": null,
+          "Kahawa Sukari": null,
+          "Kahawa Wendani": null,
+          "Kiuu": {
+            "lat": -1.19943,
+            "lng": 37.0312
+          },
+          "Mwiki": null,
+          "Mihoko": null
+        }
+      },
+      "Githunguri": {
+        "coords": {
+          "lat": -1.07018,
+          "lng": 36.79497
+        },
+        "wards": {
+          "Githunguri": {
+            "lat": -1.05964,
+            "lng": 36.78003
+          },
+          "Githiga": {
+            "lat": -1.06934,
+            "lng": 36.7226
+          },
+          "Ikinu": {
+            "lat": -1.10349,
+            "lng": 36.8039
+          },
+          "Ngewa": {
+            "lat": -1.07436,
+            "lng": 36.83726
+          },
+          "Komothai": {
+            "lat": -1.03404,
+            "lng": 36.83552
+          }
+        }
+      },
+      "Kiambu": {
+        "coords": {
+          "lat": -1.15995,
+          "lng": 36.84172
+        },
+        "wards": {
+          "Ting'Ang'A": {
+            "lat": -1.13671,
+            "lng": 36.85464
+          },
+          "Ndumberi": {
+            "lat": -1.15763,
+            "lng": 36.80042
+          },
+          "Riabai": {
+            "lat": -1.15937,
+            "lng": 36.83543
+          },
+          "Township": {
+            "lat": -1.18607,
+            "lng": 36.8417
+          }
+        }
+      },
+      "Kiambaa": {
+        "coords": {
+          "lat": -1.16514,
+          "lng": 36.76087
+        },
+        "wards": {
+          "Cianda": {
+            "lat": -1.1307,
+            "lng": 36.76253
+          },
+          "Karuri": {
+            "lat": -1.16614,
+            "lng": 36.75126
+          },
+          "Ndenderu": {
+            "lat": -1.19159,
+            "lng": 36.74536
+          },
+          "Muchatha": {
+            "lat": -1.18016,
+            "lng": 36.77809
+          },
+          "Kihara": {
+            "lat": -1.20987,
+            "lng": 36.76587
+          }
+        }
+      },
+      "Kabete": {
+        "coords": {
+          "lat": -1.21735,
+          "lng": 36.69928
+        },
+        "wards": {
+          "Gitaru": {
+            "lat": -1.22763,
+            "lng": 36.69157
+          },
+          "Muguga": {
+            "lat": -1.20038,
+            "lng": 36.67482
+          },
+          "Nyadhuna": {
+            "lat": -1.19534,
+            "lng": 36.7084
+          },
+          "Kabete": {
+            "lat": -1.22281,
+            "lng": 36.72496
+          },
+          "Uthiru": {
+            "lat": -1.24751,
+            "lng": 36.71515
+          }
+        }
+      },
+      "Kikuyu": {
+        "coords": {
+          "lat": -1.24851,
+          "lng": 36.61364
+        },
+        "wards": {
+          "Karai": {
+            "lat": -1.27115,
+            "lng": 36.64643
+          },
+          "Nachu": {
+            "lat": -1.24685,
+            "lng": 36.57954
+          },
+          "Sigona": {
+            "lat": -1.18287,
+            "lng": 36.63616
+          },
+          "Kikuyu": {
+            "lat": -1.25032,
+            "lng": 36.66139
+          },
+          "Kinoo": {
+            "lat": -1.24681,
+            "lng": 36.69093
+          }
+        }
+      },
+      "Limuru": {
+        "coords": {
+          "lat": -1.14428,
+          "lng": 36.62601
+        },
+        "wards": {
+          "Bibirioni": {
+            "lat": -1.07762,
+            "lng": 36.62382
+          },
+          "Limuru Central": {
+            "lat": -1.12344,
+            "lng": 36.62739
+          },
+          "Ndeiya": {
+            "lat": -1.16249,
+            "lng": 36.57215
+          },
+          "Limuru East": {
+            "lat": -1.10024,
+            "lng": 36.68943
+          },
+          "Ngecha Tigoni": {
+            "lat": -1.15027,
+            "lng": 36.68382
+          }
+        }
+      },
+      "Lari": {
+        "coords": {
+          "lat": -0.94692,
+          "lng": 36.66752
+        },
+        "wards": {
+          "Kinale": {
+            "lat": -0.87162,
+            "lng": 36.65518
+          },
+          "Kijabe": {
+            "lat": -0.95766,
+            "lng": 36.64541
+          },
+          "Nyanduma": {
+            "lat": -0.98557,
+            "lng": 36.73502
+          },
+          "Kamburu": {
+            "lat": -1.02313,
+            "lng": 36.74239
+          },
+          "Lari/Kirenga": {
+            "lat": -1.02498,
+            "lng": 36.63757
+          }
+        }
+      }
+    }
+  },
+  "Turkana": {
+    "coords": {
+      "lat": 3.42485,
+      "lng": 35.43576
+    },
+    "constituencies": {
+      "Turkana North": {
+        "coords": {
+          "lat": 4.45369,
+          "lng": 35.48299
+        },
+        "wards": {
+          "Kaeris": {
+            "lat": 3.99665,
+            "lng": 35.4999
+          },
+          "Lake Zone": {
+            "lat": 4.23481,
+            "lng": 35.82148
+          },
+          "Lapur": {
+            "lat": 4.8244,
+            "lng": 35.70707
+          },
+          "Kaaleng/Kaikor": {
+            "lat": 4.6125,
+            "lng": 35.26137
+          },
+          "Kibish": {
+            "lat": 5.12264,
+            "lng": 35.43796
+          },
+          "Nakalale": {
+            "lat": 3.8786,
+            "lng": 35.22036
+          }
+        }
+      },
+      "Turkana West": {
+        "coords": {
+          "lat": 4.07206,
+          "lng": 34.63632
+        },
+        "wards": {
+          "Kakuma": {
+            "lat": 3.61587,
+            "lng": 34.91129
+          },
+          "Lopur": {
+            "lat": 3.92727,
+            "lng": 34.99715
+          },
+          "Letea": {
+            "lat": 3.47462,
+            "lng": 34.63846
+          },
+          "Songot": {
+            "lat": 4.38504,
+            "lng": 34.76923
+          },
+          "Kalobeyei": {
+            "lat": 3.92515,
+            "lng": 34.36137
+          },
+          "Lokichoggio": {
+            "lat": 4.27591,
+            "lng": 34.25944
+          },
+          "Nanaam": {
+            "lat": 4.54922,
+            "lng": 34.49724
+          }
+        }
+      },
+      "Turkana Central": {
+        "coords": {
+          "lat": 3.16397,
+          "lng": 35.91248
+        },
+        "wards": {
+          "Kerio Delta": {
+            "lat": 2.85655,
+            "lng": 36.06723
+          },
+          "Kang'Atotha": {
+            "lat": 3.3308,
+            "lng": 35.96187
+          },
+          "Kalokol": {
+            "lat": 3.51313,
+            "lng": 35.72268
+          },
+          "Lodwar Township": {
+            "lat": 3.20901,
+            "lng": 35.67958
+          },
+          "Kanamkemer": {
+            "lat": 3.08376,
+            "lng": 35.69435
+          }
+        }
+      },
+      "Loima": {
+        "coords": {
+          "lat": 3.02569,
+          "lng": 35.14206
+        },
+        "wards": {
+          "Kotaruk/Lobei": {
+            "lat": 2.67002,
+            "lng": 35.30721
+          },
+          "Turkwel": {
+            "lat": 3.18774,
+            "lng": 35.32294
+          },
+          "Loima": {
+            "lat": 3.10456,
+            "lng": 34.9185
+          },
+          "Lokiriama/Lorengippi": {
+            "lat": 2.74652,
+            "lng": 34.84835
+          }
+        }
+      },
+      "Turkana South": {
+        "coords": {
+          "lat": 2.3784,
+          "lng": 35.70057
+        },
+        "wards": {
+          "Kaputir": {
+            "lat": 2.17105,
+            "lng": 35.39249
+          },
+          "Katilu": {
+            "lat": 2.2647,
+            "lng": 35.52824
+          },
+          "Lobokat": {
+            "lat": 1.89134,
+            "lng": 35.61002
+          },
+          "Kalapata": {
+            "lat": 2.4351,
+            "lng": 35.97568
+          },
+          "Lokichar": {
+            "lat": 2.65169,
+            "lng": 35.67485
+          }
+        }
+      },
+      "Turkana East": {
+        "coords": {
+          "lat": 1.88134,
+          "lng": 36.19885
+        },
+        "wards": {
+          "Kapedo/Napeitom": {
+            "lat": 1.50313,
+            "lng": 36.18395
+          },
+          "Katilia": {
+            "lat": 2.33099,
+            "lng": 36.36649
+          },
+          "Lokori/Kochodin": null
+        }
+      }
+    }
+  },
+  "West Pokot": {
+    "coords": {
+      "lat": 1.74011,
+      "lng": 35.24385
+    },
+    "constituencies": {
+      "Kapenguria": {
+        "coords": {
+          "lat": 1.51272,
+          "lng": 35.14627
+        },
+        "wards": {
+          "Riwo": null,
+          "Kapenguria": {
+            "lat": 1.31955,
+            "lng": 35.11911
+          },
+          "Mnagei": {
+            "lat": 1.26404,
+            "lng": 35.04926
+          },
+          "Siyoi": {
+            "lat": 1.23071,
+            "lng": 35.15872
+          },
+          "Endugh": {
+            "lat": 1.7425,
+            "lng": 35.25754
+          },
+          "Sook": {
+            "lat": 1.59204,
+            "lng": 35.30847
+          }
+        }
+      },
+      "Sigor": {
+        "coords": {
+          "lat": 1.56091,
+          "lng": 35.54559
+        },
+        "wards": {
+          "Sekerr": {
+            "lat": 1.71451,
+            "lng": 35.43195
+          },
+          "Masool": {
+            "lat": 1.60802,
+            "lng": 35.64784
+          },
+          "Lomut": {
+            "lat": 1.38529,
+            "lng": 35.59319
+          },
+          "Weiwei": {
+            "lat": 1.44198,
+            "lng": 35.47383
+          }
+        }
+      },
+      "Kacheliba": {
+        "coords": {
+          "lat": 2.05401,
+          "lng": 35.11264
+        },
+        "wards": {
+          "Suam": {
+            "lat": 1.46023,
+            "lng": 34.90366
+          },
+          "Kodich": {
+            "lat": 1.63209,
+            "lng": 35.04633
+          },
+          "Kasei": {
+            "lat": 1.98642,
+            "lng": 35.2639
+          },
+          "Kapchok": {
+            "lat": 1.8281,
+            "lng": 35.08571
+          },
+          "Kiwawa": {
+            "lat": 2.15627,
+            "lng": 35.13251
+          },
+          "Alale": {
+            "lat": 2.42162,
+            "lng": 35.09754
+          }
+        }
+      },
+      "Pokot South": {
+        "coords": {
+          "lat": 1.33944,
+          "lng": 35.29494
+        },
+        "wards": {
+          "Chepareria": {
+            "lat": 1.41364,
+            "lng": 35.22241
+          },
+          "Batei": {
+            "lat": 1.40508,
+            "lng": 35.33507
+          },
+          "Lelan": {
+            "lat": 1.16046,
+            "lng": 35.33762
+          },
+          "Tapach": {
+            "lat": 1.28537,
+            "lng": 35.40138
+          }
+        }
+      }
+    }
+  },
+  "Samburu": {
+    "coords": {
+      "lat": 1.31685,
+      "lng": 37.11839
+    },
+    "constituencies": {
+      "Samburu West": {
+        "coords": {
+          "lat": 1.03817,
+          "lng": 36.63878
+        },
+        "wards": {
+          "Lodokejek": {
+            "lat": 0.89962,
+            "lng": 36.85783
+          },
+          "Suguta Marmar": {
+            "lat": 0.90982,
+            "lng": 36.57928
+          },
+          "Maralal": {
+            "lat": 1.11456,
+            "lng": 36.68612
+          },
+          "Loosuk": {
+            "lat": 1.11037,
+            "lng": 36.50526
+          },
+          "Poro": {
+            "lat": 1.22908,
+            "lng": 36.5696
+          }
+        }
+      },
+      "Samburu North": {
+        "coords": {
+          "lat": 1.68027,
+          "lng": 36.83281
+        },
+        "wards": {
+          "El-Barta": {
+            "lat": 1.5781,
+            "lng": 36.87327
+          },
+          "Nachola": {
+            "lat": 1.68514,
+            "lng": 36.59457
+          },
+          "Ndoto": {
+            "lat": 1.74607,
+            "lng": 37.12187
+          },
+          "Nyiro": {
+            "lat": 2.13755,
+            "lng": 36.77724
+          },
+          "Angata Nanyokie": {
+            "lat": 1.31049,
+            "lng": 36.72406
+          },
+          "Baawa": {
+            "lat": 1.12196,
+            "lng": 36.89442
+          }
+        }
+      },
+      "Samburu East": {
+        "coords": {
+          "lat": 1.07881,
+          "lng": 37.4773
+        },
+        "wards": {
+          "Waso": {
+            "lat": 1.01802,
+            "lng": 37.72428
+          },
+          "Wamba West": {
+            "lat": 0.85623,
+            "lng": 37.19232
+          },
+          "Wamba East": {
+            "lat": 1.03238,
+            "lng": 37.41681
+          },
+          "Wamba North": {
+            "lat": 1.34993,
+            "lng": 37.2112
+          }
+        }
+      }
+    }
+  },
+  "Trans Nzoia": {
+    "coords": {
+      "lat": 1.05095,
+      "lng": 34.95742
+    },
+    "constituencies": {
+      "Kwanza": {
+        "coords": {
+          "lat": 1.14542,
+          "lng": 34.97995
+        },
+        "wards": {
+          "Kapomboi": {
+            "lat": 1.13914,
+            "lng": 35.03364
+          },
+          "Kwanza": {
+            "lat": 1.22095,
+            "lng": 34.96075
+          },
+          "Keiyo": {
+            "lat": 1.22095,
+            "lng": 34.96075
+          },
+          "Bidii": {
+            "lat": 1.05474,
+            "lng": 35.01515
+          }
+        }
+      },
+      "Endebess": {
+        "coords": {
+          "lat": 1.12523,
+          "lng": 34.77287
+        },
+        "wards": {
+          "Chepchoina": {
+            "lat": 1.18933,
+            "lng": 34.78564
+          },
+          "Endebess": {
+            "lat": 1.05729,
+            "lng": 34.7944
+          },
+          "Matumbei": {
+            "lat": 1.11703,
+            "lng": 34.72612
+          }
+        }
+      },
+      "Saboti": {
+        "coords": {
+          "lat": 0.97135,
+          "lng": 34.8459
+        },
+        "wards": {
+          "Kinyoro": {
+            "lat": 1.00256,
+            "lng": 34.84065
+          },
+          "Matisi": {
+            "lat": 1.00611,
+            "lng": 34.97843
+          },
+          "Tuwani": {
+            "lat": 1.0324,
+            "lng": 34.99009
+          },
+          "Saboti": {
+            "lat": 0.95261,
+            "lng": 34.80539
+          },
+          "Machewa": {
+            "lat": 0.89273,
+            "lng": 34.81887
+          }
+        }
+      },
+      "Kiminini": {
+        "coords": {
+          "lat": 0.91954,
+          "lng": 34.97159
+        },
+        "wards": {
+          "Kiminini": {
+            "lat": 0.89801,
+            "lng": 34.93696
+          },
+          "Waitaluk": {
+            "lat": 0.93509,
+            "lng": 35.03278
+          },
+          "Sirende": {
+            "lat": 0.96767,
+            "lng": 35.07587
+          },
+          "Hospital": {
+            "lat": 1.02201,
+            "lng": 35.03735
+          },
+          "Sikhendu": {
+            "lat": 0.85965,
+            "lng": 34.84462
+          },
+          "Nabiswa": {
+            "lat": 0.92649,
+            "lng": 34.91166
+          }
+        }
+      },
+      "Cherangany": {
+        "coords": {
+          "lat": 1.02371,
+          "lng": 35.19232
+        },
+        "wards": {
+          "Sinyerere": {
+            "lat": 1.12928,
+            "lng": 35.12909
+          },
+          "Makutano": {
+            "lat": 1.10335,
+            "lng": 35.1728
+          },
+          "Kaplamai": {
+            "lat": 0.98135,
+            "lng": 35.10616
+          },
+          "Motosiet": {
+            "lat": 0.97268,
+            "lng": 35.17352
+          },
+          "Cherangany/Suwerwa": {
+            "lat": 1.03436,
+            "lng": 35.23758
+          },
+          "Chepsiro/Kiptoror": {
+            "lat": 0.97187,
+            "lng": 35.30464
+          },
+          "Sitatunga": {
+            "lat": 1.0702,
+            "lng": 35.0957
+          }
+        }
+      }
+    }
+  },
+  "Uasin Gishu": {
+    "coords": {
+      "lat": 0.52609,
+      "lng": 35.32201
+    },
+    "constituencies": {
+      "Soy": {
+        "coords": {
+          "lat": 0.81158,
+          "lng": 35.23438
+        },
+        "wards": {
+          "Moi'S Bridge": {
+            "lat": 0.90055,
+            "lng": 35.16447
+          },
+          "Kapkures": {
+            "lat": 0.85498,
+            "lng": 35.15926
+          },
+          "Ziwa": {
+            "lat": 0.83907,
+            "lng": 35.26779
+          },
+          "Segero/Barsombe": {
+            "lat": 0.89422,
+            "lng": 35.3214
+          },
+          "Kipsomba": {
+            "lat": 0.78085,
+            "lng": 35.1858
+          },
+          "Soy": {
+            "lat": 0.71989,
+            "lng": 35.24317
+          },
+          "Kuinet/Kapsuswa": {
+            "lat": 0.61156,
+            "lng": 35.29022
+          }
+        }
+      },
+      "Turbo": {
+        "coords": {
+          "lat": 0.59839,
+          "lng": 35.13936
+        },
+        "wards": {
+          "Ngenyilel": {
+            "lat": 0.58754,
+            "lng": 34.94963
+          },
+          "Tapsagoi": {
+            "lat": 0.6007,
+            "lng": 35.07005
+          },
+          "Kamagut": {
+            "lat": 0.59826,
+            "lng": 35.15499
+          },
+          "Kiplombe": {
+            "lat": 0.63359,
+            "lng": 35.22896
+          },
+          "Kapsaos": {
+            "lat": 0.56439,
+            "lng": 35.23021
+          },
+          "Huruma": {
+            "lat": 0.53094,
+            "lng": 35.24621
+          }
+        }
+      },
+      "Moiben": {
+        "coords": {
+          "lat": 0.7089,
+          "lng": 35.39786
+        },
+        "wards": {
+          "Tembelio": {
+            "lat": 0.56756,
+            "lng": 35.41579
+          },
+          "Sergoit": {
+            "lat": 0.64728,
+            "lng": 35.36806
+          },
+          "Karuna/Meibeki": {
+            "lat": 0.82566,
+            "lng": 35.43868
+          },
+          "Moiben": {
+            "lat": 0.77628,
+            "lng": 35.36617
+          },
+          "Kimumu": {
+            "lat": 0.5554,
+            "lng": 35.30113
+          }
+        }
+      },
+      "Ainabkoi": {
+        "coords": {
+          "lat": 0.31436,
+          "lng": 35.45487
+        },
+        "wards": {
+          "Kapsoya": {
+            "lat": 0.52039,
+            "lng": 35.32055
+          },
+          "Kaptagat": {
+            "lat": 0.42814,
+            "lng": 35.42242
+          },
+          "Ainabkoi/Olare": {
+            "lat": 0.20469,
+            "lng": 35.50061
+          }
+        }
+      },
+      "Kapseret": {
+        "coords": {
+          "lat": 0.42599,
+          "lng": 35.24369
+        },
+        "wards": {
+          "Simat/Kapseret": {
+            "lat": 0.458,
+            "lng": 35.19719
+          },
+          "Kipkenyo": {
+            "lat": 0.51462,
+            "lng": 35.24551
+          },
+          "Ngeria": {
+            "lat": 0.40417,
+            "lng": 35.26131
+          },
+          "Megun": {
+            "lat": 0.34542,
+            "lng": 35.2849
+          },
+          "Langas": {
+            "lat": 0.52439,
+            "lng": 35.20364
+          }
+        }
+      },
+      "Kesses": {
+        "coords": {
+          "lat": 0.21143,
+          "lng": 35.3951
+        },
+        "wards": {
+          "Racecourse": {
+            "lat": 0.48169,
+            "lng": 35.2843
+          },
+          "Cheptiret/Kipchamo": {
+            "lat": 0.3869,
+            "lng": 35.36581
+          },
+          "Tulwet/Chuiyat": {
+            "lat": 0.27177,
+            "lng": 35.32719
+          },
+          "Tarakwa": {
+            "lat": 0.12788,
+            "lng": 35.43922
+          }
+        }
+      }
+    }
+  },
+  "Elgeyo/Marakwet": {
+    "coords": {
+      "lat": 0.80222,
+      "lng": 35.53656
+    },
+    "constituencies": {
+      "Marakwet East": {
+        "coords": {
+          "lat": 1.14623,
+          "lng": 35.57723
+        },
+        "wards": {
+          "Kapyego": null,
+          "Sambirir": null,
+          "Endo": {
+            "lat": 1.21185,
+            "lng": 35.66126
+          },
+          "Embobut / Embulot": null
+        }
+      },
+      "Marakwet West": {
+        "coords": null,
+        "wards": {
+          "Lelan": null,
+          "Sengwer": null,
+          "Cherang'Any/Chebororwa": null,
+          "Moiben/Kuserwo": null,
+          "Kapsowar": null,
+          "Arror": null
+        }
+      },
+      "Keiyo North": {
+        "coords": null,
+        "wards": {
+          "Emsoo": null,
+          "Kamariny": null,
+          "Kapchemutwa": null,
+          "Tambach": null
+        }
+      },
+      "Keiyo South": {
+        "coords": {
+          "lat": 0.35475,
+          "lng": 35.5881
+        },
+        "wards": {
+          "Kaptarakwa": {
+            "lat": 0.46188,
+            "lng": 35.51716
+          },
+          "Chepkorio": {
+            "lat": 0.36558,
+            "lng": 35.53248
+          },
+          "Soy North": {
+            "lat": 0.4729,
+            "lng": 35.59421
+          },
+          "Soy South": {
+            "lat": 0.29169,
+            "lng": 35.65449
+          },
+          "Kabiemit": {
+            "lat": 0.26505,
+            "lng": 35.5485
+          },
+          "Metkei": {
+            "lat": 0.19762,
+            "lng": 35.61174
+          }
+        }
+      }
+    }
+  },
+  "Nandi": {
+    "coords": {
+      "lat": 0.18669,
+      "lng": 35.11049
+    },
+    "constituencies": {
+      "Tinderet": {
+        "coords": {
+          "lat": 0.02724,
+          "lng": 35.31218
+        },
+        "wards": {
+          "Songhor/Soba": {
+            "lat": -0.01379,
+            "lng": 35.26317
+          },
+          "Tindiret": {
+            "lat": -0.03069,
+            "lng": 35.36943
+          },
+          "Chemelil/Chemase": {
+            "lat": -0.00748,
+            "lng": 35.09818
+          },
+          "Kapsimotwo": {
+            "lat": 0.0582,
+            "lng": 35.15898
+          }
+        }
+      },
+      "Aldai": {
+        "coords": {
+          "lat": 0.04712,
+          "lng": 34.95884
+        },
+        "wards": {
+          "Kabwareng": {
+            "lat": 0.11418,
+            "lng": 34.89485
+          },
+          "Terik": {
+            "lat": 0.01823,
+            "lng": 34.84013
+          },
+          "Kemeloi-Maraba": {
+            "lat": 0.02206,
+            "lng": 34.88981
+          },
+          "Kobujoi": {
+            "lat": 0.04617,
+            "lng": 34.96893
+          },
+          "Kaptumo-Kaboi": {
+            "lat": 0.09964,
+            "lng": 35.06216
+          },
+          "Koyo-Ndurio": {
+            "lat": 0.02318,
+            "lng": 35.04509
+          }
+        }
+      },
+      "Nandi Hills": {
+        "coords": {
+          "lat": 0.06476,
+          "lng": 35.16341
+        },
+        "wards": {
+          "Nandi Hills": {
+            "lat": 0.11501,
+            "lng": 35.16552
+          },
+          "Chepkunyuk": {
+            "lat": 0.1361,
+            "lng": 35.2377
+          },
+          "Ol'Lessos": {
+            "lat": 0.18954,
+            "lng": 35.30661
+          },
+          "Kapchorua": {
+            "lat": 0.09042,
+            "lng": 35.32631
+          }
+        }
+      },
+      "Chesumei": {
+        "coords": {
+          "lat": 0.28141,
+          "lng": 35.09188
+        },
+        "wards": {
+          "Chemundu/Kapng'Etuny": {
+            "lat": 0.24043,
+            "lng": 35.07813
+          },
+          "Kosirai": {
+            "lat": 0.28033,
+            "lng": 35.13934
+          },
+          "Lelmokwo/Ngechek": {
+            "lat": 0.35256,
+            "lng": 35.17699
+          },
+          "Kaptel/Kamoiywo": {
+            "lat": 0.30718,
+            "lng": 35.04568
+          },
+          "Kiptuya": {
+            "lat": 0.19447,
+            "lng": 35.01533
+          }
+        }
+      },
+      "Emgwen": {
+        "coords": {
+          "lat": 0.18404,
+          "lng": 35.09397
+        },
+        "wards": {
+          "Chepkumia": {
+            "lat": 0.12998,
+            "lng": 34.96247
+          },
+          "Kapkangani": {
+            "lat": 0.20311,
+            "lng": 34.95807
+          },
+          "Kapsabet": {
+            "lat": 0.17397,
+            "lng": 35.0809
+          },
+          "Kilibwoni": {
+            "lat": 0.22642,
+            "lng": 35.20234
+          }
+        }
+      },
+      "Mosop": {
+        "coords": {
+          "lat": 0.45186,
+          "lng": 35.03059
+        },
+        "wards": {
+          "Chepterwai": {
+            "lat": 0.5335,
+            "lng": 34.92964
+          },
+          "Kipkaren": {
+            "lat": 0.51412,
+            "lng": 35.02279
+          },
+          "Kurgung/Surungai": {
+            "lat": 0.45749,
+            "lng": 34.9731
+          },
+          "Kabiyet": {
+            "lat": 0.43705,
+            "lng": 35.06636
+          },
+          "Ndalat": {
+            "lat": 0.51202,
+            "lng": 35.08139
+          },
+          "Kabisaga": {
+            "lat": 0.43268,
+            "lng": 35.1262
+          },
+          "Sangalo/Kebulonik": {
+            "lat": 0.36142,
+            "lng": 34.99616
+          }
+        }
+      }
+    }
+  },
+  "Baringo": {
+    "coords": {
+      "lat": 0.66925,
+      "lng": 35.94647
+    },
+    "constituencies": {
+      "Tiaty": {
+        "coords": {
+          "lat": 1.0489,
+          "lng": 36.01953
+        },
+        "wards": {
+          "Tirioko": {
+            "lat": 1.37534,
+            "lng": 35.86181
+          },
+          "Kolowa": {
+            "lat": 1.13557,
+            "lng": 35.77856
+          },
+          "Ribkwo": {
+            "lat": 1.04072,
+            "lng": 35.94957
+          },
+          "Silale": {
+            "lat": 1.05936,
+            "lng": 36.16158
+          },
+          "Loiyamorock": {
+            "lat": 0.90211,
+            "lng": 36.08503
+          },
+          "Tangulbei/Korossi": {
+            "lat": 0.82275,
+            "lng": 36.20619
+          },
+          "Churo/Amaya": {
+            "lat": 0.77699,
+            "lng": 36.35486
+          }
+        }
+      },
+      "Baringo  North": {
+        "coords": {
+          "lat": 0.75077,
+          "lng": 35.79545
+        },
+        "wards": {
+          "Barwessa": {
+            "lat": 0.72134,
+            "lng": 35.6781
+          },
+          "Kabartonjo": {
+            "lat": 0.63926,
+            "lng": 35.76563
+          },
+          "Saimo/Kipsaraman": {
+            "lat": 0.69416,
+            "lng": 35.81074
+          },
+          "Saimo/Soi": {
+            "lat": 0.7039,
+            "lng": 35.91867
+          },
+          "Bartabwa": {
+            "lat": 0.88421,
+            "lng": 35.79416
+          }
+        }
+      },
+      "Baringo Central": {
+        "coords": {
+          "lat": 0.42522,
+          "lng": 35.74938
+        },
+        "wards": {
+          "Kabarnet": {
+            "lat": 0.51975,
+            "lng": 35.68406
+          },
+          "Sacho": {
+            "lat": 0.3884,
+            "lng": 35.746
+          },
+          "Tenges": {
+            "lat": 0.29168,
+            "lng": 35.75194
+          },
+          "Ewalel/Chapchap": {
+            "lat": 0.46939,
+            "lng": 35.81794
+          },
+          "Kapropita": {
+            "lat": 0.45719,
+            "lng": 35.73242
+          }
+        }
+      },
+      "Baringo South": {
+        "coords": {
+          "lat": 0.46591,
+          "lng": 36.06386
+        },
+        "wards": {
+          "Marigat": {
+            "lat": 0.44684,
+            "lng": 35.91346
+          },
+          "Ilchamus": {
+            "lat": 0.57671,
+            "lng": 36.05619
+          },
+          "Mochongoi": {
+            "lat": 0.34194,
+            "lng": 36.14664
+          },
+          "Mukutani": {
+            "lat": 0.54641,
+            "lng": 36.1804
+          }
+        }
+      },
+      "Mogotio": {
+        "coords": {
+          "lat": 0.16022,
+          "lng": 35.9839
+        },
+        "wards": {
+          "Mogotio": {
+            "lat": 0.16103,
+            "lng": 35.82105
+          },
+          "Emining": {
+            "lat": 0.2345,
+            "lng": 35.95344
+          },
+          "Kisanana": {
+            "lat": 0.15598,
+            "lng": 36.08184
+          }
+        }
+      },
+      "Eldama Ravine": {
+        "coords": {
+          "lat": 0.02085,
+          "lng": 35.71596
+        },
+        "wards": {
+          "Lembus": {
+            "lat": 0.01603,
+            "lng": 35.90486
+          },
+          "Lembus Kwen": {
+            "lat": 0.11453,
+            "lng": 35.66574
+          },
+          "Ravine": {
+            "lat": 0.02308,
+            "lng": 35.72611
+          },
+          "Mumberes/Maji Mazuri": {
+            "lat": -0.0398,
+            "lng": 35.67235
+          },
+          "Lembus/Perkerra": {
+            "lat": 0.08403,
+            "lng": 35.79057
+          },
+          "Koibatek": {
+            "lat": -0.05038,
+            "lng": 35.7923
+          }
+        }
+      }
+    }
+  },
+  "Laikipia": {
+    "coords": {
+      "lat": 0.3236,
+      "lng": 36.77173
+    },
+    "constituencies": {
+      "Laikipia West": {
+        "coords": {
+          "lat": 0.32326,
+          "lng": 36.48473
+        },
+        "wards": {
+          "Ol-Moran": {
+            "lat": 0.57899,
+            "lng": 36.41853
+          },
+          "Rumuruti Township": {
+            "lat": 0.30322,
+            "lng": 36.48448
+          },
+          "Githiga": {
+            "lat": 0.43275,
+            "lng": 36.29566
+          },
+          "Marmanet": {
+            "lat": 0.27443,
+            "lng": 36.3716
+          },
+          "Igwamiti": {
+            "lat": 0.11688,
+            "lng": 36.33216
+          },
+          "Salama": {
+            "lat": 0.24229,
+            "lng": 36.65459
+          }
+        }
+      },
+      "Laikipia East": {
+        "coords": {
+          "lat": -0.0498,
+          "lng": 36.83944
+        },
+        "wards": {
+          "Ngobit": {
+            "lat": -0.01327,
+            "lng": 36.70985
+          },
+          "Tigithi": {
+            "lat": -0.08394,
+            "lng": 36.90343
+          },
+          "Thingithu": {
+            "lat": 0.0317,
+            "lng": 37.0224
+          },
+          "Nanyuki": {
+            "lat": 0.03171,
+            "lng": 37.08748
+          },
+          "Umande": {
+            "lat": 0.19661,
+            "lng": 37.14369
+          }
+        }
+      },
+      "Laikipia North": {
+        "coords": {
+          "lat": 0.42199,
+          "lng": 36.90687
+        },
+        "wards": {
+          "Sosian": {
+            "lat": 0.61453,
+            "lng": 36.65795
+          },
+          "Segera": {
+            "lat": 0.26223,
+            "lng": 36.92868
+          },
+          "Mugogodo West": {
+            "lat": 0.4958,
+            "lng": 37.02899
+          },
+          "Mugogodo East": {
+            "lat": 0.34476,
+            "lng": 37.25513
+          }
+        }
+      }
+    }
+  },
+  "Nakuru": {
+    "coords": {
+      "lat": -0.46368,
+      "lng": 36.07848
+    },
+    "constituencies": {
+      "Molo": {
+        "coords": {
+          "lat": -0.34255,
+          "lng": 35.78178
+        },
+        "wards": {
+          "Mariashoni": {
+            "lat": -0.41495,
+            "lng": 35.79934
+          },
+          "Elburgon": {
+            "lat": -0.31605,
+            "lng": 35.7924
+          },
+          "Turi": {
+            "lat": -0.29078,
+            "lng": 35.73796
+          },
+          "Molo": {
+            "lat": -0.21544,
+            "lng": 35.75428
+          }
+        }
+      },
+      "Njoro": {
+        "coords": {
+          "lat": -0.48978,
+          "lng": 35.96756
+        },
+        "wards": {
+          "Mau Narok": {
+            "lat": -0.61319,
+            "lng": 36.00388
+          },
+          "Mauche": {
+            "lat": -0.49797,
+            "lng": 35.96816
+          },
+          "Kihingo": {
+            "lat": -0.4642,
+            "lng": 36.04583
+          },
+          "Nessuit": {
+            "lat": -0.42978,
+            "lng": 35.88742
+          },
+          "Lare": {
+            "lat": -0.41355,
+            "lng": 36.00716
+          },
+          "Njoro": {
+            "lat": -0.34364,
+            "lng": 35.93586
+          }
+        }
+      },
+      "Naivasha": {
+        "coords": {
+          "lat": -0.87055,
+          "lng": 36.39314
+        },
+        "wards": {
+          "Biashara": {
+            "lat": -0.66745,
+            "lng": 36.50789
+          },
+          "Hells Gate": {
+            "lat": -0.79832,
+            "lng": 36.43455
+          },
+          "Lake View": {
+            "lat": -0.72474,
+            "lng": 36.42224
+          },
+          "Mai Mahiu": {
+            "lat": -1.03439,
+            "lng": 36.50712
+          },
+          "Maiella": {
+            "lat": -0.77391,
+            "lng": 36.2068
+          },
+          "Olkaria": {
+            "lat": -0.89308,
+            "lng": 36.37533
+          },
+          "Naivasha East": {
+            "lat": -0.79082,
+            "lng": 36.51808
+          },
+          "Viwandani": {
+            "lat": -0.69205,
+            "lng": 36.41588
+          }
+        }
+      },
+      "Gilgil": {
+        "coords": {
+          "lat": -0.53861,
+          "lng": 36.26029
+        },
+        "wards": {
+          "Gilgil": {
+            "lat": -0.48496,
+            "lng": 36.31888
+          },
+          "Elementaita": {
+            "lat": -0.51425,
+            "lng": 36.10914
+          },
+          "Mbaruk/Eburu": {
+            "lat": -0.52033,
+            "lng": 36.20778
+          },
+          "Malewa West": {
+            "lat": -0.64795,
+            "lng": 36.36005
+          },
+          "Murindati": {
+            "lat": -0.4728,
+            "lng": 36.37987
+          }
+        }
+      },
+      "Kuresoi South": {
+        "coords": {
+          "lat": -0.51882,
+          "lng": 35.63702
+        },
+        "wards": {
+          "Amalo": {
+            "lat": -0.62173,
+            "lng": 35.66046
+          },
+          "Keringet": {
+            "lat": -0.46317,
+            "lng": 35.69569
+          },
+          "Kiptagich": {
+            "lat": -0.58316,
+            "lng": 35.62662
+          },
+          "Tinet": {
+            "lat": -0.47661,
+            "lng": 35.59859
+          }
+        }
+      },
+      "Kuresoi North": {
+        "coords": {
+          "lat": -0.29332,
+          "lng": 35.60097
+        },
+        "wards": {
+          "Kiptororo": {
+            "lat": -0.34041,
+            "lng": 35.50793
+          },
+          "Nyota": {
+            "lat": -0.3511,
+            "lng": 35.63586
+          },
+          "Sirikwa": {
+            "lat": -0.26559,
+            "lng": 35.67449
+          },
+          "Kamara": {
+            "lat": -0.13415,
+            "lng": 35.66834
+          }
+        }
+      },
+      "Subukia": {
+        "coords": {
+          "lat": -0.01417,
+          "lng": 36.18636
+        },
+        "wards": {
+          "Subukia": {
+            "lat": -0.01187,
+            "lng": 36.20823
+          },
+          "Waseges": {
+            "lat": 0.11578,
+            "lng": 36.23606
+          },
+          "Kabazi": {
+            "lat": -0.09073,
+            "lng": 36.13954
+          }
+        }
+      },
+      "Rongai": {
+        "coords": {
+          "lat": -0.09488,
+          "lng": 35.99468
+        },
+        "wards": {
+          "Menengai West": {
+            "lat": -0.17611,
+            "lng": 35.99001
+          },
+          "Soin": {
+            "lat": -0.03931,
+            "lng": 35.98099
+          },
+          "Visoi": {
+            "lat": -0.15763,
+            "lng": 35.8707
+          },
+          "Mosop": {
+            "lat": -0.26583,
+            "lng": 35.92252
+          },
+          "Solai": {
+            "lat": 0.0771,
+            "lng": 36.16114
+          }
+        }
+      },
+      "Bahati": {
+        "coords": {
+          "lat": -0.21238,
+          "lng": 36.12853
+        },
+        "wards": {
+          "Dundori": {
+            "lat": -0.23958,
+            "lng": 36.20049
+          },
+          "Kabatini": {
+            "lat": -0.19809,
+            "lng": 36.16389
+          },
+          "Kiamaina": {
+            "lat": -0.20253,
+            "lng": 36.07029
+          },
+          "Lanet/Umoja": {
+            "lat": -0.29102,
+            "lng": 36.1773
+          },
+          "Bahati": {
+            "lat": -0.15277,
+            "lng": 36.15742
+          }
+        }
+      },
+      "Nakuru Town West": {
+        "coords": {
+          "lat": -0.358,
+          "lng": 36.05752
+        },
+        "wards": {
+          "Barut": {
+            "lat": -0.37944,
+            "lng": 36.07013
+          },
+          "London": {
+            "lat": -0.26741,
+            "lng": 36.07176
+          },
+          "Kaptembwo": {
+            "lat": -0.2726,
+            "lng": 36.04361
+          },
+          "Kapkures": {
+            "lat": -0.31714,
+            "lng": 36.02311
+          },
+          "Rhoda": {
+            "lat": -0.28587,
+            "lng": 36.0255
+          },
+          "Shaabab": {
+            "lat": -0.30313,
+            "lng": 36.05695
+          }
+        }
+      },
+      "Nakuru Town East": {
+        "coords": {
+          "lat": -0.35939,
+          "lng": 36.11468
+        },
+        "wards": {
+          "Biashara": {
+            "lat": -0.2891,
+            "lng": 36.08423
+          },
+          "Kivumbini": {
+            "lat": -0.30225,
+            "lng": 36.08689
+          },
+          "Flamingo": {
+            "lat": -0.3057,
+            "lng": 36.07557
+          },
+          "Menengai": {
+            "lat": -0.28119,
+            "lng": 36.12293
+          },
+          "Nakuru East": {
+            "lat": -0.37881,
+            "lng": 36.12142
+          }
+        }
+      }
+    }
+  },
+  "Narok": {
+    "coords": {
+      "lat": -1.25479,
+      "lng": 35.57633
+    },
+    "constituencies": {
+      "Kilgoris": {
+        "coords": {
+          "lat": -1.18167,
+          "lng": 34.87816
+        },
+        "wards": {
+          "Kilgoris Central": {
+            "lat": -0.99702,
+            "lng": 34.93042
+          },
+          "Keyian": {
+            "lat": -1.02992,
+            "lng": 34.69282
+          },
+          "Angata Barikoi": {
+            "lat": -1.34401,
+            "lng": 34.79002
+          },
+          "Shankoe": {
+            "lat": -1.02888,
+            "lng": 34.82996
+          },
+          "Kimintet": {
+            "lat": -1.24985,
+            "lng": 34.9781
+          },
+          "Lolgorian": {
+            "lat": -1.16119,
+            "lng": 34.74983
+          }
+        }
+      },
+      "Emurua Dikirr": {
+        "coords": {
+          "lat": -0.98926,
+          "lng": 35.08103
+        },
+        "wards": {
+          "Ilkerin": {
+            "lat": -1.07085,
+            "lng": 35.07082
+          },
+          "Ololmasani": {
+            "lat": -0.92938,
+            "lng": 35.04193
+          },
+          "Mogondo": {
+            "lat": -1.02678,
+            "lng": 35.05877
+          },
+          "Kapsasian": {
+            "lat": -0.9805,
+            "lng": 35.12595
+          }
+        }
+      },
+      "Narok North": {
+        "coords": {
+          "lat": -0.81854,
+          "lng": 35.85973
+        },
+        "wards": {
+          "Olpusimoru": {
+            "lat": -0.6143,
+            "lng": 35.69151
+          },
+          "Olokurto": {
+            "lat": -0.6797,
+            "lng": 35.81197
+          },
+          "Narok Town": {
+            "lat": -1.11849,
+            "lng": 35.82923
+          },
+          "Nkareta": {
+            "lat": -0.94478,
+            "lng": 35.82945
+          },
+          "Olorropil": {
+            "lat": -0.76502,
+            "lng": 35.95966
+          },
+          "Melili": {
+            "lat": -0.84353,
+            "lng": 36.04273
+          }
+        }
+      },
+      "Narok East": {
+        "coords": {
+          "lat": -1.13158,
+          "lng": 36.11978
+        },
+        "wards": {
+          "Mosiro": {
+            "lat": -1.22235,
+            "lng": 36.09186
+          },
+          "Ildamat": {
+            "lat": -1.08287,
+            "lng": 36.00943
+          },
+          "Keekonyokie": {
+            "lat": -1.14294,
+            "lng": 36.23933
+          },
+          "Suswa": {
+            "lat": -0.99391,
+            "lng": 36.23155
+          }
+        }
+      },
+      "Narok South": {
+        "coords": {
+          "lat": -1.45377,
+          "lng": 35.79111
+        },
+        "wards": {
+          "Majimoto/Naroosura": {
+            "lat": -1.41848,
+            "lng": 35.82469
+          },
+          "Ololulung'A": {
+            "lat": -0.97219,
+            "lng": 35.64709
+          },
+          "Melelo": {
+            "lat": -0.87813,
+            "lng": 35.62913
+          },
+          "Loita": {
+            "lat": -1.86139,
+            "lng": 35.84987
+          },
+          "Sogoo": {
+            "lat": -0.80909,
+            "lng": 35.59602
+          },
+          "Sagamian": {
+            "lat": -0.71015,
+            "lng": 35.5017
+          }
+        }
+      },
+      "Narok West": {
+        "coords": {
+          "lat": -1.38881,
+          "lng": 35.38581
+        },
+        "wards": {
+          "Ilmotiok": {
+            "lat": -0.97426,
+            "lng": 35.49474
+          },
+          "Mara": {
+            "lat": -1.17103,
+            "lng": 35.26664
+          },
+          "Siana": {
+            "lat": -1.43,
+            "lng": 35.37165
+          },
+          "Naikarra": {
+            "lat": -1.67501,
+            "lng": 35.56617
+          }
+        }
+      }
+    }
+  },
+  "Kajiado": {
+    "coords": {
+      "lat": -2.12138,
+      "lng": 36.90884
+    },
+    "constituencies": {
+      "Kajiado North": {
+        "coords": {
+          "lat": -1.38175,
+          "lng": 36.6816
+        },
+        "wards": {
+          "Olkeri": {
+            "lat": -1.39563,
+            "lng": 36.70371
+          },
+          "Ongata Rongai": {
+            "lat": -1.39607,
+            "lng": 36.75588
+          },
+          "Nkaimurunya": {
+            "lat": -1.37846,
+            "lng": 36.73107
+          },
+          "Oloolua": {
+            "lat": -1.34133,
+            "lng": 36.67186
+          },
+          "Ngong": {
+            "lat": -1.34137,
+            "lng": 36.65512
+          }
+        }
+      },
+      "Kajiado Central": {
+        "coords": {
+          "lat": -2.19799,
+          "lng": 36.81813
+        },
+        "wards": {
+          "Purko": {
+            "lat": -2.02702,
+            "lng": 36.76016
+          },
+          "Ildamat": {
+            "lat": -1.85726,
+            "lng": 36.73264
+          },
+          "Dalalekutuk": {
+            "lat": -1.9605,
+            "lng": 36.92673
+          },
+          "Matapato North": {
+            "lat": -2.19619,
+            "lng": 36.82654
+          },
+          "Matapato South": {
+            "lat": -2.40281,
+            "lng": 36.77236
+          }
+        }
+      },
+      "Kajiado East": {
+        "coords": {
+          "lat": -1.94998,
+          "lng": 37.19006
+        },
+        "wards": {
+          "Kaputiei North": {
+            "lat": -1.68603,
+            "lng": 36.94553
+          },
+          "Kitengela": {
+            "lat": -1.4361,
+            "lng": 36.82156
+          },
+          "Oloosirkon/Sholinke": {
+            "lat": -1.52129,
+            "lng": 36.84945
+          },
+          "Kenyawa-Poka": {
+            "lat": -2.20622,
+            "lng": 37.44698
+          },
+          "Imaroro": {
+            "lat": -1.94158,
+            "lng": 37.124
+          }
+        }
+      },
+      "Kajiado West": {
+        "coords": {
+          "lat": -1.73025,
+          "lng": 36.38917
+        },
+        "wards": {
+          "Keekonyokie": {
+            "lat": -1.6008,
+            "lng": 36.58132
+          },
+          "Iloodokilani": {
+            "lat": -1.97991,
+            "lng": 36.49508
+          },
+          "Magadi": {
+            "lat": -1.90883,
+            "lng": 36.20986
+          },
+          "Ewuaso Oonkidong'I": {
+            "lat": -1.33951,
+            "lng": 36.39463
+          },
+          "Mosiro": {
+            "lat": -1.55461,
+            "lng": 36.18293
+          }
+        }
+      },
+      "Kajiado South": {
+        "coords": {
+          "lat": -2.65905,
+          "lng": 37.47077
+        },
+        "wards": {
+          "Entonet/Lenkisim": {
+            "lat": -2.57465,
+            "lng": 37.21769
+          },
+          "Mbirikani/Eselenkei": {
+            "lat": -2.49423,
+            "lng": 37.5332
+          },
+          "Kuku": {
+            "lat": -2.82987,
+            "lng": 37.7437
+          },
+          "Rombo": {
+            "lat": -3.04984,
+            "lng": 37.72701
+          },
+          "Kimana": {
+            "lat": -2.78737,
+            "lng": 37.48289
+          }
+        }
+      }
+    }
+  },
+  "Kericho": {
+    "coords": {
+      "lat": -0.29573,
+      "lng": 35.31407
+    },
+    "constituencies": {
+      "Kipkelion East": {
+        "coords": {
+          "lat": -0.17384,
+          "lng": 35.59373
+        },
+        "wards": {
+          "Londiani": {
+            "lat": -0.12205,
+            "lng": 35.55288
+          },
+          "Kedowa/Kimugul": {
+            "lat": -0.21664,
+            "lng": 35.57823
+          },
+          "Chepseon": {
+            "lat": -0.28896,
+            "lng": 35.40425
+          },
+          "Tendeno/Sorget": {
+            "lat": -0.03654,
+            "lng": 35.51541
+          }
+        }
+      },
+      "Kipkelion West": {
+        "coords": {
+          "lat": -0.15124,
+          "lng": 35.39737
+        },
+        "wards": {
+          "Kunyak": {
+            "lat": -0.12176,
+            "lng": 35.29424
+          },
+          "Kamasian": {
+            "lat": -0.12506,
+            "lng": 35.43168
+          },
+          "Kipkelion": {
+            "lat": -0.15904,
+            "lng": 35.46784
+          },
+          "Chilchila": {
+            "lat": -0.1608,
+            "lng": 35.36583
+          }
+        }
+      },
+      "Ainamoi": {
+        "coords": {
+          "lat": -0.30558,
+          "lng": 35.2773
+        },
+        "wards": {
+          "Kapsoit": {
+            "lat": -0.28627,
+            "lng": 35.21569
+          },
+          "Ainamoi": {
+            "lat": -0.26719,
+            "lng": 35.28239
+          },
+          "Kapkugerwet": {
+            "lat": -0.33576,
+            "lng": 35.30377
+          },
+          "Kipchebor": {
+            "lat": -0.37136,
+            "lng": 35.26497
+          },
+          "Kipchimchim": {
+            "lat": -0.32265,
+            "lng": 35.2723
+          },
+          "Kapsaos": {
+            "lat": -0.27971,
+            "lng": 35.34694
+          }
+        }
+      },
+      "Bureti": {
+        "coords": {
+          "lat": -0.56512,
+          "lng": 35.13397
+        },
+        "wards": {
+          "Kisiara": {
+            "lat": -0.48457,
+            "lng": 35.10968
+          },
+          "Tebesonik": {
+            "lat": -0.54442,
+            "lng": 35.08153
+          },
+          "Cheboin": {
+            "lat": -0.56063,
+            "lng": 35.12799
+          },
+          "Chemosot": {
+            "lat": -0.51103,
+            "lng": 35.17029
+          },
+          "Litein": {
+            "lat": -0.59139,
+            "lng": 35.15681
+          },
+          "Cheplanget": {
+            "lat": -0.62234,
+            "lng": 35.0976
+          },
+          "Kapkatet": {
+            "lat": -0.61695,
+            "lng": 35.19002
+          }
+        }
+      },
+      "Belgut": {
+        "coords": {
+          "lat": -0.41333,
+          "lng": 35.27036
+        },
+        "wards": {
+          "Waldai": {
+            "lat": -0.3511,
+            "lng": 35.17133
+          },
+          "Kabianga": {
+            "lat": -0.42491,
+            "lng": 35.13134
+          },
+          "Cheptororiet/Seretut": {
+            "lat": -0.41509,
+            "lng": 35.195
+          },
+          "Chaik": {
+            "lat": -0.41928,
+            "lng": 35.34714
+          },
+          "Kapsuser": {
+            "lat": -0.3544,
+            "lng": 35.22212
+          }
+        }
+      },
+      "Sigowet/Soin": {
+        "coords": {
+          "lat": -0.30134,
+          "lng": 35.11386
+        },
+        "wards": {
+          "Sigowet": {
+            "lat": -0.42377,
+            "lng": 35.06678
+          },
+          "Kaplelartet": {
+            "lat": -0.35241,
+            "lng": 35.06403
+          },
+          "Soliat": {
+            "lat": -0.29128,
+            "lng": 35.11456
+          },
+          "Soin": {
+            "lat": -0.21327,
+            "lng": 35.15688
+          }
+        }
+      }
+    }
+  },
+  "Bomet": {
+    "coords": {
+      "lat": -0.72629,
+      "lng": 35.2986
+    },
+    "constituencies": {
+      "Sotik": {
+        "coords": {
+          "lat": -0.75766,
+          "lng": 35.13728
+        },
+        "wards": {
+          "Ndanai/Abosi": {
+            "lat": -0.86292,
+            "lng": 35.08901
+          },
+          "Chemagel": {
+            "lat": -0.68544,
+            "lng": 35.13238
+          },
+          "Kipsonoi": {
+            "lat": -0.76236,
+            "lng": 35.17726
+          },
+          "Kapletundo": {
+            "lat": -0.66925,
+            "lng": 35.20989
+          },
+          "Rongena/Manaret": {
+            "lat": -0.71278,
+            "lng": 35.08705
+          }
+        }
+      },
+      "Chepalungu": {
+        "coords": {
+          "lat": -0.89883,
+          "lng": 35.25263
+        },
+        "wards": {
+          "Kong'Asis": {
+            "lat": -0.83683,
+            "lng": 35.23342
+          },
+          "Nyangores": {
+            "lat": -0.82284,
+            "lng": 35.31691
+          },
+          "Sigor": {
+            "lat": -0.93352,
+            "lng": 35.29667
+          },
+          "Chebunyo": {
+            "lat": -0.961,
+            "lng": 35.20172
+          },
+          "Siongiroi": {
+            "lat": -0.88461,
+            "lng": 35.19439
+          }
+        }
+      },
+      "Bomet East": {
+        "coords": {
+          "lat": -0.83487,
+          "lng": 35.41959
+        },
+        "wards": {
+          "Merigi": {
+            "lat": -0.76048,
+            "lng": 35.41
+          },
+          "Kembu": {
+            "lat": -0.80323,
+            "lng": 35.4275
+          },
+          "Longisa": {
+            "lat": -0.84823,
+            "lng": 35.40643
+          },
+          "Kipreres": {
+            "lat": -0.91502,
+            "lng": 35.38004
+          },
+          "Chemaner": {
+            "lat": -0.80379,
+            "lng": 35.49232
+          }
+        }
+      },
+      "Bomet Central": {
+        "coords": {
+          "lat": -0.72411,
+          "lng": 35.31511
+        },
+        "wards": {
+          "Silibwet Township": {
+            "lat": -0.74102,
+            "lng": 35.34927
+          },
+          "Ndaraweta": {
+            "lat": -0.68169,
+            "lng": 35.37914
+          },
+          "Singorwet": {
+            "lat": -0.71202,
+            "lng": 35.33891
+          },
+          "Chesoen": {
+            "lat": -0.6869,
+            "lng": 35.28783
+          },
+          "Mutarakwa": {
+            "lat": -0.76026,
+            "lng": 35.2606
+          }
+        }
+      },
+      "Konoin": {
+        "coords": {
+          "lat": -0.54424,
+          "lng": 35.37411
+        },
+        "wards": {
+          "Chepchabas": null,
+          "Kimulot": null,
+          "Mogogosiek": null,
+          "Boito": null,
+          "Embomos": null
+        }
+      }
+    }
+  },
+  "Kakamega": {
+    "coords": {
+      "lat": 0.40368,
+      "lng": 34.74451
+    },
+    "constituencies": {
+      "Lugari": {
+        "coords": {
+          "lat": 0.64345,
+          "lng": 34.91588
+        },
+        "wards": {
+          "Mautuma": {
+            "lat": 0.72601,
+            "lng": 35.00388
+          },
+          "Lugari": {
+            "lat": 0.68085,
+            "lng": 34.92281
+          },
+          "Lumakanda": {
+            "lat": 0.65125,
+            "lng": 34.98978
+          },
+          "Chekalini": {
+            "lat": 0.63039,
+            "lng": 34.90315
+          },
+          "Chevaywa": null,
+          "Lwandeti": {
+            "lat": 0.61258,
+            "lng": 34.84461
+          }
+        }
+      },
+      "Likuyani": {
+        "coords": {
+          "lat": 0.76126,
+          "lng": 35.09053
+        },
+        "wards": {
+          "Likuyani": {
+            "lat": 0.68682,
+            "lng": 35.09955
+          },
+          "Sango": {
+            "lat": 0.75355,
+            "lng": 35.08131
+          },
+          "Kongoni": {
+            "lat": 0.7798,
+            "lng": 35.12512
+          },
+          "Nzoia": {
+            "lat": 0.82926,
+            "lng": 35.07512
+          },
+          "Sinoko": {
+            "lat": 0.87524,
+            "lng": 35.06334
+          }
+        }
+      },
+      "Malava": {
+        "coords": {
+          "lat": 0.44922,
+          "lng": 34.83508
+        },
+        "wards": {
+          "West Kabras": {
+            "lat": 0.42267,
+            "lng": 34.75522
+          },
+          "Chemuche": {
+            "lat": 0.444,
+            "lng": 34.88823
+          },
+          "East Kabras": {
+            "lat": 0.40414,
+            "lng": 34.90377
+          },
+          "Butali/Chegulo": {
+            "lat": 0.50111,
+            "lng": 34.82113
+          },
+          "Manda-Shivanga": {
+            "lat": 0.54048,
+            "lng": 34.85995
+          },
+          "Shirugu-Mugai": {
+            "lat": 0.46153,
+            "lng": 34.7955
+          },
+          "South Kabras": {
+            "lat": 0.38187,
+            "lng": 34.80818
+          }
+        }
+      },
+      "Lurambi": {
+        "coords": {
+          "lat": 0.28461,
+          "lng": 34.70264
+        },
+        "wards": {
+          "Butsotso East": {
+            "lat": 0.33275,
+            "lng": 34.74886
+          },
+          "Butsotso South": {
+            "lat": 0.23913,
+            "lng": 34.62476
+          },
+          "Butsotso Central": {
+            "lat": 0.28368,
+            "lng": 34.67549
+          },
+          "Sheywe": {
+            "lat": 0.30556,
+            "lng": 34.75118
+          },
+          "Mahiakalo": {
+            "lat": 0.30143,
+            "lng": 34.77639
+          },
+          "Shirere": {
+            "lat": 0.27046,
+            "lng": 34.7431
+          }
+        }
+      },
+      "Navakholo": {
+        "coords": {
+          "lat": 0.39726,
+          "lng": 34.67462
+        },
+        "wards": {
+          "Ingostse-Mathia": {
+            "lat": 0.36451,
+            "lng": 34.73174
+          },
+          "Shinoyi-Shikomari-Esumeyia": {
+            "lat": 0.33245,
+            "lng": 34.67127
+          },
+          "Bunyala West": {
+            "lat": 0.40986,
+            "lng": 34.62372
+          },
+          "Bunyala East": {
+            "lat": 0.45937,
+            "lng": 34.70618
+          },
+          "Bunyala Central": {
+            "lat": 0.40843,
+            "lng": 34.6836
+          }
+        }
+      },
+      "Mumias West": {
+        "coords": {
+          "lat": 0.27336,
+          "lng": 34.44413
+        },
+        "wards": {
+          "Mumias Central": {
+            "lat": 0.33312,
+            "lng": 34.4589
+          },
+          "Mumias North": {
+            "lat": 0.35512,
+            "lng": 34.49471
+          },
+          "Etenje": {
+            "lat": 0.27999,
+            "lng": 34.43066
+          },
+          "Musanda": {
+            "lat": 0.2289,
+            "lng": 34.43493
+          }
+        }
+      },
+      "Mumias East": {
+        "coords": {
+          "lat": 0.32716,
+          "lng": 34.56599
+        },
+        "wards": {
+          "Lusheya/Lubinu": {
+            "lat": 0.30629,
+            "lng": 34.53486
+          },
+          "Malaha/Isongo/Makunga": {
+            "lat": 0.3229,
+            "lng": 34.60918
+          },
+          "East Wanga": {
+            "lat": 0.35962,
+            "lng": 34.55741
+          }
+        }
+      },
+      "Matungu": {
+        "coords": {
+          "lat": 0.40528,
+          "lng": 34.46042
+        },
+        "wards": {
+          "Koyonzo": {
+            "lat": 0.36481,
+            "lng": 34.40768
+          },
+          "Kholera": {
+            "lat": 0.4349,
+            "lng": 34.49857
+          },
+          "Khalaba": {
+            "lat": 0.42883,
+            "lng": 34.5546
+          },
+          "Mayoni": {
+            "lat": 0.38281,
+            "lng": 34.45966
+          },
+          "Namamali": {
+            "lat": 0.44557,
+            "lng": 34.40511
+          }
+        }
+      },
+      "Butere": {
+        "coords": {
+          "lat": 0.21984,
+          "lng": 34.52412
+        },
+        "wards": {
+          "Marama West": {
+            "lat": 0.24942,
+            "lng": 34.56732
+          },
+          "Marama Central": {
+            "lat": 0.257,
+            "lng": 34.49842
+          },
+          "Marenyo - Shianda": {
+            "lat": 0.18938,
+            "lng": 34.51636
+          },
+          "Marama North": {
+            "lat": 0.21167,
+            "lng": 34.58024
+          },
+          "Marama South": {
+            "lat": 0.18373,
+            "lng": 34.45806
+          }
+        }
+      },
+      "Khwisero": {
+        "coords": {
+          "lat": 0.14535,
+          "lng": 34.58292
+        },
+        "wards": {
+          "Kisa North": {
+            "lat": 0.17347,
+            "lng": 34.62752
+          },
+          "Kisa East": {
+            "lat": 0.14376,
+            "lng": 34.63265
+          },
+          "Kisa West": {
+            "lat": 0.13785,
+            "lng": 34.49803
+          },
+          "Kisa Central": {
+            "lat": 0.15271,
+            "lng": 34.56149
+          }
+        }
+      },
+      "Shinyalu": {
+        "coords": {
+          "lat": 0.27093,
+          "lng": 34.85824
+        },
+        "wards": {
+          "Isukha North": {
+            "lat": 0.3526,
+            "lng": 34.86924
+          },
+          "Murhanda": {
+            "lat": 0.28363,
+            "lng": 34.82183
+          },
+          "Isukha Central": {
+            "lat": 0.23819,
+            "lng": 34.85129
+          },
+          "Isukha South": {
+            "lat": 0.21307,
+            "lng": 34.78148
+          },
+          "Isukha East": {
+            "lat": 0.28227,
+            "lng": 34.9223
+          },
+          "Isukha West": {
+            "lat": 0.23681,
+            "lng": 34.73719
+          }
+        }
+      },
+      "Ikolomani": {
+        "coords": {
+          "lat": 0.18974,
+          "lng": 34.7095
+        },
+        "wards": {
+          "Idakho South": {
+            "lat": 0.15773,
+            "lng": 34.70264
+          },
+          "Idakho East": {
+            "lat": 0.17364,
+            "lng": 34.76192
+          },
+          "Idakho North": {
+            "lat": 0.23403,
+            "lng": 34.67778
+          },
+          "Idakho Central": {
+            "lat": 0.19726,
+            "lng": 34.688
+          }
+        }
+      }
+    }
+  },
+  "Vihiga": {
+    "coords": {
+      "lat": 0.07627,
+      "lng": 34.72232
+    },
+    "constituencies": {
+      "Vihiga": {
+        "coords": {
+          "lat": 0.03265,
+          "lng": 34.69296
+        },
+        "wards": {
+          "Lugaga-Wamuluma": {
+            "lat": 0.07308,
+            "lng": 34.69876
+          },
+          "South Maragoli": {
+            "lat": 0.0086,
+            "lng": 34.69106
+          },
+          "Central Maragoli": {
+            "lat": 0.05214,
+            "lng": 34.719
+          },
+          "Mungoma": {
+            "lat": 0.02969,
+            "lng": 34.66459
+          }
+        }
+      },
+      "Sabatia": {
+        "coords": {
+          "lat": 0.11233,
+          "lng": 34.7561
+        },
+        "wards": {
+          "Lyaduywa/Izava": {
+            "lat": 0.10117,
+            "lng": 34.71939
+          },
+          "West Sabatia": {
+            "lat": 0.13483,
+            "lng": 34.72555
+          },
+          "Chavakali": {
+            "lat": 0.11738,
+            "lng": 34.7137
+          },
+          "North Maragoli": {
+            "lat": 0.09859,
+            "lng": 34.76268
+          },
+          "Wodanga": {
+            "lat": 0.10904,
+            "lng": 34.79368
+          },
+          "Busali": {
+            "lat": 0.14547,
+            "lng": 34.79702
+          }
+        }
+      },
+      "Hamisi": {
+        "coords": {
+          "lat": 0.0956,
+          "lng": 34.82199
+        },
+        "wards": {
+          "Shiru": {
+            "lat": 0.16372,
+            "lng": 34.88029
+          },
+          "Gisambai": {
+            "lat": 0.05997,
+            "lng": 34.76778
+          },
+          "Shamakhokho": {
+            "lat": 0.10471,
+            "lng": 34.83407
+          },
+          "Banja": {
+            "lat": 0.0641,
+            "lng": 34.82113
+          },
+          "Muhudu": {
+            "lat": 0.17439,
+            "lng": 34.84908
+          },
+          "Tambua": {
+            "lat": 0.02488,
+            "lng": 34.7772
+          },
+          "Jepkoyai": {
+            "lat": 0.02653,
+            "lng": 34.73732
+          }
+        }
+      },
+      "Luanda": {
+        "coords": {
+          "lat": 0.02145,
+          "lng": 34.60082
+        },
+        "wards": {
+          "Luanda Township": {
+            "lat": 0.03468,
+            "lng": 34.59613
+          },
+          "Wemilabi": {
+            "lat": 0.06021,
+            "lng": 34.63908
+          },
+          "Mwibona": {
+            "lat": 0.02364,
+            "lng": 34.5637
+          },
+          "Luanda South": {
+            "lat": -0.00776,
+            "lng": 34.56814
+          },
+          "Emabungo": {
+            "lat": 0.02743,
+            "lng": 34.62727
+          }
+        }
+      },
+      "Emuhaya": {
+        "coords": {
+          "lat": 0.08551,
+          "lng": 34.61532
+        },
+        "wards": {
+          "North East Bunyore": {
+            "lat": 0.10506,
+            "lng": 34.65245
+          },
+          "Central Bunyore": {
+            "lat": 0.08853,
+            "lng": 34.61104
+          },
+          "West Bunyore": {
+            "lat": 0.08108,
+            "lng": 34.57943
+          }
+        }
+      }
+    }
+  },
+  "Bungoma": {
+    "coords": {
+      "lat": 0.74929,
+      "lng": 34.64046
+    },
+    "constituencies": {
+      "Mt. Elgon": {
+        "coords": {
+          "lat": 0.92462,
+          "lng": 34.59673
+        },
+        "wards": {
+          "Cheptais": {
+            "lat": 0.91086,
+            "lng": 34.471
+          },
+          "Chesikaki": {
+            "lat": 0.90735,
+            "lng": 34.50883
+          },
+          "Chepyuk": {
+            "lat": 0.93912,
+            "lng": 34.56111
+          },
+          "Kapkateny": {
+            "lat": 0.94448,
+            "lng": 34.60893
+          },
+          "Kaptama": {
+            "lat": 0.98176,
+            "lng": 34.68925
+          },
+          "Elgon": {
+            "lat": 0.92265,
+            "lng": 34.65692
+          }
+        }
+      },
+      "Sirisia": {
+        "coords": {
+          "lat": 0.7426,
+          "lng": 34.47244
+        },
+        "wards": {
+          "Namwela": {
+            "lat": 0.7608,
+            "lng": 34.54326
+          },
+          "Malakisi/South Kulisiru": {
+            "lat": 0.73081,
+            "lng": 34.48476
+          },
+          "Lwandanyi": {
+            "lat": 0.76351,
+            "lng": 34.42728
+          }
+        }
+      },
+      "Kabuchai": {
+        "coords": {
+          "lat": 0.69,
+          "lng": 34.60335
+        },
+        "wards": {
+          "Kabuchai/Chwele": {
+            "lat": 0.71278,
+            "lng": 34.57484
+          },
+          "West Nalondo": {
+            "lat": 0.63636,
+            "lng": 34.5767
+          },
+          "Bwake/Luuya": {
+            "lat": 0.6671,
+            "lng": 34.62873
+          },
+          "Mukuyuni": {
+            "lat": 0.76552,
+            "lng": 34.62123
+          }
+        }
+      },
+      "Bumula": {
+        "coords": {
+          "lat": 0.56352,
+          "lng": 34.45689
+        },
+        "wards": {
+          "South Bukusu": {
+            "lat": 0.53986,
+            "lng": 34.48806
+          },
+          "Bumula": {
+            "lat": 0.53773,
+            "lng": 34.4354
+          },
+          "Khasoko": {
+            "lat": 0.48983,
+            "lng": 34.42125
+          },
+          "Kabula": {
+            "lat": 0.48721,
+            "lng": 34.52394
+          },
+          "Kimaeti": {
+            "lat": 0.60983,
+            "lng": 34.40459
+          },
+          "West Bukusu": {
+            "lat": 0.60404,
+            "lng": 34.4777
+          },
+          "Siboti": {
+            "lat": 0.6559,
+            "lng": 34.46472
+          }
+        }
+      },
+      "Kanduyi": {
+        "coords": {
+          "lat": 0.55418,
+          "lng": 34.59238
+        },
+        "wards": {
+          "Bukembe West": {
+            "lat": 0.58486,
+            "lng": 34.6068
+          },
+          "Bukembe East": {
+            "lat": 0.58653,
+            "lng": 34.66049
+          },
+          "Township": {
+            "lat": 0.57696,
+            "lng": 34.55563
+          },
+          "Khalaba": {
+            "lat": 0.57387,
+            "lng": 34.56514
+          },
+          "Musikoma": {
+            "lat": 0.5532,
+            "lng": 34.53506
+          },
+          "East Sang'Alo": {
+            "lat": 0.50015,
+            "lng": 34.6303
+          },
+          "Marakaru/Tuuti": {
+            "lat": 0.64888,
+            "lng": 34.52641
+          },
+          "West Sang'Alo": {
+            "lat": 0.51878,
+            "lng": 34.58578
+          }
+        }
+      },
+      "Webuye East": {
+        "coords": {
+          "lat": 0.6583,
+          "lng": 34.78665
+        },
+        "wards": {
+          "Mihuu": {
+            "lat": 0.65146,
+            "lng": 34.78939
+          },
+          "Ndivisi": {
+            "lat": 0.7158,
+            "lng": 34.79563
+          },
+          "Maraka": {
+            "lat": 0.58718,
+            "lng": 34.75984
+          }
+        }
+      },
+      "Webuye West": {
+        "coords": {
+          "lat": 0.63613,
+          "lng": 34.70686
+        },
+        "wards": {
+          "Misikhu": {
+            "lat": 0.69961,
+            "lng": 34.72173
+          },
+          "Sitikho": {
+            "lat": 0.53929,
+            "lng": 34.69766
+          },
+          "Matulo": {
+            "lat": 0.62354,
+            "lng": 34.73145
+          },
+          "Bokoli": {
+            "lat": 0.68209,
+            "lng": 34.67659
+          }
+        }
+      },
+      "Kimilili": {
+        "coords": {
+          "lat": 0.78263,
+          "lng": 34.73414
+        },
+        "wards": {
+          "Kibingei": {
+            "lat": 0.78247,
+            "lng": 34.67789
+          },
+          "Kimilili": {
+            "lat": 0.75977,
+            "lng": 34.72808
+          },
+          "Maeni": {
+            "lat": 0.8081,
+            "lng": 34.74717
+          },
+          "Kamukuywa": {
+            "lat": 0.80842,
+            "lng": 34.78749
+          }
+        }
+      },
+      "Tongaren": {
+        "coords": {
+          "lat": 0.78022,
+          "lng": 34.92772
+        },
+        "wards": {
+          "Mbakalo": {
+            "lat": 0.71524,
+            "lng": 34.85747
+          },
+          "Naitiri/Kabuyefwe": {
+            "lat": 0.7718,
+            "lng": 34.90296
+          },
+          "Milima": {
+            "lat": 0.78137,
+            "lng": 34.845
+          },
+          "Ndalu/ Tabani": {
+            "lat": 0.85507,
+            "lng": 34.97573
+          },
+          "Tongaren": {
+            "lat": 0.79823,
+            "lng": 34.96077
+          },
+          "Soysambu/ Mitua": {
+            "lat": 0.78749,
+            "lng": 35.02674
+          }
+        }
+      }
+    }
+  },
+  "Busia": {
+    "coords": {
+      "lat": 0.38744,
+      "lng": 34.19363
+    },
+    "constituencies": {
+      "Teso North": {
+        "coords": {
+          "lat": 0.67749,
+          "lng": 34.34196
+        },
+        "wards": {
+          "Malaba Central": {
+            "lat": 0.6368,
+            "lng": 34.28872
+          },
+          "Malaba North": {
+            "lat": 0.66367,
+            "lng": 34.31767
+          },
+          "Ang'Urai South": {
+            "lat": 0.68297,
+            "lng": 34.36724
+          },
+          "Ang'Urai North": {
+            "lat": 0.73761,
+            "lng": 34.3429
+          },
+          "Ang'Urai East": {
+            "lat": 0.74191,
+            "lng": 34.39682
+          },
+          "Malaba South": {
+            "lat": 0.61688,
+            "lng": 34.31237
+          }
+        }
+      },
+      "Teso South": {
+        "coords": {
+          "lat": 0.53916,
+          "lng": 34.21897
+        },
+        "wards": {
+          "Ang'Orom": {
+            "lat": 0.48467,
+            "lng": 34.12941
+          },
+          "Chakol South": {
+            "lat": 0.51761,
+            "lng": 34.16368
+          },
+          "Chakol North": {
+            "lat": 0.56424,
+            "lng": 34.1855
+          },
+          "Amukura West": {
+            "lat": 0.59938,
+            "lng": 34.21722
+          },
+          "Amukura East": {
+            "lat": 0.55675,
+            "lng": 34.30085
+          },
+          "Amukura Central": {
+            "lat": 0.53447,
+            "lng": 34.24708
+          }
+        }
+      },
+      "Nambale": {
+        "coords": {
+          "lat": 0.4824,
+          "lng": 34.31446
+        },
+        "wards": {
+          "Nambale Township": {
+            "lat": 0.46929,
+            "lng": 34.25532
+          },
+          "Bukhayo North/Waltsi": {
+            "lat": 0.554,
+            "lng": 34.36277
+          },
+          "Bukhayo East": {
+            "lat": 0.48968,
+            "lng": 34.35356
+          },
+          "Bukhayo Central": {
+            "lat": 0.43394,
+            "lng": 34.3018
+          }
+        }
+      },
+      "Matayos": {
+        "coords": {
+          "lat": 0.40243,
+          "lng": 34.16782
+        },
+        "wards": {
+          "Bukhayo West": {
+            "lat": 0.4234,
+            "lng": 34.14875
+          },
+          "Mayenje": {
+            "lat": 0.43381,
+            "lng": 34.10336
+          },
+          "Matayos South": {
+            "lat": 0.37221,
+            "lng": 34.18931
+          },
+          "Busibwabo": {
+            "lat": 0.43134,
+            "lng": 34.20099
+          },
+          "Burumba": {
+            "lat": 0.45743,
+            "lng": 34.11311
+          }
+        }
+      },
+      "Butula": {
+        "coords": {
+          "lat": 0.34907,
+          "lng": 34.29524
+        },
+        "wards": {
+          "Marachi West": {
+            "lat": 0.31183,
+            "lng": 34.20728
+          },
+          "Kingandole": {
+            "lat": 0.36353,
+            "lng": 34.23338
+          },
+          "Marachi Central": {
+            "lat": 0.35019,
+            "lng": 34.26965
+          },
+          "Marachi East": {
+            "lat": 0.33485,
+            "lng": 34.33778
+          },
+          "Marachi North": {
+            "lat": 0.38581,
+            "lng": 34.36566
+          },
+          "Elugulu": {
+            "lat": 0.388,
+            "lng": 34.31177
+          }
+        }
+      },
+      "Funyula": {
+        "coords": {
+          "lat": 0.24498,
+          "lng": 34.07779
+        },
+        "wards": {
+          "Namboboto Nambuku": {
+            "lat": 0.32458,
+            "lng": 34.10706
+          },
+          "Nangina": {
+            "lat": 0.2831,
+            "lng": 34.11271
+          },
+          "Ageng'A Nanguba": {
+            "lat": 0.2351,
+            "lng": 34.05974
+          },
+          "Bwiri": {
+            "lat": 0.18319,
+            "lng": 34.04414
+          }
+        }
+      },
+      "Budalangi": {
+        "coords": {
+          "lat": 0.07653,
+          "lng": 33.99634
+        },
+        "wards": {
+          "Bunyala Central": {
+            "lat": 0.07821,
+            "lng": 34.04114
+          },
+          "Bunyala North": {
+            "lat": 0.14269,
+            "lng": 34.02831
+          },
+          "Bunyala West": {
+            "lat": 0.11406,
+            "lng": 33.95723
+          },
+          "Bunyala South": {
+            "lat": 0.02946,
+            "lng": 33.98534
+          }
+        }
+      }
+    }
+  },
+  "Siaya": {
+    "coords": {
+      "lat": -0.06213,
+      "lng": 34.24764
+    },
+    "constituencies": {
+      "Ugenya": {
+        "coords": {
+          "lat": 0.23643,
+          "lng": 34.22617
+        },
+        "wards": {
+          "West Ugenya": {
+            "lat": 0.21316,
+            "lng": 34.14456
+          },
+          "Ukwala": {
+            "lat": 0.20338,
+            "lng": 34.20175
+          },
+          "North Ugenya": {
+            "lat": 0.27035,
+            "lng": 34.22997
+          },
+          "East Ugenya": {
+            "lat": 0.27389,
+            "lng": 34.31482
+          }
+        }
+      },
+      "Ugunja": {
+        "coords": {
+          "lat": 0.19187,
+          "lng": 34.33523
+        },
+        "wards": {
+          "Sidindi": {
+            "lat": 0.17193,
+            "lng": 34.38755
+          },
+          "Sigomere": {
+            "lat": 0.22258,
+            "lng": 34.35989
+          },
+          "Ugunja": {
+            "lat": 0.19543,
+            "lng": 34.28031
+          }
+        }
+      },
+      "Alego Usonga": {
+        "coords": {
+          "lat": 0.06161,
+          "lng": 34.23275
+        },
+        "wards": {
+          "Usonga": {
+            "lat": 0.07012,
+            "lng": 34.099
+          },
+          "West Alego": {
+            "lat": 0.11837,
+            "lng": 34.17048
+          },
+          "Central Alego": {
+            "lat": 0.08863,
+            "lng": 34.22519
+          },
+          "Siaya Township": {
+            "lat": 0.05793,
+            "lng": 34.27643
+          },
+          "North Alego": {
+            "lat": 0.11249,
+            "lng": 34.31496
+          },
+          "South East Alego": {
+            "lat": 0.01743,
+            "lng": 34.29575
+          }
+        }
+      },
+      "Gem": {
+        "coords": {
+          "lat": 0.04631,
+          "lng": 34.4533
+        },
+        "wards": {
+          "North Gem": {
+            "lat": 0.12336,
+            "lng": 34.41625
+          },
+          "West Gem": {
+            "lat": 0.03781,
+            "lng": 34.41115
+          },
+          "Central Gem": {
+            "lat": 0.0772,
+            "lng": 34.47023
+          },
+          "Yala Township": {
+            "lat": 0.10697,
+            "lng": 34.52975
+          },
+          "East Gem": {
+            "lat": 0.03671,
+            "lng": 34.51891
+          },
+          "South Gem": {
+            "lat": -0.0204,
+            "lng": 34.43764
+          }
+        }
+      },
+      "Bondo": {
+        "coords": {
+          "lat": -0.16453,
+          "lng": 34.12823
+        },
+        "wards": {
+          "West Yimbo": {
+            "lat": -0.12962,
+            "lng": 34.01486
+          },
+          "Central Sakwa": {
+            "lat": -0.23211,
+            "lng": 34.09424
+          },
+          "South Sakwa": {
+            "lat": -0.22662,
+            "lng": 34.21744
+          },
+          "Yimbo East": {
+            "lat": -0.02293,
+            "lng": 34.12225
+          },
+          "West Sakwa": {
+            "lat": -0.0777,
+            "lng": 34.20933
+          },
+          "North Sakwa": {
+            "lat": -0.08354,
+            "lng": 34.30806
+          }
+        }
+      },
+      "Rarieda": {
+        "coords": {
+          "lat": -0.25388,
+          "lng": 34.35244
+        },
+        "wards": {
+          "East Asembo": {
+            "lat": -0.15795,
+            "lng": 34.41227
+          },
+          "West Asembo": {
+            "lat": -0.16512,
+            "lng": 34.35147
+          },
+          "North Uyoma": {
+            "lat": -0.26971,
+            "lng": 34.3819
+          },
+          "South Uyoma": {
+            "lat": -0.358,
+            "lng": 34.32245
+          },
+          "West Uyoma": {
+            "lat": -0.27999,
+            "lng": 34.27994
+          }
+        }
+      }
+    }
+  },
+  "Kisumu": {
+    "coords": {
+      "lat": -0.16946,
+      "lng": 34.8352
+    },
+    "constituencies": {
+      "Kisumu East": {
+        "coords": {
+          "lat": -0.10871,
+          "lng": 34.79442
+        },
+        "wards": {
+          "Kajulu": {
+            "lat": -0.02554,
+            "lng": 34.79142
+          },
+          "Kolwa East": {
+            "lat": -0.12465,
+            "lng": 34.83371
+          },
+          "Manyatta 'B'": {
+            "lat": -0.08568,
+            "lng": 34.78786
+          },
+          "Nyalenda 'A'": {
+            "lat": -0.11078,
+            "lng": 34.77265
+          },
+          "Kolwa Central": {
+            "lat": -0.12603,
+            "lng": 34.77382
+          }
+        }
+      },
+      "Kisumu West": {
+        "coords": {
+          "lat": -0.09177,
+          "lng": 34.65552
+        },
+        "wards": {
+          "South West Kisumu": {
+            "lat": -0.13081,
+            "lng": 34.6316
+          },
+          "Central Kisumu": {
+            "lat": -0.09511,
+            "lng": 34.7022
+          },
+          "Kisumu North": {
+            "lat": -0.03183,
+            "lng": 34.72429
+          },
+          "West Kisumu": {
+            "lat": -0.05076,
+            "lng": 34.66658
+          },
+          "North West Kisumu": {
+            "lat": -0.01684,
+            "lng": 34.61731
+          }
+        }
+      },
+      "Kisumu Central": {
+        "coords": {
+          "lat": -0.11823,
+          "lng": 34.74178
+        },
+        "wards": {
+          "Railways": {
+            "lat": -0.06898,
+            "lng": 34.75668
+          },
+          "Migosi": {
+            "lat": -0.06977,
+            "lng": 34.77794
+          },
+          "Shaurimoyo Kaloleni": {
+            "lat": -0.09138,
+            "lng": 34.76724
+          },
+          "Market Milimani": {
+            "lat": -0.1235,
+            "lng": 34.72516
+          },
+          "Kondele": {
+            "lat": -0.0839,
+            "lng": 34.77966
+          },
+          "Nyalenda B": {
+            "lat": -0.14247,
+            "lng": 34.7323
+          }
+        }
+      },
+      "Seme": {
+        "coords": {
+          "lat": -0.14919,
+          "lng": 34.51781
+        },
+        "wards": {
+          "West Seme": {
+            "lat": -0.1839,
+            "lng": 34.48483
+          },
+          "Central Seme": {
+            "lat": -0.16236,
+            "lng": 34.54849
+          },
+          "East Seme": {
+            "lat": -0.09503,
+            "lng": 34.56353
+          },
+          "North Seme": {
+            "lat": -0.04935,
+            "lng": 34.50152
+          }
+        }
+      },
+      "Nyando": {
+        "coords": {
+          "lat": -0.21268,
+          "lng": 34.86761
+        },
+        "wards": {
+          "East Kano/Wawidhi": {
+            "lat": -0.22341,
+            "lng": 35.00001
+          },
+          "Awasi/Onjiko": {
+            "lat": -0.17429,
+            "lng": 35.06539
+          },
+          "Ahero": {
+            "lat": -0.18643,
+            "lng": 34.93717
+          },
+          "Kabonyo/Kanyagwal": {
+            "lat": -0.23484,
+            "lng": 34.78082
+          },
+          "Kobura": {
+            "lat": -0.18618,
+            "lng": 34.76393
+          }
+        }
+      },
+      "Muhoroni": {
+        "coords": {
+          "lat": -0.10773,
+          "lng": 35.08118
+        },
+        "wards": {
+          "Miwani": {
+            "lat": -0.04511,
+            "lng": 34.92528
+          },
+          "Ombeyi": {
+            "lat": -0.10454,
+            "lng": 34.92502
+          },
+          "Masogo/Nyang'Oma": {
+            "lat": -0.1117,
+            "lng": 35.04683
+          },
+          "Chemelil": {
+            "lat": -0.06969,
+            "lng": 35.15264
+          },
+          "Muhoroni/Koru": {
+            "lat": -0.17108,
+            "lng": 35.25313
+          }
+        }
+      },
+      "Nyakach": {
+        "coords": {
+          "lat": -0.32408,
+          "lng": 34.90679
+        },
+        "wards": {
+          "South West Nyakach": {
+            "lat": -0.37674,
+            "lng": 34.91083
+          },
+          "North Nyakach": {
+            "lat": -0.27327,
+            "lng": 34.96625
+          },
+          "Central Nyakach": {
+            "lat": -0.31044,
+            "lng": 34.9161
+          },
+          "West Nyakach": {
+            "lat": -0.31515,
+            "lng": 34.81339
+          },
+          "South East Nyakach": {
+            "lat": -0.36517,
+            "lng": 34.9742
+          }
+        }
+      }
+    }
+  },
+  "Homa Bay": {
+    "coords": {
+      "lat": -0.54281,
+      "lng": 34.359
+    },
+    "constituencies": {
+      "Kasipul": {
+        "coords": {
+          "lat": -0.50178,
+          "lng": 34.71025
+        },
+        "wards": {
+          "West Kasipul": {
+            "lat": -0.53911,
+            "lng": 34.67003
+          },
+          "South Kasipul": {
+            "lat": -0.51855,
+            "lng": 34.72114
+          },
+          "Central Kasipul": {
+            "lat": -0.44624,
+            "lng": 34.70395
+          },
+          "East Kamagak": {
+            "lat": -0.46701,
+            "lng": 34.76893
+          },
+          "West Kamagak": {
+            "lat": -0.49131,
+            "lng": 34.73939
+          }
+        }
+      },
+      "Kabondo Kasipul": {
+        "coords": {
+          "lat": -0.4433,
+          "lng": 34.86233
+        },
+        "wards": {
+          "Kabondo East": {
+            "lat": -0.41999,
+            "lng": 34.9418
+          },
+          "Kabondo West": {
+            "lat": -0.42338,
+            "lng": 34.86286
+          },
+          "Kokwanyo/Kakelo": {
+            "lat": -0.44333,
+            "lng": 34.80093
+          },
+          "Kojwach": {
+            "lat": -0.48403,
+            "lng": 34.84382
+          }
+        }
+      },
+      "Karachuonyo": {
+        "coords": {
+          "lat": -0.36488,
+          "lng": 34.60152
+        },
+        "wards": {
+          "West Karachuonyo": {
+            "lat": -0.38162,
+            "lng": 34.47047
+          },
+          "North Karachuonyo": {
+            "lat": -0.36605,
+            "lng": 34.6533
+          },
+          "Central": {
+            "lat": -0.34029,
+            "lng": 34.6094
+          },
+          "Kanyaluo": {
+            "lat": -0.44065,
+            "lng": 34.62486
+          },
+          "Kibiri": {
+            "lat": -0.42343,
+            "lng": 34.55994
+          },
+          "Wangchieng": {
+            "lat": -0.3346,
+            "lng": 34.72858
+          },
+          "Kendu Bay Town": {
+            "lat": -0.32753,
+            "lng": 34.66296
+          }
+        }
+      },
+      "Rangwe": {
+        "coords": {
+          "lat": -0.53894,
+          "lng": 34.56961
+        },
+        "wards": {
+          "West Gem": {
+            "lat": -0.61266,
+            "lng": 34.58067
+          },
+          "East Gem": {
+            "lat": -0.58554,
+            "lng": 34.60935
+          },
+          "Kagan": {
+            "lat": -0.50931,
+            "lng": 34.60273
+          },
+          "Kochia": {
+            "lat": -0.485,
+            "lng": 34.51043
+          }
+        }
+      },
+      "Homa Bay Town": {
+        "coords": {
+          "lat": -0.55669,
+          "lng": 34.47591
+        },
+        "wards": {
+          "Homa Bay Central": {
+            "lat": -0.52151,
+            "lng": 34.4672
+          },
+          "Homa Bay Arujo": {
+            "lat": -0.54285,
+            "lng": 34.44938
+          },
+          "Homa Bay West": {
+            "lat": -0.58781,
+            "lng": 34.4466
+          },
+          "Homa Bay East": {
+            "lat": -0.53407,
+            "lng": 34.48794
+          }
+        }
+      },
+      "Ndhiwa": {
+        "coords": {
+          "lat": -0.73378,
+          "lng": 34.38203
+        },
+        "wards": {
+          "Kwabwai": {
+            "lat": -0.76674,
+            "lng": 34.2723
+          },
+          "Kanyadoto": {
+            "lat": -0.78392,
+            "lng": 34.34226
+          },
+          "Kanyikela": {
+            "lat": -0.78664,
+            "lng": 34.37748
+          },
+          "Kabuoch North": {
+            "lat": -0.71477,
+            "lng": 34.48011
+          },
+          "Kabuoch South/Pala": {
+            "lat": -0.80586,
+            "lng": 34.43518
+          },
+          "Kanyamwa Kologi": {
+            "lat": -0.63136,
+            "lng": 34.40956
+          },
+          "Kanyamwa Kosewe": {
+            "lat": -0.69588,
+            "lng": 34.35656
+          }
+        }
+      },
+      "Suba North": {
+        "coords": {
+          "lat": -0.45825,
+          "lng": 34.21372
+        },
+        "wards": {
+          "Mfangano Island": {
+            "lat": -0.43548,
+            "lng": 34.00957
+          },
+          "Rusinga Island": {
+            "lat": -0.38428,
+            "lng": 34.15105
+          },
+          "Kasgunga": {
+            "lat": -0.44812,
+            "lng": 34.23086
+          },
+          "Gembe": {
+            "lat": -0.47025,
+            "lng": 34.31978
+          },
+          "Lambwe": {
+            "lat": -0.55313,
+            "lng": 34.35734
+          }
+        }
+      },
+      "Suba South": {
+        "coords": {
+          "lat": -0.64268,
+          "lng": 34.11142
+        },
+        "wards": {
+          "Gwassi South": {
+            "lat": -0.722,
+            "lng": 34.10644
+          },
+          "Gwassi North": {
+            "lat": -0.67996,
+            "lng": 34.01744
+          },
+          "Kaksingri West": {
+            "lat": -0.56009,
+            "lng": 34.07208
+          },
+          "Ruma-Kaksingri": {
+            "lat": -0.60868,
+            "lng": 34.24972
+          }
+        }
+      }
+    }
+  },
+  "Migori": {
+    "coords": {
+      "lat": -0.98954,
+      "lng": 34.36335
+    },
+    "constituencies": {
+      "Rongo": {
+        "coords": {
+          "lat": -0.77582,
+          "lng": 34.59595
+        },
+        "wards": {
+          "North Kamagambo": {
+            "lat": -0.68027,
+            "lng": 34.6093
+          },
+          "Central Kamagambo": {
+            "lat": -0.75189,
+            "lng": 34.60396
+          },
+          "East Kamagambo": {
+            "lat": -0.72742,
+            "lng": 34.57036
+          },
+          "South Kamagambo": {
+            "lat": -0.87414,
+            "lng": 34.60367
+          }
+        }
+      },
+      "Awendo": {
+        "coords": {
+          "lat": -0.87218,
+          "lng": 34.54256
+        },
+        "wards": {
+          "North Sakwa": {
+            "lat": -0.79459,
+            "lng": 34.50354
+          },
+          "South Sakwa": {
+            "lat": -0.93737,
+            "lng": 34.56963
+          },
+          "West Sakwa": {
+            "lat": -0.83083,
+            "lng": 34.5012
+          },
+          "Central Sakwa": {
+            "lat": -0.85826,
+            "lng": 34.53322
+          }
+        }
+      },
+      "Suna East": {
+        "coords": {
+          "lat": -1.05673,
+          "lng": 34.48795
+        },
+        "wards": {
+          "God Jope": {
+            "lat": -1.05761,
+            "lng": 34.5265
+          },
+          "Suna Central": {
+            "lat": -1.07619,
+            "lng": 34.49647
+          },
+          "Kakrao": {
+            "lat": -1.0225,
+            "lng": 34.42426
+          },
+          "Kwa": {
+            "lat": -1.09425,
+            "lng": 34.59701
+          }
+        }
+      },
+      "Suna West": {
+        "coords": {
+          "lat": -1.09237,
+          "lng": 34.35985
+        },
+        "wards": {
+          "Wiga": {
+            "lat": -1.04629,
+            "lng": 34.33092
+          },
+          "Wasweta Ii": {
+            "lat": -1.09344,
+            "lng": 34.40823
+          },
+          "Ragana-Oruba": {
+            "lat": -1.08823,
+            "lng": 34.46524
+          },
+          "Wasimbete": {
+            "lat": -1.12269,
+            "lng": 34.32892
+          }
+        }
+      },
+      "Uriri": {
+        "coords": {
+          "lat": -0.94234,
+          "lng": 34.44885
+        },
+        "wards": {
+          "West Kanyamkago": {
+            "lat": -0.94841,
+            "lng": 34.39579
+          },
+          "North Kanyamkago": {
+            "lat": -0.87037,
+            "lng": 34.41723
+          },
+          "Central Kanyamkago": {
+            "lat": -0.92781,
+            "lng": 34.45576
+          },
+          "South Kanyamkago": {
+            "lat": -0.97974,
+            "lng": 34.51461
+          },
+          "East Kanyamkago": {
+            "lat": -1.02603,
+            "lng": 34.5691
+          }
+        }
+      },
+      "Nyatike": {
+        "coords": {
+          "lat": -0.92305,
+          "lng": 34.14029
+        },
+        "wards": {
+          "Kachien'G": {
+            "lat": -0.82031,
+            "lng": 34.06712
+          },
+          "Kanyasa": {
+            "lat": -0.80345,
+            "lng": 34.2206
+          },
+          "North Kadem": {
+            "lat": -0.89705,
+            "lng": 34.16836
+          },
+          "Macalder/Kanyarwanda": {
+            "lat": -0.97426,
+            "lng": 34.26501
+          },
+          "Kaler": {
+            "lat": -1.06776,
+            "lng": 34.23584
+          },
+          "Got Kachola": {
+            "lat": -0.98799,
+            "lng": 34.1685
+          },
+          "Muhuru": {
+            "lat": -0.97331,
+            "lng": 34.04108
+          }
+        }
+      },
+      "Kuria West": {
+        "coords": {
+          "lat": -1.1768,
+          "lng": 34.51575
+        },
+        "wards": {
+          "Bukira East": {
+            "lat": -1.19049,
+            "lng": 34.61227
+          },
+          "Bukira Centrl/Ikerege": {
+            "lat": -1.18818,
+            "lng": 34.5612
+          },
+          "Isibania": {
+            "lat": -1.23113,
+            "lng": 34.47948
+          },
+          "Makerero": {
+            "lat": -1.22238,
+            "lng": 34.50642
+          },
+          "Masaba": {
+            "lat": -1.13022,
+            "lng": 34.5443
+          },
+          "Tagare": {
+            "lat": -1.16016,
+            "lng": 34.4687
+          },
+          "Nyamosense/Komosoko": {
+            "lat": -1.17838,
+            "lng": 34.42461
+          }
+        }
+      },
+      "Kuria East": {
+        "coords": {
+          "lat": -1.27717,
+          "lng": 34.63722
+        },
+        "wards": {
+          "Gokeharaka/Getambwega": {
+            "lat": -1.25389,
+            "lng": 34.56197
+          },
+          "Ntimaru West": {
+            "lat": -1.33934,
+            "lng": 34.68563
+          },
+          "Ntimaru East": {
+            "lat": -1.30643,
+            "lng": 34.69749
+          },
+          "Nyabasi East": {
+            "lat": -1.25708,
+            "lng": 34.66622
+          },
+          "Nyabasi West": {
+            "lat": -1.25289,
+            "lng": 34.62762
+          }
+        }
+      }
+    }
+  },
+  "Kisii": {
+    "coords": {
+      "lat": -0.7746,
+      "lng": 34.77472
+    },
+    "constituencies": {
+      "Bonchari": {
+        "coords": {
+          "lat": -0.66714,
+          "lng": 34.69049
+        },
+        "wards": {
+          "Bomariba": {
+            "lat": -0.62433,
+            "lng": 34.69441
+          },
+          "Bogiakumu": {
+            "lat": -0.666,
+            "lng": 34.72806
+          },
+          "Bomorenda": {
+            "lat": -0.68963,
+            "lng": 34.70529
+          },
+          "Riana": {
+            "lat": -0.66218,
+            "lng": 34.66072
+          }
+        }
+      },
+      "South Mugirango": {
+        "coords": {
+          "lat": -0.85241,
+          "lng": 34.65672
+        },
+        "wards": {
+          "Tabaka": {
+            "lat": -0.73408,
+            "lng": 34.65483
+          },
+          "Boikang'A": {
+            "lat": -0.817,
+            "lng": 34.66268
+          },
+          "Bogetenga": {
+            "lat": -0.78546,
+            "lng": 34.64736
+          },
+          "Borabu / Chitago": {
+            "lat": -0.90455,
+            "lng": 34.68008
+          },
+          "Moticho": {
+            "lat": -0.88905,
+            "lng": 34.63484
+          },
+          "Getenga": {
+            "lat": -0.92812,
+            "lng": 34.65891
+          }
+        }
+      },
+      "Bomachoge Borabu": {
+        "coords": {
+          "lat": -0.91286,
+          "lng": 34.75539
+        },
+        "wards": {
+          "Bombaba Borabu": {
+            "lat": -0.89086,
+            "lng": 34.77721
+          },
+          "Boochi Borabu": {
+            "lat": -0.90789,
+            "lng": 34.80833
+          },
+          "Bokimonge": {
+            "lat": -0.906,
+            "lng": 34.75136
+          },
+          "Magenche": {
+            "lat": -0.92122,
+            "lng": 34.71405
+          }
+        }
+      },
+      "Bobasi": {
+        "coords": {
+          "lat": -0.83325,
+          "lng": 34.80918
+        },
+        "wards": {
+          "Masige West": {
+            "lat": -0.83322,
+            "lng": 34.77054
+          },
+          "Masige East": {
+            "lat": -0.82368,
+            "lng": 34.79293
+          },
+          "Basi Central": {
+            "lat": -0.82983,
+            "lng": 34.84133
+          },
+          "Nyacheki": {
+            "lat": -0.88061,
+            "lng": 34.87741
+          },
+          "Basi Bogetaorio": {
+            "lat": -0.89033,
+            "lng": 34.82854
+          },
+          "Bobasi Chache": {
+            "lat": -0.73321,
+            "lng": 34.74326
+          },
+          "Sameta/Mokwerero": {
+            "lat": -0.77446,
+            "lng": 34.75548
+          },
+          "Bobasi Boitangare": {
+            "lat": -0.78586,
+            "lng": 34.79936
+          }
+        }
+      },
+      "Bomachoge Chache": {
+        "coords": {
+          "lat": -0.81273,
+          "lng": 34.70992
+        },
+        "wards": {
+          "Majoge Basi": {
+            "lat": -0.74279,
+            "lng": 34.6999
+          },
+          "Boochi/Tendere": {
+            "lat": -0.79872,
+            "lng": 34.71948
+          },
+          "Bosoti/Sengera": {
+            "lat": -0.84872,
+            "lng": 34.70758
+          }
+        }
+      },
+      "Nyaribari Masaba": {
+        "coords": {
+          "lat": -0.84147,
+          "lng": 34.93238
+        },
+        "wards": {
+          "Ichuni": {
+            "lat": -0.78319,
+            "lng": 34.91928
+          },
+          "Nyamasibi": {
+            "lat": -0.83773,
+            "lng": 34.97372
+          },
+          "Masimba": {
+            "lat": -0.86026,
+            "lng": 34.95107
+          },
+          "Gesusu": {
+            "lat": -0.86231,
+            "lng": 34.90507
+          },
+          "Kiamokama": {
+            "lat": -0.81768,
+            "lng": 34.90494
+          }
+        }
+      },
+      "Nyaribari Chache": {
+        "coords": {
+          "lat": -0.74164,
+          "lng": 34.82344
+        },
+        "wards": {
+          "Bobaracho": {
+            "lat": -0.70386,
+            "lng": 34.80456
+          },
+          "Kisii Central": {
+            "lat": -0.69204,
+            "lng": 34.76344
+          },
+          "Keumbu": {
+            "lat": -0.73387,
+            "lng": 34.84587
+          },
+          "Kiogoro": {
+            "lat": -0.73684,
+            "lng": 34.7882
+          },
+          "Birongo": {
+            "lat": -0.75785,
+            "lng": 34.87903
+          },
+          "Ibeno": {
+            "lat": -0.7733,
+            "lng": 34.8404
+          }
+        }
+      },
+      "Kitutu Chache North": {
+        "coords": {
+          "lat": -0.56722,
+          "lng": 34.82065
+        },
+        "wards": {
+          "Monyerero": {
+            "lat": -0.56656,
+            "lng": 34.85642
+          },
+          "Sensi": {
+            "lat": -0.56615,
+            "lng": 34.81005
+          },
+          "Marani": {
+            "lat": -0.56963,
+            "lng": 34.77638
+          },
+          "Kegogi": {
+            "lat": -0.52688,
+            "lng": 34.84004
+          }
+        }
+      },
+      "Kitutu Chache South": {
+        "coords": {
+          "lat": -0.62078,
+          "lng": 34.75453
+        },
+        "wards": {
+          "Bogusero": {
+            "lat": -0.58181,
+            "lng": 34.72176
+          },
+          "Bogeka": {
+            "lat": -0.604,
+            "lng": 34.74882
+          },
+          "Nyakoe": {
+            "lat": -0.62232,
+            "lng": 34.7614
+          },
+          "Kitutu   Central": {
+            "lat": -0.65611,
+            "lng": 34.76393
+          },
+          "Nyatieko": {
+            "lat": -0.63825,
+            "lng": 34.79341
+          }
+        }
+      }
+    }
+  },
+  "Nyamira": {
+    "coords": {
+      "lat": -0.64273,
+      "lng": 34.96466
+    },
+    "constituencies": {
+      "Kitutu Masaba": {
+        "coords": {
+          "lat": -0.69108,
+          "lng": 34.90279
+        },
+        "wards": {
+          "Rigoma": {
+            "lat": -0.73764,
+            "lng": 34.93549
+          },
+          "Gachuba": {
+            "lat": -0.70101,
+            "lng": 34.88057
+          },
+          "Kemera": {
+            "lat": -0.66895,
+            "lng": 34.82917
+          },
+          "Magombo": {
+            "lat": -0.65567,
+            "lng": 34.90265
+          },
+          "Manga": {
+            "lat": -0.62684,
+            "lng": 34.85808
+          },
+          "Gesima": {
+            "lat": -0.6955,
+            "lng": 34.97099
+          }
+        }
+      },
+      "West Mugirango": {
+        "coords": {
+          "lat": -0.58615,
+          "lng": 34.93028
+        },
+        "wards": {
+          "Nyamaiya": {
+            "lat": -0.50305,
+            "lng": 34.90808
+          },
+          "Bogichora": {
+            "lat": -0.58119,
+            "lng": 34.91953
+          },
+          "Bosamaro": {
+            "lat": -0.63405,
+            "lng": 34.9385
+          },
+          "Bonyamatuta": {
+            "lat": -0.60816,
+            "lng": 34.95893
+          },
+          "Township": {
+            "lat": -0.55779,
+            "lng": 34.93299
+          }
+        }
+      },
+      "North Mugirango": {
+        "coords": {
+          "lat": -0.50388,
+          "lng": 34.99343
+        },
+        "wards": {
+          "Itibo": {
+            "lat": -0.53623,
+            "lng": 34.99747
+          },
+          "Bomwagamo": {
+            "lat": -0.5051,
+            "lng": 34.9491
+          },
+          "Bokeira": {
+            "lat": -0.44763,
+            "lng": 34.98814
+          },
+          "Magwagwa": {
+            "lat": -0.46836,
+            "lng": 35.02096
+          },
+          "Ekerenyo": {
+            "lat": -0.52274,
+            "lng": 35.02621
+          }
+        }
+      },
+      "Borabu": {
+        "coords": {
+          "lat": -0.71633,
+          "lng": 35.02243
+        },
+        "wards": {
+          "Mekenene": {
+            "lat": -0.62128,
+            "lng": 35.04
+          },
+          "Kiabonyoru": {
+            "lat": -0.58896,
+            "lng": 34.98816
+          },
+          "Nyansiongo": {
+            "lat": -0.75658,
+            "lng": 35.00545
+          },
+          "Esise": {
+            "lat": -0.80471,
+            "lng": 35.03588
+          }
+        }
+      }
+    }
+  },
+  "Nairobi City": {
+    "coords": {
+      "lat": -1.29341,
+      "lng": 36.86819
+    },
+    "constituencies": {
+      "Westlands": {
+        "coords": {
+          "lat": -1.241,
+          "lng": 36.78894
+        },
+        "wards": {
+          "Kitisuru": {
+            "lat": -1.24582,
+            "lng": 36.75411
+          },
+          "Parklands/Highridge": {
+            "lat": -1.25619,
+            "lng": 36.80237
+          },
+          "Karura": {
+            "lat": -1.22746,
+            "lng": 36.80898
+          },
+          "Kangemi": {
+            "lat": -1.26706,
+            "lng": 36.75616
+          },
+          "Mountain View": {
+            "lat": -1.26742,
+            "lng": 36.73641
+          }
+        }
+      },
+      "Dagoretti North": {
+        "coords": {
+          "lat": -1.28131,
+          "lng": 36.77998
+        },
+        "wards": {
+          "Kilimani": {
+            "lat": -1.28403,
+            "lng": 36.78378
+          },
+          "Kawangware": {
+            "lat": -1.28087,
+            "lng": 36.74696
+          },
+          "Gatina": {
+            "lat": -1.2765,
+            "lng": 36.75559
+          },
+          "Kileleshwa": {
+            "lat": -1.26846,
+            "lng": 36.78488
+          },
+          "Kabiro": {
+            "lat": -1.27969,
+            "lng": 36.73853
+          }
+        }
+      },
+      "Dagoretti South": {
+        "coords": {
+          "lat": -1.28514,
+          "lng": 36.7157
+        },
+        "wards": {
+          "Mutu-Ini": {
+            "lat": -1.29162,
+            "lng": 36.69862
+          },
+          "Ngando": {
+            "lat": -1.2983,
+            "lng": 36.74422
+          },
+          "Riruta": {
+            "lat": -1.28597,
+            "lng": 36.73468
+          },
+          "Uthiru/Ruthimitu": {
+            "lat": -1.26883,
+            "lng": 36.70626
+          },
+          "Waithaka": {
+            "lat": -1.28433,
+            "lng": 36.71538
+          }
+        }
+      },
+      "Langata": {
+        "coords": {
+          "lat": -1.35703,
+          "lng": 36.80536
+        },
+        "wards": {
+          "Karen": {
+            "lat": -1.33325,
+            "lng": 36.72641
+          },
+          "Nairobi West": {
+            "lat": -1.3184,
+            "lng": 36.81406
+          },
+          "Mugumu-Ini": {
+            "lat": -1.36988,
+            "lng": 36.85025
+          },
+          "South C": {
+            "lat": -1.3196,
+            "lng": 36.83227
+          },
+          "Nyayo Highrise": {
+            "lat": -1.31057,
+            "lng": 36.80833
+          }
+        }
+      },
+      "Kibra": {
+        "coords": {
+          "lat": -1.30655,
+          "lng": 36.78874
+        },
+        "wards": {
+          "Laini Saba": {
+            "lat": -1.30874,
+            "lng": 36.79251
+          },
+          "Lindi": {
+            "lat": -1.31253,
+            "lng": 36.79155
+          },
+          "Makina": {
+            "lat": -1.30666,
+            "lng": 36.78306
+          },
+          "Woodley/Kenyatta Golf Course": {
+            "lat": -1.30135,
+            "lng": 36.78834
+          },
+          "Sarangombe": {
+            "lat": -1.30994,
+            "lng": 36.77582
+          }
+        }
+      },
+      "Roysambu": {
+        "coords": {
+          "lat": -1.20552,
+          "lng": 36.88434
+        },
+        "wards": {
+          "Githurai": {
+            "lat": -1.19977,
+            "lng": 36.90721
+          },
+          "Kahawa West": {
+            "lat": -1.17448,
+            "lng": 36.91483
+          },
+          "Zimmerman": {
+            "lat": -1.20058,
+            "lng": 36.88006
+          },
+          "Roysambu": {
+            "lat": -1.22318,
+            "lng": 36.86162
+          },
+          "Kahawa": {
+            "lat": -1.18936,
+            "lng": 36.90599
+          }
+        }
+      },
+      "Kasarani": {
+        "coords": {
+          "lat": -1.25195,
+          "lng": 37.0089
+        },
+        "wards": {
+          "Clay City": {
+            "lat": -1.21726,
+            "lng": 36.91466
+          },
+          "Mwiki": {
+            "lat": -1.23264,
+            "lng": 36.96326
+          },
+          "Kasarani": {
+            "lat": -1.22806,
+            "lng": 36.89918
+          },
+          "Njiru": {
+            "lat": -1.24773,
+            "lng": 36.92704
+          },
+          "Ruai": {
+            "lat": -1.25564,
+            "lng": 37.03564
+          }
+        }
+      },
+      "Ruaraka": {
+        "coords": {
+          "lat": -1.24659,
+          "lng": 36.87973
+        },
+        "wards": {
+          "Baba Dogo": {
+            "lat": -1.2408,
+            "lng": 36.87936
+          },
+          "Utalii": {
+            "lat": -1.25238,
+            "lng": 36.86086
+          },
+          "Mathare North": {
+            "lat": -1.24875,
+            "lng": 36.87096
+          },
+          "Lucky Summer": {
+            "lat": -1.23624,
+            "lng": 36.89883
+          },
+          "Korogocho": {
+            "lat": -1.24572,
+            "lng": 36.89122
+          }
+        }
+      },
+      "Embakasi South": {
+        "coords": {
+          "lat": -1.33156,
+          "lng": 36.87815
+        },
+        "wards": {
+          "Imara Daima": {
+            "lat": -1.34291,
+            "lng": 36.88322
+          },
+          "Kwa Njenga": {
+            "lat": -1.3212,
+            "lng": 36.88206
+          },
+          "Kwa Reuben": {
+            "lat": -1.31972,
+            "lng": 36.86355
+          },
+          "Pipeline": {
+            "lat": -1.31302,
+            "lng": 36.89081
+          },
+          "Kware": {
+            "lat": -1.31685,
+            "lng": 36.88651
+          }
+        }
+      },
+      "Embakasi North": {
+        "coords": {
+          "lat": -1.24969,
+          "lng": 36.89814
+        },
+        "wards": {
+          "Kariobangi North": {
+            "lat": -1.25218,
+            "lng": 36.88141
+          },
+          "Dandora Area I": {
+            "lat": -1.25454,
+            "lng": 36.8881
+          },
+          "Dandora Area Ii": {
+            "lat": -1.24819,
+            "lng": 36.89779
+          },
+          "Dandora Area Iii": {
+            "lat": -1.24324,
+            "lng": 36.90533
+          },
+          "Dandora Area Iv": {
+            "lat": -1.2393,
+            "lng": 36.91217
+          }
+        }
+      },
+      "Embakasi Central": {
+        "coords": {
+          "lat": -1.27098,
+          "lng": 36.92173
+        },
+        "wards": {
+          "Kayole North": {
+            "lat": -1.2658,
+            "lng": 36.92023
+          },
+          "Kayole Central": {
+            "lat": -1.27435,
+            "lng": 36.91457
+          },
+          "Kayole South": {
+            "lat": -1.28199,
+            "lng": 36.91209
+          },
+          "Komarock": {
+            "lat": -1.26555,
+            "lng": 36.90993
+          },
+          "Matopeni/Spring Valley": {
+            "lat": -1.25862,
+            "lng": 36.9307
+          }
+        }
+      },
+      "Embakasi East": {
+        "coords": {
+          "lat": -1.30868,
+          "lng": 36.93741
+        },
+        "wards": {
+          "Upper Savannah": {
+            "lat": -1.29301,
+            "lng": 36.89571
+          },
+          "Lower Savannah": {
+            "lat": -1.28474,
+            "lng": 36.90656
+          },
+          "Embakasi": {
+            "lat": -1.32188,
+            "lng": 36.9354
+          },
+          "Utawala": {
+            "lat": -1.29985,
+            "lng": 36.90317
+          },
+          "Mihango": {
+            "lat": -1.27805,
+            "lng": 36.94925
+          }
+        }
+      },
+      "Embakasi West": {
+        "coords": {
+          "lat": -1.2714,
+          "lng": 36.89839
+        },
+        "wards": {
+          "Umoja I": {
+            "lat": -1.28,
+            "lng": 36.88733
+          },
+          "Umoja Ii": {
+            "lat": -1.28058,
+            "lng": 36.89477
+          },
+          "Mowlem": {
+            "lat": -1.26374,
+            "lng": 36.896
+          },
+          "Kariobangi South": {
+            "lat": -1.26914,
+            "lng": 36.8798
+          }
+        }
+      },
+      "Makadara": {
+        "coords": {
+          "lat": -1.29857,
+          "lng": 36.86927
+        },
+        "wards": {
+          "Maringo/Hamza": {
+            "lat": -1.28921,
+            "lng": 36.87084
+          },
+          "Viwandani": {
+            "lat": -1.30286,
+            "lng": 36.87227
+          },
+          "Harambee": {
+            "lat": -1.28273,
+            "lng": 36.87507
+          },
+          "Makongeni": {
+            "lat": -1.29396,
+            "lng": 36.85237
+          }
+        }
+      },
+      "Kamukunji": {
+        "coords": {
+          "lat": -1.27796,
+          "lng": 36.85946
+        },
+        "wards": {
+          "Pumwani": {
+            "lat": -1.28587,
+            "lng": 36.84398
+          },
+          "Eastleigh North": {
+            "lat": -1.27085,
+            "lng": 36.84695
+          },
+          "Eastleigh South": {
+            "lat": -1.27867,
+            "lng": 36.86769
+          },
+          "Airbase": {
+            "lat": -1.27005,
+            "lng": 36.862
+          },
+          "California": {
+            "lat": -1.28234,
+            "lng": 36.84849
+          }
+        }
+      },
+      "Starehe": {
+        "coords": {
+          "lat": -1.29281,
+          "lng": 36.83531
+        },
+        "wards": {
+          "Nairobi Central": {
+            "lat": -1.28315,
+            "lng": 36.82423
+          },
+          "Ngara": {
+            "lat": -1.27154,
+            "lng": 36.82503
+          },
+          "Pangani": {
+            "lat": -1.2698,
+            "lng": 36.83938
+          },
+          "Ziwani/Kariokor": {
+            "lat": -1.27952,
+            "lng": 36.83728
+          },
+          "Landimawe": {
+            "lat": -1.30089,
+            "lng": 36.84078
+          },
+          "Nairobi South": {
+            "lat": -1.31138,
+            "lng": 36.8387
+          }
+        }
+      },
+      "Mathare": {
+        "coords": {
+          "lat": -1.25845,
+          "lng": 36.87119
+        },
+        "wards": {
+          "Hospital": {
+            "lat": -1.25952,
+            "lng": 36.84825
+          },
+          "Mabatini": {
+            "lat": -1.26069,
+            "lng": 36.85878
+          },
+          "Huruma": {
+            "lat": -1.25573,
+            "lng": 36.87119
+          },
+          "Ngei": null,
+          "Mlango Kubwa": {
+            "lat": -1.26269,
+            "lng": 36.84575
+          },
+          "Kiamaiko": {
+            "lat": -1.25451,
+            "lng": 36.87594
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
+// Kept for backwards compatibility. Newer code imports from "@/lib/areas-core".
 export type AreaData = {
   [county: string]: {
-    [subCounty: string]: string[];
+    [constituency: string]: string[];
   };
 };
