@@ -28,7 +28,14 @@ interface EndpointSpec {
   sampleUrl: string;
 }
 
-type LangKey = "curl" | "javascript" | "php" | "python" | "ruby" | "java" | "dart";
+type LangKey =
+  | "curl"
+  | "javascript"
+  | "php"
+  | "python"
+  | "ruby"
+  | "java"
+  | "dart";
 
 const LANG_TABS: { id: LangKey; label: string }[] = [
   { id: "curl", label: "cURL" },
@@ -46,42 +53,54 @@ const AREA_ENDPOINTS: EndpointSpec[] = [
     path: "/api/counties",
     description: "Returns all 47 Kenyan counties with codes and coordinates.",
     params: [
-      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
+      {
+        name: "apiKey",
+        type: "string (required)",
+        desc: `Public areas key: ${AREAS_API_KEY}`,
+      },
     ],
     sampleUrl: `${SITE_URL}/api/counties?apiKey=${AREAS_API_KEY}`,
   },
   {
     method: "GET",
     path: "/api/constituencies",
-    description: "Returns constituencies filtered by county.",
+    description: "Returns constituencies for a given county.",
     params: [
-      { name: "county", type: "string", desc: "County name (e.g. Machakos)" },
-      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
+      {
+        name: "county",
+        type: "string (required)",
+        desc: "County name (e.g. Machakos)",
+      },
+      {
+        name: "apiKey",
+        type: "string (required)",
+        desc: `Public areas key: ${AREAS_API_KEY}`,
+      },
     ],
     sampleUrl: `${SITE_URL}/api/constituencies?county=Machakos&apiKey=${AREAS_API_KEY}`,
   },
   {
     method: "GET",
     path: "/api/wards",
-    description: "Returns wards filtered by county and constituency.",
+    description: "Returns wards for a given county and constituency.",
     params: [
-      { name: "county", type: "string", desc: "County name (e.g. Nairobi)" },
-      { name: "constituency", type: "string", desc: "Constituency name (e.g. Westlands)" },
-      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
+      {
+        name: "county",
+        type: "string (required)",
+        desc: "County name (e.g. Machakos)",
+      },
+      {
+        name: "constituency",
+        type: "string (required)",
+        desc: "Constituency name (e.g. Machakos Town)",
+      },
+      {
+        name: "apiKey",
+        type: "string (required)",
+        desc: `Public areas key: ${AREAS_API_KEY}`,
+      },
     ],
-    sampleUrl: `${SITE_URL}/api/wards?county=Nairobi&constituency=Westlands&apiKey=${AREAS_API_KEY}`,
-  },
-  {
-    method: "GET",
-    path: "/api/areas",
-    description: "Queries area records and coordinates by county, constituency, or ward.",
-    params: [
-      { name: "county", type: "string", desc: "County name" },
-      { name: "constituency", type: "string", desc: "Constituency name" },
-      { name: "ward", type: "string", desc: "Ward name" },
-      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
-    ],
-    sampleUrl: `${SITE_URL}/api/areas?county=Machakos&constituency=Machakos%20Town&apiKey=${AREAS_API_KEY}`,
+    sampleUrl: `${SITE_URL}/api/wards?county=Machakos&constituency=Machakos%20Town&apiKey=${AREAS_API_KEY}`,
   },
 ];
 
@@ -89,20 +108,38 @@ const INSTITUTION_ENDPOINTS: EndpointSpec[] = [
   {
     method: "GET",
     path: "/api/institutions",
-    description: "Returns institutions filtered by county and ownership (Public or Private).",
+    description:
+      "Returns institutions filtered optionally by county, category (University or College), and type (Public or Private).",
     params: [
       { name: "county", type: "string", desc: "Optional county name (e.g. Machakos)" },
-      { name: "ownership", type: "Public | Private", desc: "Filter by Public or Private" },
-      { name: "apiKey", type: "string (required)", desc: `Public institutions key: ${INSTITUTIONS_API_KEY}` },
+      {
+        name: "category",
+        type: "University | College",
+        desc: "Filter by institution category",
+      },
+      {
+        name: "type",
+        type: "Public | Private",
+        desc: "Filter by institution type",
+      },
+      {
+        name: "apiKey",
+        type: "string (required)",
+        desc: `Public institutions key: ${INSTITUTIONS_API_KEY}`,
+      },
     ],
-    sampleUrl: `${SITE_URL}/api/institutions?county=Machakos&ownership=Public&apiKey=${INSTITUTIONS_API_KEY}`,
+    sampleUrl: `${SITE_URL}/api/institutions?county=Machakos&category=University&type=Public&apiKey=${INSTITUTIONS_API_KEY}`,
   },
   {
     method: "GET",
     path: "/api/institutions/filters",
-    description: "Returns available filter options for institutions.",
+    description: "Returns valid counties, categories, and types for institutions.",
     params: [
-      { name: "apiKey", type: "string (required)", desc: `Public institutions key: ${INSTITUTIONS_API_KEY}` },
+      {
+        name: "apiKey",
+        type: "string (required)",
+        desc: `Public institutions key: ${INSTITUTIONS_API_KEY}`,
+      },
     ],
     sampleUrl: `${SITE_URL}/api/institutions/filters?apiKey=${INSTITUTIONS_API_KEY}`,
   },
@@ -114,11 +151,13 @@ export function ApiDocs() {
   const snippets: Record<LangKey, string> = {
     curl: `curl -G "${SITE_URL}/api/wards" \\
   --data-urlencode "county=Machakos" \\
-  --data-urlencode "constituency=Kangundo" \\
+  --data-urlencode "constituency=Machakos Town" \\
   --data-urlencode "apiKey=${AREAS_API_KEY}"`,
 
     javascript: `const url = new URL("${SITE_URL}/api/institutions");
-url.searchParams.set("ownership", "Public");
+url.searchParams.set("county", "Machakos");
+url.searchParams.set("category", "University");
+url.searchParams.set("type", "Public");
 url.searchParams.set("apiKey", "${INSTITUTIONS_API_KEY}");
 
 const res = await fetch(url.toString());
@@ -128,7 +167,8 @@ console.log(data);`,
     php: `<?php
 $query = http_build_query([
     "county" => "Machakos",
-    "ownership" => "Private",
+    "category" => "University",
+    "type" => "Public",
     "apiKey" => "${INSTITUTIONS_API_KEY}",
 ]);
 
@@ -139,10 +179,9 @@ print_r($data);`,
     python: `import requests
 
 res = requests.get(
-    "${SITE_URL}/api/areas",
+    "${SITE_URL}/api/constituencies",
     params={
         "county": "Machakos",
-        "constituency": "Machakos Town",
         "apiKey": "${AREAS_API_KEY}",
     },
 )
@@ -173,9 +212,13 @@ System.out.println(response.body());`,
     dart: `import 'dart:convert';
 import 'package:http/http.dart' as http;
 
-Future<void> fetchCounties() async {
-  final uri = Uri.parse('${SITE_URL}/api/counties').replace(
-    queryParameters: {'apiKey': '${AREAS_API_KEY}'},
+Future<void> fetchWards() async {
+  final uri = Uri.parse('${SITE_URL}/api/wards').replace(
+    queryParameters: {
+      'county': 'Machakos',
+      'constituency': 'Machakos Town',
+      'apiKey': '${AREAS_API_KEY}',
+    },
   );
   final res = await http.get(uri);
   final data = jsonDecode(res.body);
@@ -193,7 +236,10 @@ Future<void> fetchCounties() async {
         </div>
 
         <p className="text-sm opacity-85 leading-relaxed">
-          Every endpoint requires its corresponding public <code className="font-mono text-emerald-500">apiKey</code> query parameter. All endpoints have <strong className="text-emerald-500">CORS enabled</strong> for browser and mobile apps from any origin and impose <strong className="text-sky-500">no rate limits</strong>.
+          Pass <code className="font-mono text-emerald-500">apiKey</code> in
+          the query string or <code className="font-mono text-sky-400">x-api-key</code>{" "}
+          header. All routes support <strong className="text-emerald-500">CORS (*)</strong>{" "}
+          from any origin with <strong className="text-sky-400">no rate limits</strong>.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -281,9 +327,9 @@ Future<void> fetchCounties() async {
             <CodeBlock
               language="json"
               code={`{
-  "county": "Machakos",
+  "name": "Mua",
   "constituency": "Machakos Town",
-  "ward": "Mua",
+  "county": "Machakos",
   "coordinates": {
     "lat": -1.4833,
     "lng": 37.2333
@@ -300,8 +346,9 @@ Future<void> fetchCounties() async {
               language="json"
               code={`{
   "name": "Machakos University",
-  "county": "Machakos",
-  "ownership": "Public"
+  "category": "University",
+  "type": "Public",
+  "county": "Machakos"
 }`}
             />
           </div>
@@ -313,9 +360,7 @@ Future<void> fetchCounties() async {
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/40 pb-3">
           <div className="flex items-center gap-2.5">
             <Code2 className="w-5 h-5 text-amber-500" />
-            <h2 className="text-2xl font-bold tracking-tight">
-              Code Examples
-            </h2>
+            <h2 className="text-2xl font-bold tracking-tight">Code Examples</h2>
           </div>
 
           <div className="flex flex-wrap gap-1 rounded-xl bg-slate-900 p-1 border border-slate-800">
