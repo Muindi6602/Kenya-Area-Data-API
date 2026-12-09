@@ -1,3 +1,4 @@
+// src/components/WhatsAppWidget.tsx
 "use client";
 
 import { WHATSAPP_DEFAULT_MESSAGE, WHATSAPP_PHONE } from "@/lib/config";
@@ -14,9 +15,8 @@ export function WhatsAppWidget() {
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"
       title="Chat with the developer on WhatsApp"
-      className="group fixed bottom-4 right-4 z-40 inline-flex items-center gap-0 hover:gap-2.5 h-11 px-3 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-lg shadow-black/50 ring-1 ring-white/15 transition-all duration-200"
+      className="group fixed bottom-4 right-4 z-40 inline-flex items-center gap-0 hover:gap-2.5 h-11 px-3 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-lg shadow-black/40 ring-1 ring-white/20 transition-all duration-200"
     >
-      {/* Official WhatsApp Glyph */}
       <svg
         viewBox="0 0 32 32"
         className="w-5 h-5 fill-current shrink-0"

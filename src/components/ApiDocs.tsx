@@ -8,8 +8,15 @@ import {
   Layers,
   Code2,
   ExternalLink,
+  KeyRound,
+  Globe,
+  Gauge,
 } from "lucide-react";
-import { SITE_URL } from "@/lib/config";
+import {
+  SITE_URL,
+  AREAS_API_KEY,
+  INSTITUTIONS_API_KEY,
+} from "@/lib/config";
 import { CodeBlock } from "./CodeBlock";
 import { CopyButton } from "./CopyButton";
 
@@ -21,44 +28,60 @@ interface EndpointSpec {
   sampleUrl: string;
 }
 
+type LangKey = "curl" | "javascript" | "php" | "python" | "ruby" | "java" | "dart";
+
+const LANG_TABS: { id: LangKey; label: string }[] = [
+  { id: "curl", label: "cURL" },
+  { id: "javascript", label: "JavaScript" },
+  { id: "php", label: "PHP" },
+  { id: "python", label: "Python" },
+  { id: "ruby", label: "Ruby" },
+  { id: "java", label: "Java" },
+  { id: "dart", label: "Flutter/Dart" },
+];
+
 const AREA_ENDPOINTS: EndpointSpec[] = [
   {
     method: "GET",
     path: "/api/counties",
-    description: "Returns all 47 Kenyan counties with county codes and centroid coordinates.",
-    sampleUrl: `${SITE_URL}/api/counties`,
+    description: "Returns all 47 Kenyan counties with codes and coordinates.",
+    params: [
+      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
+    ],
+    sampleUrl: `${SITE_URL}/api/counties?apiKey=${AREAS_API_KEY}`,
   },
   {
     method: "GET",
     path: "/api/constituencies",
-    description: "Returns all 290 constituencies, optionally filtered by county name or code.",
+    description: "Returns constituencies filtered by county.",
     params: [
-      { name: "county", type: "string", desc: "Filter by county name (e.g. Machakos)" },
-      { name: "search", type: "string", desc: "Case-insensitive partial name match" },
+      { name: "county", type: "string", desc: "County name (e.g. Machakos)" },
+      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
     ],
-    sampleUrl: `${SITE_URL}/api/constituencies?county=Machakos`,
+    sampleUrl: `${SITE_URL}/api/constituencies?county=Machakos&apiKey=${AREAS_API_KEY}`,
   },
   {
     method: "GET",
     path: "/api/wards",
-    description: "Returns county assembly wards filtered by county and/or constituency.",
+    description: "Returns wards filtered by county and constituency.",
     params: [
       { name: "county", type: "string", desc: "County name (e.g. Nairobi)" },
       { name: "constituency", type: "string", desc: "Constituency name (e.g. Westlands)" },
+      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
     ],
-    sampleUrl: `${SITE_URL}/api/wards?county=Nairobi&constituency=Westlands`,
+    sampleUrl: `${SITE_URL}/api/wards?county=Nairobi&constituency=Westlands&apiKey=${AREAS_API_KEY}`,
   },
   {
     method: "GET",
     path: "/api/areas",
-    description: "Unified search endpoint across counties, constituencies, wards, and GPS coordinates.",
+    description: "Queries area records and coordinates by county, constituency, or ward.",
     params: [
       { name: "county", type: "string", desc: "County name" },
       { name: "constituency", type: "string", desc: "Constituency name" },
       { name: "ward", type: "string", desc: "Ward name" },
-      { name: "q", type: "string", desc: "Global keyword search" },
+      { name: "apiKey", type: "string (required)", desc: `Public areas key: ${AREAS_API_KEY}` },
     ],
-    sampleUrl: `${SITE_URL}/api/areas?county=Machakos&constituency=Machakos%20Town`,
+    sampleUrl: `${SITE_URL}/api/areas?county=Machakos&constituency=Machakos%20Town&apiKey=${AREAS_API_KEY}`,
   },
 ];
 
@@ -66,77 +89,144 @@ const INSTITUTION_ENDPOINTS: EndpointSpec[] = [
   {
     method: "GET",
     path: "/api/institutions",
-    description: "Returns Kenyan universities and colleges with county, category, and ownership metadata.",
+    description: "Returns institutions filtered by county and ownership (Public or Private).",
     params: [
-      { name: "county", type: "string", desc: "Filter by county (e.g. Kiambu)" },
-      { name: "type", type: "string", desc: "university | college" },
-      { name: "ownership", type: "string", desc: "public | private" },
-      { name: "search", type: "string", desc: "Search by institution name" },
+      { name: "county", type: "string", desc: "Optional county name (e.g. Machakos)" },
+      { name: "ownership", type: "Public | Private", desc: "Filter by Public or Private" },
+      { name: "apiKey", type: "string (required)", desc: `Public institutions key: ${INSTITUTIONS_API_KEY}` },
     ],
-    sampleUrl: `${SITE_URL}/api/institutions?county=Nairobi&type=university&ownership=public`,
+    sampleUrl: `${SITE_URL}/api/institutions?county=Machakos&ownership=Public&apiKey=${INSTITUTIONS_API_KEY}`,
   },
   {
     method: "GET",
     path: "/api/institutions/filters",
-    description: "Returns distinct available filter values (counties, types, ownership categories) and counts.",
-    sampleUrl: `${SITE_URL}/api/institutions/filters`,
+    description: "Returns available filter options for institutions.",
+    params: [
+      { name: "apiKey", type: "string (required)", desc: `Public institutions key: ${INSTITUTIONS_API_KEY}` },
+    ],
+    sampleUrl: `${SITE_URL}/api/institutions/filters?apiKey=${INSTITUTIONS_API_KEY}`,
   },
 ];
 
 export function ApiDocs() {
-  const [activeLang, setActiveLang] = useState<"curl" | "js" | "python">("js");
+  const [activeLang, setActiveLang] = useState<LangKey>("javascript");
 
-  const snippets = {
-    curl: `curl -X GET "${SITE_URL}/api/wards?county=Machakos&constituency=Kangundo" \\
-  -H "Accept: application/json"`,
-    js: `const res = await fetch(
-  "${SITE_URL}/api/institutions?county=Nairobi&type=university&ownership=public"
-);
+  const snippets: Record<LangKey, string> = {
+    curl: `curl -G "${SITE_URL}/api/wards" \\
+  --data-urlencode "county=Machakos" \\
+  --data-urlencode "constituency=Kangundo" \\
+  --data-urlencode "apiKey=${AREAS_API_KEY}"`,
+
+    javascript: `const url = new URL("${SITE_URL}/api/institutions");
+url.searchParams.set("ownership", "Public");
+url.searchParams.set("apiKey", "${INSTITUTIONS_API_KEY}");
+
+const res = await fetch(url.toString());
 const data = await res.json();
 console.log(data);`,
+
+    php: `<?php
+$query = http_build_query([
+    "county" => "Machakos",
+    "ownership" => "Private",
+    "apiKey" => "${INSTITUTIONS_API_KEY}",
+]);
+
+$json = file_get_contents("${SITE_URL}/api/institutions?" . $query);
+$data = json_decode($json, true);
+print_r($data);`,
+
     python: `import requests
 
-response = requests.get(
+res = requests.get(
     "${SITE_URL}/api/areas",
-    params={"county": "Machakos", "constituency": "Machakos Town"}
+    params={
+        "county": "Machakos",
+        "constituency": "Machakos Town",
+        "apiKey": "${AREAS_API_KEY}",
+    },
 )
-print(response.json())`,
+print(res.json())`,
+
+    ruby: `require "net/http"
+require "json"
+
+uri = URI("${SITE_URL}/api/counties")
+uri.query = URI.encode_www_form(apiKey: "${AREAS_API_KEY}")
+data = JSON.parse(Net::HTTP.get(uri))
+puts data`,
+
+    java: `import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+
+HttpClient client = HttpClient.newHttpClient();
+HttpRequest request = HttpRequest.newBuilder()
+    .uri(URI.create("${SITE_URL}/api/counties?apiKey=${AREAS_API_KEY}"))
+    .GET()
+    .build();
+
+HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
+System.out.println(response.body());`,
+
+    dart: `import 'dart:convert';
+import 'package:http/http.dart' as http;
+
+Future<void> fetchCounties() async {
+  final uri = Uri.parse('${SITE_URL}/api/counties').replace(
+    queryParameters: {'apiKey': '${AREAS_API_KEY}'},
+  );
+  final res = await http.get(uri);
+  final data = jsonDecode(res.body);
+  print(data);
+}`,
   };
 
   return (
     <div className="space-y-12 pt-4">
       {/* GETTING STARTED */}
       <section id="getting-started" className="scroll-mt-20 space-y-4">
-        <div className="flex items-center gap-2.5 border-b border-slate-800 pb-3">
-          <BookOpen className="w-5 h-5 text-emerald-400" />
-          <h2 className="text-2xl font-bold text-white tracking-tight">
-            Getting Started
-          </h2>
+        <div className="flex items-center gap-2.5 border-b border-slate-800/40 pb-3">
+          <BookOpen className="w-5 h-5 text-emerald-500" />
+          <h2 className="text-2xl font-bold tracking-tight">Getting Started</h2>
         </div>
 
-        <p className="text-sm text-slate-300 leading-relaxed">
-          All endpoints return standard <code className="text-emerald-400 font-mono">application/json</code>{" "}
-          payloads over HTTPS with permissive CORS headers enabled. No API tokens, headers, or registration are needed.
+        <p className="text-sm opacity-85 leading-relaxed">
+          Every endpoint requires its corresponding public <code className="font-mono text-emerald-500">apiKey</code> query parameter. All endpoints have <strong className="text-emerald-500">CORS enabled</strong> for browser and mobile apps from any origin and impose <strong className="text-sky-500">no rate limits</strong>.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div className="p-4 rounded-xl bg-[#0d1320] border border-slate-800">
-            <div className="text-xs font-mono text-emerald-400 mb-1">01. BASE ENDPOINT</div>
-            <p className="text-xs text-slate-300 font-mono break-all">
-              {SITE_URL}/api
+          <div className="p-4 rounded-xl bg-[#0d1320] text-slate-100 border border-slate-800 space-y-1.5">
+            <div className="flex items-center gap-1.5 text-xs font-mono text-emerald-400">
+              <KeyRound className="w-3.5 h-3.5" />
+              PUBLIC API KEYS
+            </div>
+            <p className="text-[11px] font-mono text-slate-300 break-all">
+              Areas: {AREAS_API_KEY}
+            </p>
+            <p className="text-[11px] font-mono text-sky-300 break-all">
+              Institutions: {INSTITUTIONS_API_KEY}
             </p>
           </div>
-          <div className="p-4 rounded-xl bg-[#0d1320] border border-slate-800">
-            <div className="text-xs font-mono text-sky-400 mb-1">02. HTTP METHODS</div>
+
+          <div className="p-4 rounded-xl bg-[#0d1320] text-slate-100 border border-slate-800 space-y-1.5">
+            <div className="flex items-center gap-1.5 text-xs font-mono text-sky-400">
+              <Globe className="w-3.5 h-3.5" />
+              CORS ENABLED
+            </div>
             <p className="text-xs text-slate-300">
-              Read-only <code className="text-white font-mono">GET</code> requests with URL query parameters.
+              Freely callable from any website, frontend app, server, or mobile client.
             </p>
           </div>
-          <div className="p-4 rounded-xl bg-[#0d1320] border border-slate-800">
-            <div className="text-xs font-mono text-purple-400 mb-1">03. COORDINATES</div>
+
+          <div className="p-4 rounded-xl bg-[#0d1320] text-slate-100 border border-slate-800 space-y-1.5">
+            <div className="flex items-center gap-1.5 text-xs font-mono text-purple-400">
+              <Gauge className="w-3.5 h-3.5" />
+              NO RATE LIMITS
+            </div>
             <p className="text-xs text-slate-300">
-              WGS84 decimal degrees (<code className="text-white font-mono">lat</code>,{" "}
-              <code className="text-white font-mono">lng</code>) ready for Leaflet &amp; Mapbox.
+              No artificial throttling or per-minute request caps on public endpoints.
             </p>
           </div>
         </div>
@@ -144,9 +234,9 @@ print(response.json())`,
 
       {/* AREAS ENDPOINTS */}
       <section id="areas-endpoints" className="scroll-mt-20 space-y-4">
-        <div className="flex items-center gap-2.5 border-b border-slate-800 pb-3">
-          <MapPin className="w-5 h-5 text-emerald-400" />
-          <h2 className="text-2xl font-bold text-white tracking-tight">
+        <div className="flex items-center gap-2.5 border-b border-slate-800/40 pb-3">
+          <MapPin className="w-5 h-5 text-emerald-500" />
+          <h2 className="text-2xl font-bold tracking-tight">
             Areas &amp; Boundaries Endpoints
           </h2>
         </div>
@@ -160,9 +250,9 @@ print(response.json())`,
 
       {/* INSTITUTIONS ENDPOINTS */}
       <section id="institutions-endpoints" className="scroll-mt-20 space-y-4">
-        <div className="flex items-center gap-2.5 border-b border-slate-800 pb-3">
-          <GraduationCap className="w-5 h-5 text-sky-400" />
-          <h2 className="text-2xl font-bold text-white tracking-tight">
+        <div className="flex items-center gap-2.5 border-b border-slate-800/40 pb-3">
+          <GraduationCap className="w-5 h-5 text-sky-500" />
+          <h2 className="text-2xl font-bold tracking-tight">
             Institutions Endpoints
           </h2>
         </div>
@@ -176,17 +266,17 @@ print(response.json())`,
 
       {/* SCHEMA REFERENCE */}
       <section id="schema-reference" className="scroll-mt-20 space-y-4">
-        <div className="flex items-center gap-2.5 border-b border-slate-800 pb-3">
-          <Layers className="w-5 h-5 text-purple-400" />
-          <h2 className="text-2xl font-bold text-white tracking-tight">
+        <div className="flex items-center gap-2.5 border-b border-slate-800/40 pb-3">
+          <Layers className="w-5 h-5 text-purple-500" />
+          <h2 className="text-2xl font-bold tracking-tight">
             Response Schemas
           </h2>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           <div>
-            <div className="text-xs font-mono text-slate-400 mb-2">
-              Area / Ward Coordinate Object
+            <div className="text-xs font-mono opacity-75 mb-2">
+              Area / Coordinate Record
             </div>
             <CodeBlock
               language="json"
@@ -203,45 +293,44 @@ print(response.json())`,
           </div>
 
           <div>
-            <div className="text-xs font-mono text-slate-400 mb-2">
-              Institution Object
+            <div className="text-xs font-mono opacity-75 mb-2">
+              Institution Record
             </div>
             <CodeBlock
               language="json"
               code={`{
   "name": "Machakos University",
   "county": "Machakos",
-  "type": "university",
-  "ownership": "public"
+  "ownership": "Public"
 }`}
             />
           </div>
         </div>
       </section>
 
-      {/* CODE EXAMPLES */}
+      {/* CODE EXAMPLES (7 LANGUAGES) */}
       <section id="code-examples" className="scroll-mt-20 space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/40 pb-3">
           <div className="flex items-center gap-2.5">
-            <Code2 className="w-5 h-5 text-amber-400" />
-            <h2 className="text-2xl font-bold text-white tracking-tight">
-              Quick Integration Snippets
+            <Code2 className="w-5 h-5 text-amber-500" />
+            <h2 className="text-2xl font-bold tracking-tight">
+              Code Examples
             </h2>
           </div>
 
-          <div className="inline-flex rounded-lg bg-slate-900 p-1 border border-slate-800">
-            {(["js", "python", "curl"] as const).map((lang) => (
+          <div className="flex flex-wrap gap-1 rounded-xl bg-slate-900 p-1 border border-slate-800">
+            {LANG_TABS.map((tab) => (
               <button
-                key={lang}
+                key={tab.id}
                 type="button"
-                onClick={() => setActiveLang(lang)}
-                className={`px-3 py-1 rounded-md text-xs font-mono uppercase transition-colors ${
-                  activeLang === lang
+                onClick={() => setActiveLang(tab.id)}
+                className={`px-2.5 py-1 rounded-lg text-xs font-mono transition-colors cursor-pointer ${
+                  activeLang === tab.id
                     ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/30"
-                    : "text-slate-400 hover:text-slate-200"
+                    : "text-slate-400 hover:text-slate-100"
                 }`}
               >
-                {lang}
+                {tab.label}
               </button>
             ))}
           </div>
@@ -255,7 +344,7 @@ print(response.json())`,
 
 function EndpointCard({ endpoint }: { endpoint: EndpointSpec }) {
   return (
-    <div className="rounded-xl bg-[#0d1320] border border-slate-800/90 p-5 space-y-3">
+    <div className="rounded-xl bg-[#0d1320] text-slate-100 border border-slate-800 p-5 space-y-3">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2.5">
           <span className="px-2 py-0.5 rounded text-xs font-mono font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
@@ -267,7 +356,7 @@ function EndpointCard({ endpoint }: { endpoint: EndpointSpec }) {
         </div>
 
         <div className="flex items-center gap-2">
-          <CopyButton text={endpoint.sampleUrl} label="Copy Example" />
+          <CopyButton text={endpoint.sampleUrl} label="Copy URL" />
           <a
             href={endpoint.sampleUrl}
             target="_blank"
@@ -299,9 +388,15 @@ function EndpointCard({ endpoint }: { endpoint: EndpointSpec }) {
               <tbody className="divide-y divide-slate-800/80 bg-slate-950/60">
                 {endpoint.params.map((p) => (
                   <tr key={p.name}>
-                    <td className="py-2 px-3 font-mono text-emerald-400">{p.name}</td>
-                    <td className="py-2 px-3 font-mono text-slate-500">{p.type}</td>
-                    <td className="py-2 px-3 text-slate-300">{p.desc}</td>
+                    <td className="py-2 px-3 font-mono text-emerald-400">
+                      {p.name}
+                    </td>
+                    <td className="py-2 px-3 font-mono text-slate-400">
+                      {p.type}
+                    </td>
+                    <td className="py-2 px-3 text-slate-300 break-all">
+                      {p.desc}
+                    </td>
                   </tr>
                 ))}
               </tbody>

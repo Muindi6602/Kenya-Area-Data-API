@@ -19,11 +19,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: `${SITE_NAME} — Kenyan Counties, Constituencies, Wards & Institutions REST API`,
   description:
-    "Free, open-access REST API for Kenya's 47 counties, 290 constituencies, 1,450 wards with GPS coordinates, and 501+ accredited universities and colleges.",
+    "Open-access REST API with public API keys, full CORS support, and no rate limits for Kenya's 47 counties, 290 constituencies, 1,450 wards, and institutions.",
   openGraph: {
     title: SITE_NAME,
     description:
-      "Developer-first REST API & interactive explorer for Kenya administrative boundaries and higher education institutions.",
+      "Developer-first REST API & interactive explorer for Kenya administrative boundaries and institutions.",
     url: SITE_URL,
     siteName: SITE_NAME,
     type: "website",
@@ -42,7 +42,7 @@ export default function RootLayout({
       >
         <SidebarNav />
         <div className="lg:pl-64 min-h-screen flex flex-col">
-          <main className="flex-1 bg-dev-grid">{children}</main>
+          <main className="flex-1">{children}</main>
         </div>
         <WhatsAppWidget />
       </body>

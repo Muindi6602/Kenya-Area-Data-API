@@ -12,6 +12,7 @@ import {
   Terminal,
   RotateCcw,
   Building2,
+  KeyRound,
 } from "lucide-react";
 import {
   SITE_URL,
@@ -50,6 +51,55 @@ interface InstitutionRecord {
   category?: string;
   ownership?: string;
   [key: string]: unknown;
+}
+
+const PREVIEW_LIMIT = 8;
+
+function summarizePayloadForDisplay(payload: unknown): {
+  preview: unknown;
+  totalCount: number | null;
+  truncated: boolean;
+} {
+  if (Array.isArray(payload)) {
+    const truncated = payload.length > PREVIEW_LIMIT;
+    return {
+      totalCount: payload.length,
+      truncated,
+      preview: truncated
+        ? {
+            total: payload.length,
+            showing: PREVIEW_LIMIT,
+            note: "Truncated for readability in playground",
+            items: payload.slice(0, PREVIEW_LIMIT),
+          }
+        : payload,
+    };
+  }
+
+  if (payload && typeof payload === "object") {
+    const obj = payload as Record<string, unknown>;
+    for (const key of ["data", "counties", "constituencies", "wards", "institutions", "areas", "results"]) {
+      if (Array.isArray(obj[key])) {
+        const arr = obj[key] as unknown[];
+        const truncated = arr.length > PREVIEW_LIMIT;
+        return {
+          totalCount: arr.length,
+          truncated,
+          preview: {
+            ...obj,
+            [key]: truncated ? arr.slice(0, PREVIEW_LIMIT) : arr,
+            ...(truncated
+              ? {
+                  _previewNote: `Showing ${PREVIEW_LIMIT} of ${arr.length} records`,
+                }
+              : {}),
+          },
+        };
+      }
+    }
+  }
+
+  return { preview: payload, totalCount: null, truncated: false };
 }
 
 function extractCoords(item: AreaRecord | null): { lat: number; lng: number } | null {
@@ -113,7 +163,6 @@ export function LivePlayground() {
 
   // --- INSTITUTIONS DEMO STATE ---
   const [instCounty, setInstCounty] = useState<string>("All");
-  const [instType, setInstType] = useState<string>("All");
   const [instOwnership, setInstOwnership] = useState<string>("All");
 
   const [instApiUrl, setInstApiUrl] = useState<string>(
@@ -131,7 +180,7 @@ export function LivePlayground() {
       const res = await fetch(liveFullUrl);
       if (res.ok) return await res.json();
     } catch {
-      // Fallback to relative path in local dev
+      // Fallback to relative route during local development
     }
     const fallbackRes = await fetch(localRelative);
     return await fallbackRes.json();
@@ -156,7 +205,8 @@ export function LivePlayground() {
           : [];
         setCounties(list);
       } catch (err) {
-        if (active) setAreaResponse({ error: "Failed to fetch counties", details: String(err) });
+        if (active)
+          setAreaResponse({ error: "Failed to fetch counties", details: String(err) });
       } finally {
         if (active) setAreaLoading(false);
       }
@@ -347,9 +397,9 @@ export function LivePlayground() {
       setInstLoading(true);
       const params = new URLSearchParams();
       if (instCounty && instCounty !== "All") params.set("county", instCounty);
-      if (instType && instType !== "All") params.set("type", instType.toLowerCase());
-      if (instOwnership && instOwnership !== "All")
-        params.set("ownership", instOwnership.toLowerCase());
+      if (instOwnership && instOwnership !== "All") {
+        params.set("ownership", instOwnership);
+      }
       params.set("apiKey", INSTITUTIONS_API_KEY);
 
       const fullUrl = `${SITE_URL}/api/institutions?${params.toString()}`;
@@ -369,7 +419,10 @@ export function LivePlayground() {
         setInstList(list);
       } catch (err) {
         if (active) {
-          setInstResponse({ error: "Failed to fetch institutions", details: String(err) });
+          setInstResponse({
+            error: "Failed to fetch institutions",
+            details: String(err),
+          });
           setInstList([]);
         }
       } finally {
@@ -380,7 +433,7 @@ export function LivePlayground() {
     return () => {
       active = false;
     };
-  }, [instCounty, instType, instOwnership]);
+  }, [instCounty, instOwnership]);
 
   const countyNames = useMemo(() => {
     return counties
@@ -388,6 +441,15 @@ export function LivePlayground() {
       .filter(Boolean)
       .sort((a, b) => a.localeCompare(b));
   }, [counties]);
+
+  const areaSummary = useMemo(
+    () => summarizePayloadForDisplay(areaResponse),
+    [areaResponse]
+  );
+  const instSummary = useMemo(
+    () => summarizePayloadForDisplay(instResponse),
+    [instResponse]
+  );
 
   const copyText = (text: string, which: "area" | "inst") => {
     navigator.clipboard.writeText(text);
@@ -402,28 +464,29 @@ export function LivePlayground() {
 
   return (
     <section id="playground" className="scroll-mt-20 space-y-8">
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-800/80 pb-4">
+      {/* Section Header */}
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-slate-800/40 pb-4">
         <div>
-          <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-mono mb-2">
+          <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-500 text-xs font-mono mb-2">
             <Terminal className="w-3.5 h-3.5" />
             INTERACTIVE LIVE SANDBOX
           </div>
-          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
             Live API Explorer
           </h2>
           <p className="text-sm text-slate-400 mt-1">
-            Query live production endpoints on{" "}
-            <code className="text-emerald-400 font-mono text-xs">
+            Queries{" "}
+            <code className="text-emerald-500 font-mono text-xs">
               kenyaareadata.vercel.app
             </code>{" "}
-            and inspect real-time responses and coordinates.
+            using dedicated public API keys. CORS enabled • No rate limits.
           </p>
         </div>
       </div>
 
       {/* PART 1: AREAS DEMO */}
-      <div className="rounded-2xl bg-[#0d1320] border border-slate-800/90 shadow-xl overflow-hidden">
-        <div className="px-5 py-4 bg-slate-900/70 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
+      <div className="rounded-2xl bg-slate-900/90 dark:bg-[#0d1320] text-slate-100 border border-slate-800 shadow-xl overflow-hidden">
+        <div className="px-5 py-4 bg-slate-950/70 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
             <div className="p-2 rounded-lg bg-emerald-500/10 border border-emerald-500/25 text-emerald-400">
               <MapPin className="w-4 h-4" />
@@ -433,24 +496,31 @@ export function LivePlayground() {
                 1. Administrative Boundaries &amp; Coordinates Demo
               </h3>
               <p className="text-xs text-slate-400">
-                Drill down from County to Constituency and Ward to inspect the live endpoint and map pin
+                Select County → Constituency → Ward to run the live call and inspect the map pin
               </p>
             </div>
           </div>
 
-          {selectedCounty && (
-            <button
-              type="button"
-              onClick={() => handleCountyChange("")}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-colors"
-            >
-              <RotateCcw className="w-3 h-3" />
-              Reset
-            </button>
-          )}
+          <div className="flex items-center gap-2">
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] font-mono text-emerald-400">
+              <KeyRound className="w-3 h-3" />
+              Areas Key Active
+            </span>
+            {selectedCounty && (
+              <button
+                type="button"
+                onClick={() => handleCountyChange("")}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-mono text-slate-300 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-colors cursor-pointer"
+              >
+                <RotateCcw className="w-3 h-3" />
+                Reset
+              </button>
+            )}
+          </div>
         </div>
 
-        <div className="p-5 space-y-5">
+        <div className="p-5 space-y-4">
+          {/* Horizontal Selectors Div */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             <div>
               <label className="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">
@@ -472,7 +542,8 @@ export function LivePlayground() {
 
             <div>
               <label className="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">
-                Constituency {constituencies.length > 0 ? `(${constituencies.length})` : ""}
+                Constituency{" "}
+                {constituencies.length > 0 ? `(${constituencies.length})` : ""}
               </label>
               <select
                 value={selectedConstituency}
@@ -519,6 +590,7 @@ export function LivePlayground() {
             </div>
           </div>
 
+          {/* Live API Call Shown BELOW the selector div */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800">
             <div className="flex items-center gap-2.5 min-w-0">
               <span className="shrink-0 px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
@@ -532,7 +604,7 @@ export function LivePlayground() {
               <button
                 type="button"
                 onClick={() => copyText(areaApiUrl, "area")}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-mono bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 transition-colors"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-mono bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 transition-colors cursor-pointer"
               >
                 {copiedAreaUrl ? (
                   <>
@@ -558,13 +630,17 @@ export function LivePlayground() {
             </div>
           </div>
 
+          {/* Map View + Truncated JSON Result */}
           <div className="grid grid-cols-1 xl:grid-cols-12 gap-4 items-stretch">
             <div className="xl:col-span-7 flex flex-col">
               <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
                 <span className="font-mono">
-                  MAP PREVIEW — <strong className="text-slate-200">{mapState.label}</strong>
+                  MAP PREVIEW —{" "}
+                  <strong className="text-slate-200">{mapState.label}</strong>
                 </span>
-                <span className="text-[11px] text-slate-500">{mapState.subtitle}</span>
+                <span className="text-[11px] text-slate-500">
+                  {mapState.subtitle}
+                </span>
               </div>
               <AreaMap
                 lat={mapState.lat}
@@ -577,18 +653,27 @@ export function LivePlayground() {
 
             <div className="xl:col-span-5 flex flex-col">
               <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
-                <span className="font-mono">JSON RESPONSE</span>
+                <span className="font-mono">
+                  RESULT{" "}
+                  {areaSummary.totalCount !== null
+                    ? `(${areaSummary.totalCount} total${
+                        areaSummary.truncated ? `, showing ${PREVIEW_LIMIT}` : ""
+                      })`
+                    : ""}
+                </span>
                 {areaLoading ? (
                   <span className="inline-flex items-center gap-1 text-emerald-400 font-mono text-[11px]">
                     <Loader2 className="w-3 h-3 animate-spin" />
                     Fetching...
                   </span>
                 ) : (
-                  <span className="text-[11px] font-mono text-emerald-400">200 OK</span>
+                  <span className="text-[11px] font-mono text-emerald-400">
+                    200 OK
+                  </span>
                 )}
               </div>
               <pre className="flex-1 h-75 sm:h-85 p-3.5 rounded-xl bg-slate-950 border border-slate-800 text-[11px] font-mono text-slate-300 overflow-auto leading-relaxed">
-                {JSON.stringify(areaResponse, null, 2)}
+                {JSON.stringify(areaSummary.preview, null, 2)}
               </pre>
             </div>
           </div>
@@ -596,35 +681,38 @@ export function LivePlayground() {
       </div>
 
       {/* PART 2: INSTITUTIONS DEMO */}
-      <div className="rounded-2xl bg-[#0d1320] border border-slate-800/90 shadow-xl overflow-hidden">
-        <div className="px-5 py-4 bg-slate-900/70 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
+      <div className="rounded-2xl bg-slate-900/90 dark:bg-[#0d1320] text-slate-100 border border-slate-800 shadow-xl overflow-hidden">
+        <div className="px-5 py-4 bg-slate-950/70 border-b border-slate-800 flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
             <div className="p-2 rounded-lg bg-sky-500/10 border border-sky-500/25 text-sky-400">
               <GraduationCap className="w-4 h-4" />
             </div>
             <div>
               <h3 className="text-sm font-semibold text-white">
-                2. Universities &amp; Colleges Filter Demo
+                2. Institutions Filter Demo
               </h3>
               <p className="text-xs text-slate-400">
-                Filter Kenyan tertiary institutions by county, institution type, and ownership
+                Filter by All or a specific County, and All, Public, or Private
               </p>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="px-2.5 py-1 rounded-md bg-slate-950 border border-slate-800 text-xs font-mono text-slate-300">
-              Matches: <strong className="text-emerald-400">{instList.length}</strong>
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] font-mono text-sky-400">
+              <KeyRound className="w-3 h-3" />
+              Institutions Key Active
             </span>
-            {(instCounty !== "All" || instType !== "All" || instOwnership !== "All") && (
+            <span className="px-2.5 py-1 rounded-md bg-slate-950 border border-slate-800 text-xs font-mono text-slate-300">
+              Total: <strong className="text-emerald-400">{instList.length}</strong>
+            </span>
+            {(instCounty !== "All" || instOwnership !== "All") && (
               <button
                 type="button"
                 onClick={() => {
                   setInstCounty("All");
-                  setInstType("All");
                   setInstOwnership("All");
                 }}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono text-slate-300 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-colors"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-mono text-slate-300 bg-slate-800 hover:bg-slate-700 border border-slate-700 transition-colors cursor-pointer"
               >
                 <RotateCcw className="w-3 h-3" />
                 Reset
@@ -633,11 +721,12 @@ export function LivePlayground() {
           </div>
         </div>
 
-        <div className="p-5 space-y-5">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div className="p-5 space-y-4">
+          {/* Horizontal Filter Div: County (All / County) + Ownership (All / Public / Private) */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <div>
               <label className="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">
-                County Scope
+                County (All or Specific)
               </label>
               <select
                 value={instCounty}
@@ -655,35 +744,21 @@ export function LivePlayground() {
 
             <div>
               <label className="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">
-                Institution Type
-              </label>
-              <select
-                value={instType}
-                onChange={(e) => setInstType(e.target.value)}
-                className="w-full h-10 px-3 rounded-lg bg-slate-950 border border-slate-700/90 text-sm text-slate-100 focus:outline-none focus:border-sky-500 transition-colors"
-              >
-                <option value="All">All Types</option>
-                <option value="University">University</option>
-                <option value="College">College</option>
-              </select>
-            </div>
-
-            <div>
-              <label className="block text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-1.5">
-                Ownership
+                Sector / Ownership (All / Public / Private)
               </label>
               <select
                 value={instOwnership}
                 onChange={(e) => setInstOwnership(e.target.value)}
                 className="w-full h-10 px-3 rounded-lg bg-slate-950 border border-slate-700/90 text-sm text-slate-100 focus:outline-none focus:border-sky-500 transition-colors"
               >
-                <option value="All">All (Public &amp; Private)</option>
+                <option value="All">All</option>
                 <option value="Public">Public</option>
                 <option value="Private">Private</option>
               </select>
             </div>
           </div>
 
+          {/* Live Call Shown BELOW the filter selector div */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800">
             <div className="flex items-center gap-2.5 min-w-0">
               <span className="shrink-0 px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-sky-500/15 text-sky-400 border border-sky-500/30">
@@ -697,7 +772,7 @@ export function LivePlayground() {
               <button
                 type="button"
                 onClick={() => copyText(instApiUrl, "inst")}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-mono bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 transition-colors"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-mono bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700 transition-colors cursor-pointer"
               >
                 {copiedInstUrl ? (
                   <>
@@ -723,6 +798,7 @@ export function LivePlayground() {
             </div>
           </div>
 
+          {/* Truncated Preview List + Truncated JSON */}
           <div className="grid grid-cols-1 xl:grid-cols-12 gap-4">
             <div className="xl:col-span-6 h-65 rounded-xl bg-slate-950 border border-slate-800 p-3 overflow-y-auto space-y-2">
               {instLoading ? (
@@ -735,31 +811,31 @@ export function LivePlayground() {
                   No institutions matched the selected filters.
                 </div>
               ) : (
-                instList.slice(0, 40).map((inst, idx) => (
-                  <div
-                    key={`${inst.name}-${idx}`}
-                    className="flex items-start justify-between gap-3 p-2.5 rounded-lg bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-colors"
-                  >
-                    <div className="flex items-start gap-2.5 min-w-0">
-                      <Building2 className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                      <div className="min-w-0">
-                        <p className="text-xs font-medium text-slate-100 truncate">
-                          {inst.name}
-                        </p>
-                        <p className="text-[11px] text-slate-400">
-                          {inst.county || "Kenya"}
-                        </p>
-                      </div>
+                <>
+                  {instList.length > PREVIEW_LIMIT && (
+                    <div className="text-[11px] font-mono text-slate-400 px-1 pb-1">
+                      Showing first {PREVIEW_LIMIT} of {instList.length} results
                     </div>
-                    <div className="flex items-center gap-1.5 shrink-0">
-                      {(inst.type || inst.category) && (
-                        <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-800 text-slate-300 border border-slate-700 capitalize">
-                          {inst.type || inst.category}
-                        </span>
-                      )}
+                  )}
+                  {instList.slice(0, PREVIEW_LIMIT).map((inst, idx) => (
+                    <div
+                      key={`${inst.name}-${idx}`}
+                      className="flex items-start justify-between gap-3 p-2.5 rounded-lg bg-slate-900/80 border border-slate-800/80 hover:border-slate-700 transition-colors"
+                    >
+                      <div className="flex items-start gap-2.5 min-w-0">
+                        <Building2 className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                        <div className="min-w-0">
+                          <p className="text-xs font-medium text-slate-100 truncate">
+                            {inst.name}
+                          </p>
+                          <p className="text-[11px] text-slate-400">
+                            {inst.county || "Kenya"}
+                          </p>
+                        </div>
+                      </div>
                       {inst.ownership && (
                         <span
-                          className={`px-2 py-0.5 rounded text-[10px] font-mono border capitalize ${
+                          className={`shrink-0 px-2 py-0.5 rounded text-[10px] font-mono border capitalize ${
                             inst.ownership.toLowerCase() === "public"
                               ? "bg-emerald-500/10 text-emerald-300 border-emerald-500/30"
                               : "bg-amber-500/10 text-amber-300 border-amber-500/30"
@@ -769,13 +845,13 @@ export function LivePlayground() {
                         </span>
                       )}
                     </div>
-                  </div>
-                ))
+                  ))}
+                </>
               )}
             </div>
 
             <pre className="xl:col-span-6 h-65 p-3.5 rounded-xl bg-slate-950 border border-slate-800 text-[11px] font-mono text-slate-300 overflow-auto leading-relaxed">
-              {JSON.stringify(instResponse, null, 2)}
+              {JSON.stringify(instSummary.preview, null, 2)}
             </pre>
           </div>
         </div>
