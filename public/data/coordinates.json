@@ -287,7 +287,10 @@
             "lat": -3.89353,
             "lng": 39.4079
           },
-          "Kasemeni": null
+          "Kasemeni": {
+            "lat": -4.08,
+            "lng": 39.09
+          }
         }
       }
     }
@@ -620,7 +623,10 @@
           "lng": 40.63808
         },
         "wards": {
-          "Shella": null,
+          "Shella": {
+            "lat": -2.29,
+            "lng": 40.91
+          },
           "Mkomani": {
             "lat": -2.28636,
             "lng": 40.85972
@@ -697,7 +703,10 @@
             "lat": -3.35852,
             "lng": 38.32636
           },
-          "Wuming everybody/Kishushe": null,
+          "Wumingu/Kishushe": {
+            "lat": -3.39,
+            "lng": 38.36
+          },
           "Mwanda/Mgange": {
             "lat": -3.3542,
             "lng": 38.22863
@@ -1226,7 +1235,10 @@
             "lat": 2.79268,
             "lng": 40.92851
           },
-          "Elwak North": null,
+          "Elwak North": {
+            "lat": 2.92581,
+            "lng": 41.01969
+          },
           "Shimbir Fatuma": {
             "lat": 2.97154,
             "lng": 41.00989
@@ -1267,7 +1279,10 @@
           "lng": 41.24798
         },
         "wards": {
-          "Sala": null,
+          "Sala": {
+            "lat": 3.93609,
+            "lng": 41.28026
+          },
           "Fino": {
             "lat": 3.40778,
             "lng": 41.26803
@@ -3356,15 +3371,30 @@
             "lat": -1.11444,
             "lng": 36.90644
           },
-          "Gatongora": null,
-          "Kahawa Sukari": null,
-          "Kahawa Wendani": null,
+          "Gatongora": {
+            "lat": -1.20253,
+            "lng": 37.05654
+          },
+          "Kahawa Sukari": {
+            "lat": -1.19474,
+            "lng": 36.94822
+          },
+          "Kahawa Wendani": {
+            "lat": -1.19667,
+            "lng": 36.92828
+          },
           "Kiuu": {
             "lat": -1.19943,
             "lng": 37.0312
           },
-          "Mwiki": null,
-          "Mihoko": null
+          "Mwiki": {
+            "lat": -1.21334,
+            "lng": 36.92121
+          },
+          "Mihoko": {
+            "lat": -1.2,
+            "lng": 36.95
+          }
         }
       },
       "Githunguri": {
@@ -3729,7 +3759,10 @@
             "lat": 2.33099,
             "lng": 36.36649
           },
-          "Lokori/Kochodin": null
+          "Lokori/Kochodin": {
+            "lat": 1.98956,
+            "lng": 36.15609
+          }
         }
       }
     }
@@ -3746,7 +3779,10 @@
           "lng": 35.14627
         },
         "wards": {
-          "Riwo": null,
+          "Riwo": {
+            "lat": 1.25,
+            "lng": 35.11
+          },
           "Kapenguria": {
             "lat": 1.31955,
             "lng": 35.11911
@@ -4279,33 +4315,78 @@
           "lng": 35.57723
         },
         "wards": {
-          "Kapyego": null,
-          "Sambirir": null,
+          "Kapyego": {
+            "lat": 1.1474,
+            "lng": 35.47858
+          },
+          "Sambirir": {
+            "lat": 1.07,
+            "lng": 35.59
+          },
           "Endo": {
             "lat": 1.21185,
             "lng": 35.66126
           },
-          "Embobut / Embulot": null
+          "Embobut / Embulot": {
+            "lat": 1.22728,
+            "lng": 35.66049
+          }
         }
       },
       "Marakwet West": {
-        "coords": null,
+        "coords": {
+          "lat": 1.08095,
+          "lng": 35.4581
+        },
         "wards": {
-          "Lelan": null,
-          "Sengwer": null,
-          "Cherang'Any/Chebororwa": null,
-          "Moiben/Kuserwo": null,
-          "Kapsowar": null,
-          "Arror": null
+          "Lelan": {
+            "lat": 1.11,
+            "lng": 35.45
+          },
+          "Sengwer": {
+            "lat": 1.06,
+            "lng": 35.47
+          },
+          "Cherang'Any/Chebororwa": {
+            "lat": 0.94458,
+            "lng": 35.39249
+          },
+          "Moiben/Kuserwo": {
+            "lat": 0.80606,
+            "lng": 35.4716
+          },
+          "Kapsowar": {
+            "lat": 0.82345,
+            "lng": 35.49777
+          },
+          "Arror": {
+            "lat": 0.95526,
+            "lng": 35.61174
+          }
         }
       },
       "Keiyo North": {
-        "coords": null,
+        "coords": {
+          "lat": 0.69194,
+          "lng": 35.52383
+        },
         "wards": {
-          "Emsoo": null,
-          "Kamariny": null,
-          "Kapchemutwa": null,
-          "Tambach": null
+          "Emsoo": {
+            "lat": 0.67,
+            "lng": 35.5
+          },
+          "Kamariny": {
+            "lat": 0.64514,
+            "lng": 35.51008
+          },
+          "Kapchemutwa": {
+            "lat": 0.77,
+            "lng": 35.53
+          },
+          "Tambach": {
+            "lat": 0.59239,
+            "lng": 35.52215
+          }
         }
       },
       "Keiyo South": {
@@ -5726,11 +5807,26 @@
           "lng": 35.37411
         },
         "wards": {
-          "Chepchabas": null,
-          "Kimulot": null,
-          "Mogogosiek": null,
-          "Boito": null,
-          "Embomos": null
+          "Chepchabas": {
+            "lat": -0.54,
+            "lng": 35.29
+          },
+          "Kimulot": {
+            "lat": -0.51,
+            "lng": 35.23
+          },
+          "Mogogosiek": {
+            "lat": -0.59887,
+            "lng": 35.23118
+          },
+          "Boito": {
+            "lat": -0.61558,
+            "lng": 35.21578
+          },
+          "Embomos": {
+            "lat": -0.53,
+            "lng": 35.36
+          }
         }
       }
     }
@@ -5763,7 +5859,10 @@
             "lat": 0.63039,
             "lng": 34.90315
           },
-          "Chevaywa": null,
+          "Chevaywa": {
+            "lat": 0.5306,
+            "lng": 34.76719
+          },
           "Lwandeti": {
             "lat": 0.61258,
             "lng": 34.84461
@@ -8380,7 +8479,10 @@
             "lat": -1.25573,
             "lng": 36.87119
           },
-          "Ngei": null,
+          "Ngei": {
+            "lat": -1.31,
+            "lng": 36.78
+          },
           "Mlango Kubwa": {
             "lat": -1.26269,
             "lng": 36.84575
