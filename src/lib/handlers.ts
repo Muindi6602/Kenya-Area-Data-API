@@ -1,83 +1,76 @@
-import {
-  AREAS_API_KEY,
-  INSTITUTIONS_API_KEY,
-  SITE_URL,
-  type ApiVersion,
-} from "./config";
-import { ok, errorV1, errorV2, param, preflight } from "./api-utils";
-import { queryV1, queryV2, type AreasV1, type AreasV2 } from "./areas-core";
-import { queryInstitutions, type Institution } from "./institutions-core";
-import areasJson from "../../public/data/areas.json";
-import coordinatesJson from "../../public/data/coordinates.json";
-import institutionsJson from "../../public/data/institutions.json";
+import { AREAS_API_KEY, INSTITUTIONS_API_KEY } from "./config";
+import { ok, fail, param, checkKey, preflight } from "./api-utils";
+import { listCounties, listConstituencies, listWards, summarize, type Lookup } from "./areas-core";
+import { institutionFilters, queryInstitutions } from "./institutions-core";
 
-const areasV1Data = areasJson as unknown as AreasV1;
-const areasV2Data = coordinatesJson as unknown as AreasV2;
-const institutionsData = institutionsJson as unknown as Institution[];
+/** GET /api/counties */
+export async function getCounties(request: Request) {
+  const denied = checkKey(request, new URL(request.url).searchParams, AREAS_API_KEY);
+  if (denied) return denied;
 
-function getKeyFromRequest(request: Request, searchParams: URLSearchParams): string | null {
-  const fromQuery = param(searchParams, "apiKey") || param(searchParams, "api_key");
-  if (fromQuery) return fromQuery;
-  const fromHeader = request.headers.get("x-api-key")?.trim();
-  return fromHeader || null;
+  const data = listCounties();
+  return ok({ data, meta: summarize(data) });
 }
 
-/** GET /api/v1/areas (also served at /api/areas) */
-export async function areasV1(request: Request) {
+/** GET /api/constituencies?county=Machakos */
+export async function getConstituencies(request: Request) {
   const { searchParams } = new URL(request.url);
-  const key = getKeyFromRequest(request, searchParams);
-  if (key !== AREAS_API_KEY) return errorV1("Invalid API key", 401);
+  const denied = checkKey(request, searchParams, AREAS_API_KEY);
+  if (denied) return denied;
 
-  const result = queryV1(areasV1Data, {
-    county: param(searchParams, "county"),
-    constituency: param(searchParams, "constituency"),
-  });
-  return result.ok ? ok(result.body, "v1") : errorV1(result.message, result.status);
+  const county = param(searchParams, "county");
+  if (!county) return fail("MISSING_PARAMETER", `"county" is required, e.g. ?county=Machakos`, 400);
+  return areaResponse(listConstituencies(county));
 }
 
-/** GET /api/v2/areas (same tree as v1, plus coordinates) */
-export async function areasV2(request: Request) {
+/** GET /api/wards?county=Machakos&constituency=Machakos%20Town */
+export async function getWards(request: Request) {
   const { searchParams } = new URL(request.url);
-  const key = getKeyFromRequest(request, searchParams);
-  if (key !== AREAS_API_KEY) {
-    return errorV2("INVALID_API_KEY", "Missing or invalid apiKey.", 401, {
-      hint: `Add ?apiKey=<key> to the URL. The public key is on ${SITE_URL}.`,
-    });
-  }
+  const denied = checkKey(request, searchParams, AREAS_API_KEY);
+  if (denied) return denied;
 
-  const result = queryV2(areasV2Data, {
-    county: param(searchParams, "county"),
-    constituency: param(searchParams, "constituency"),
-    ward: param(searchParams, "ward"),
-    format: param(searchParams, "format"),
-    level: param(searchParams, "level"),
-  });
-  if (!result.ok) {
-    return errorV2(
-      result.code as Parameters<typeof errorV2>[0],
-      result.message,
-      result.status,
-      {
-        suggestions: result.suggestions,
-      }
+  const county = param(searchParams, "county");
+  const constituency = param(searchParams, "constituency");
+  if (!county || !constituency) {
+    return fail(
+      "MISSING_PARAMETER",
+      `Both "county" and "constituency" are required (ward names repeat across Kenya).`,
+      400,
     );
   }
-  return ok(result.body, "v2");
+  return areaResponse(listWards(county, constituency));
 }
 
-/** GET /api/v1/institutions (also served at /api/institutions) */
-export async function institutionsV1(request: Request) {
+/** GET /api/institutions?county=&category=&type= (all filters optional) */
+export async function getInstitutions(request: Request) {
   const { searchParams } = new URL(request.url);
-  const key = getKeyFromRequest(request, searchParams);
-  if (key !== INSTITUTIONS_API_KEY) return errorV1("Invalid API key", 401);
+  const denied = checkKey(request, searchParams, INSTITUTIONS_API_KEY);
+  if (denied) return denied;
 
-  const result = queryInstitutions(institutionsData, {
+  const result = queryInstitutions({
     county: param(searchParams, "county"),
-    type: param(searchParams, "type"),
     category: param(searchParams, "category"),
-    counties: param(searchParams, "counties"),
+    type: param(searchParams, "type"),
   });
-  return result.ok ? ok(result.body, "v1") : errorV1(result.message, result.status);
+  if (!result.ok) {
+    return fail(result.code, result.message, result.status, { suggestions: result.suggestions });
+  }
+  return ok({ data: result.data, meta: { ...result.filters, count: result.data.length } });
 }
 
-export const options = (version: ApiVersion | "index") => async () => preflight(version);
+/** GET /api/institutions/filters */
+export async function getInstitutionFilters(request: Request) {
+  const denied = checkKey(request, new URL(request.url).searchParams, INSTITUTIONS_API_KEY);
+  if (denied) return denied;
+
+  return ok({ data: institutionFilters() });
+}
+
+function areaResponse<T extends { coordinates: { lat: number; lng: number } | null }>(result: Lookup<T>) {
+  if (!result.ok) {
+    return fail(result.code, result.message, result.status, { suggestions: result.suggestions });
+  }
+  return ok({ data: result.data, meta: { ...result.scope, ...summarize(result.data) } });
+}
+
+export const options = preflight;

@@ -1,5 +1,9 @@
-// Original URL, kept so existing apps keep working. Same as /api/v1/areas.
-import { areasV1, options } from "@/lib/handlers";
+// The old names-only endpoint is gone. This tells anyone still calling it where to go.
+import { fail, preflight } from "@/lib/api-utils";
 
-export const GET = areasV1;
-export const OPTIONS = options("v1");
+export async function GET() {
+  return fail("ENDPOINT_REMOVED", "/api/areas has been replaced by three simpler endpoints.", 410, {
+    hint: "Use /api/counties, /api/constituencies?county=NAME and /api/wards?county=NAME&constituency=NAME. See https://kenyaareadata.vercel.app",
+  });
+}
+export const OPTIONS = preflight;

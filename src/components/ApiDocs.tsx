@@ -1,410 +1,419 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
-import { Play, Code2, Server, KeyRound, Copy, Check } from "lucide-react";
+import React, { useEffect, useState } from "react";
+import { Play, KeyRound } from "lucide-react";
 import { CodeBlock } from "./CodeBlock";
 import { CopyButton } from "./CopyButton";
-import { AREAS_API_KEY, INSTITUTIONS_API_KEY, type ApiVersion } from "@/lib/config";
+import { API_BASE, SITE_URL, AREAS_API_KEY, INSTITUTIONS_API_KEY } from "@/lib/config";
 
-interface ApiDocsProps {
-  version?: ApiVersion;
-  dataset?: "areas" | "institutions";
+/* ---------- Loading the dropdown options from the live API ---------- */
+
+const cache = new Map<string, Promise<unknown>>();
+
+function getJson(path: string, key: string): Promise<unknown> {
+  const url = `${path}${path.includes("?") ? "&" : "?"}apiKey=${key}`;
+  let p = cache.get(url);
+  if (!p) {
+    p = fetch(url)
+      .then((r) => r.json())
+      .catch(() => {
+        cache.delete(url);
+        return null;
+      });
+    cache.set(url, p);
+  }
+  return p;
 }
 
-type LangKey = "curl" | "js" | "ts" | "php" | "python" | "go";
+/** Names from an areas endpoint, e.g. every county. Empty until loaded. */
+function useNames(path: string | null): string[] {
+  const [names, setNames] = useState<string[]>([]);
+  useEffect(() => {
+    if (!path) return;
+    let live = true;
+    getJson(path, AREAS_API_KEY).then((json) => {
+      const rows = (json as { data?: { name: string }[] } | null)?.data;
+      if (live) setNames(Array.isArray(rows) ? rows.map((r) => r.name) : []);
+    });
+    return () => {
+      live = false;
+    };
+  }, [path]);
+  return names;
+}
 
-export function ApiDocs({ version = "v2", dataset = "areas" }: ApiDocsProps) {
-  const [selectedLang, setSelectedLang] = useState<LangKey>("js");
+interface Filters {
+  counties: string[];
+  categories: string[];
+  types: string[];
+}
+const NO_FILTERS: Filters = { counties: [], categories: [], types: [] };
 
-  // Area filter states
-  const [filterCounty, setFilterCounty] = useState("Machakos");
-  const [filterConstituency, setFilterConstituency] = useState("Machakos Town");
-  const [filterWard, setFilterWard] = useState("");
+function useFilters(): Filters {
+  const [filters, setFilters] = useState<Filters>(NO_FILTERS);
+  useEffect(() => {
+    let live = true;
+    getJson("/api/institutions/filters", INSTITUTIONS_API_KEY).then((json) => {
+      const data = (json as { data?: Filters } | null)?.data;
+      if (live && data) setFilters(data);
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+  return filters;
+}
 
-  // Institution filter states
-  const [instCounty, setInstCounty] = useState("Machakos");
-  const [instCategory, setInstCategory] = useState("University");
-  const [instType, setInstType] = useState("Public");
+/* ---------- Small building blocks ---------- */
 
-  const [liveResponse, setLiveResponse] = useState<string | null>(null);
-  const [liveUrlUsed, setLiveUrlUsed] = useState<string>("");
-  const [loadingUrl, setLoadingUrl] = useState<string | null>(null);
-  const [copiedKey, setCopiedKey] = useState<"areas" | "institutions" | null>(null);
+const q = (params: Record<string, string>) =>
+  Object.entries(params)
+    .filter(([, v]) => v !== "")
+    .map(([k, v]) => `${k}=${encodeURIComponent(v)}`)
+    .join("&");
 
-  const areasBase =
-    version === "v1"
-      ? "https://kenyaareadata.vercel.app/api/v1/areas"
-      : "https://kenyaareadata.vercel.app/api/areas";
+function Select({
+  label,
+  value,
+  options,
+  onChange,
+  anyLabel,
+}: {
+  label: string;
+  value: string;
+  options: string[];
+  onChange: (v: string) => void;
+  anyLabel?: string;
+}) {
+  // Keep the current value visible while the list is still loading.
+  const list = value && !options.includes(value) ? [value, ...options] : options;
+  return (
+    <label className="block space-y-1">
+      <span className="block text-xs font-semibold text-[var(--text-secondary)]">{label}</span>
+      <select
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        className="w-full px-3 py-2 text-sm rounded-lg border border-[var(--border-strong)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)] cursor-pointer"
+      >
+        {anyLabel !== undefined && <option value="">{anyLabel}</option>}
+        {list.map((o) => (
+          <option key={o} value={o}>
+            {o}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
+}
 
-  const allAreasUrl = `${areasBase}?apiKey=${AREAS_API_KEY}`;
+interface Param {
+  name: string;
+  required?: boolean;
+  note: string;
+}
 
-  const filteredAreasUrl = useMemo(() => {
-    const params = new URLSearchParams();
-    params.set("apiKey", AREAS_API_KEY);
-    if (filterCounty.trim()) params.set("county", filterCounty.trim());
-    if (filterConstituency.trim()) params.set("constituency", filterConstituency.trim());
-    if (filterWard.trim()) params.set("ward", filterWard.trim());
-    return `${areasBase}?${params.toString()}`;
-  }, [areasBase, filterCounty, filterConstituency, filterWard]);
+function Endpoint({
+  title,
+  path,
+  apiKey,
+  query,
+  description,
+  params,
+  children,
+}: {
+  title: string;
+  path: string;
+  apiKey: string;
+  query: Record<string, string>;
+  description: string;
+  params?: Param[];
+  children?: React.ReactNode;
+}) {
+  const [result, setResult] = useState<{ title: string; body: string } | null>(null);
+  const [loading, setLoading] = useState(false);
 
-  const allInstitutionsUrl = `https://kenyaareadata.vercel.app/api/institutions?apiKey=${INSTITUTIONS_API_KEY}`;
+  const url = `${API_BASE}${path}?${q({ apiKey, ...query })}`;
 
-  const filteredInstitutionsUrl = useMemo(() => {
-    const params = new URLSearchParams();
-    params.set("apiKey", INSTITUTIONS_API_KEY);
-    if (instCounty.trim()) params.set("county", instCounty.trim());
-    if (instCategory.trim() && instCategory !== "All") params.set("category", instCategory.trim());
-    if (instType.trim() && instType !== "All") params.set("type", instType.trim());
-    return `https://kenyaareadata.vercel.app/api/institutions?${params.toString()}`;
-  }, [instCounty, instCategory, instType]);
-
-  const activeSnippetUrl =
-    dataset === "institutions" ? filteredInstitutionsUrl : filteredAreasUrl;
-  const activeKey = dataset === "institutions" ? INSTITUTIONS_API_KEY : AREAS_API_KEY;
-
-  const snippets: Record<LangKey, string> = {
-    curl: `curl -s "${activeSnippetUrl}"`,
-    js: `const res = await fetch("${activeSnippetUrl}");
-const data = await res.json();
-console.log(data);`,
-    ts: `import axios from "axios";
-
-const { data } = await axios.get("${activeSnippetUrl}");
-console.log(data);`,
-    php: `<?php
-$json = file_get_contents("${activeSnippetUrl}");
-$data = json_decode($json, true);
-print_r($data);`,
-    python: `import requests
-
-res = requests.get("${activeSnippetUrl}")
-print(res.json())`,
-    go: `package main
-
-import (
-	"fmt"
-	"io"
-	"net/http"
-)
-
-func main() {
-	resp, _ := http.Get("${activeSnippetUrl}")
-	defer resp.Body.Close()
-	body, _ := io.ReadAll(resp.Body)
-	fmt.Println(string(body))
-}`,
-  };
-
-  const runLiveTest = async (urlToCall: string, headerKey: string) => {
-    setLoadingUrl(urlToCall);
-    setLiveUrlUsed(urlToCall);
+  const run = async () => {
+    setLoading(true);
+    const started = performance.now();
     try {
-      const res = await fetch(urlToCall, {
-        headers: { "x-api-key": headerKey },
-      });
+      const res = await fetch(url.replace(SITE_URL, ""));
       const text = await res.text();
+      let body = text;
       try {
-        const parsed = JSON.parse(text);
-        setLiveResponse(JSON.stringify(parsed, null, 2).slice(0, 2400));
-      } catch {
-        setLiveResponse(text.slice(0, 2400));
+        body = JSON.stringify(JSON.parse(text), null, 2);
+      } catch {}
+      const limit = 3000;
+      if (body.length > limit) {
+        body = `${body.slice(0, limit)}\n… (${(body.length - limit).toLocaleString()} more characters)`;
       }
+      setResult({ title: `${res.status} · ${Math.round(performance.now() - started)} ms`, body });
     } catch (err) {
-      setLiveResponse(`Request error: ${String(err)}`);
+      setResult({ title: "Request failed", body: String(err) });
     } finally {
-      setLoadingUrl(null);
+      setLoading(false);
     }
   };
 
-  const copyPublicKey = async (type: "areas" | "institutions", value: string) => {
-    try {
-      await navigator.clipboard.writeText(value);
-      setCopiedKey(type);
-      setTimeout(() => setCopiedKey(null), 1500);
-    } catch {}
+  return (
+    <div className="p-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] space-y-3">
+      <div>
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="px-1.5 py-0.5 text-[10px] font-semibold rounded bg-emerald-500/15 text-emerald-700 dark:text-emerald-400">
+            GET
+          </span>
+          <code className="text-sm font-semibold text-[var(--text-primary)]">/api{path}</code>
+          <span className="text-sm text-[var(--text-secondary)]">{title}</span>
+        </div>
+        <p className="mt-1 text-sm text-[var(--text-secondary)]">{description}</p>
+      </div>
+
+      {params && params.length > 0 && (
+        <ul className="space-y-1 text-xs text-[var(--text-secondary)]">
+          {params.map((p) => (
+            <li key={p.name}>
+              <code className="font-mono text-[var(--text-primary)]">{p.name}</code>{" "}
+              <span className="text-[var(--text-muted)]">{p.required ? "required" : "optional"}</span> · {p.note}
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {children && <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">{children}</div>}
+
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-lg bg-[var(--bg-subtle)] text-xs font-mono">
+        <span className="text-[var(--text-primary)] break-all">{url}</span>
+        <div className="flex items-center gap-2 shrink-0 self-end sm:self-auto">
+          <CopyButton text={url} label="Copy" />
+          <button
+            type="button"
+            onClick={run}
+            disabled={loading}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 disabled:opacity-60 cursor-pointer"
+          >
+            <Play className="w-3.5 h-3.5" />
+            <span>{loading ? "Running..." : "Run"}</span>
+          </button>
+        </div>
+      </div>
+
+      {result && <CodeBlock code={result.body} language="json" title={result.title} />}
+    </div>
+  );
+}
+
+function KeyBox({ label, value, color }: { label: string; value: string; color: string }) {
+  return (
+    <div className="p-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] flex items-center justify-between gap-2">
+      <div className="min-w-0">
+        <div className="text-xs font-semibold text-[var(--text-muted)] flex items-center gap-1.5">
+          <KeyRound className="w-3.5 h-3.5" style={{ color }} />
+          {label}
+        </div>
+        <div className="mt-1 text-xs font-mono text-[var(--text-primary)] truncate">{value}</div>
+      </div>
+      <CopyButton text={value} label="Copy" />
+    </div>
+  );
+}
+
+const H2 = "text-xl font-bold tracking-tight text-[var(--text-primary)]";
+
+/* ---------- The page ---------- */
+
+type Lang = "js" | "python" | "php" | "curl";
+
+export function ApiDocs() {
+  // Areas
+  const [county, setCounty] = useState("Machakos");
+  const [constituency, setConstituency] = useState("Machakos Town");
+  const counties = useNames("/api/counties");
+  const constituencies = useNames(county ? `/api/constituencies?county=${encodeURIComponent(county)}` : null);
+
+  useEffect(() => {
+    if (constituencies.length > 0 && !constituencies.includes(constituency)) {
+      setConstituency(constituencies[0]);
+    }
+  }, [constituencies, constituency]);
+
+  // Institutions
+  const filters = useFilters();
+  const [instCounty, setInstCounty] = useState("Machakos");
+  const [instCategory, setInstCategory] = useState("University");
+  const [instType, setInstType] = useState("");
+
+  // Code example
+  const [lang, setLang] = useState<Lang>("js");
+  const exampleUrl = `${API_BASE}/wards?${q({ apiKey: AREAS_API_KEY, county: "Machakos", constituency: "Machakos Town" })}`;
+  const examples: Record<Lang, string> = {
+    js: `const res = await fetch("${exampleUrl}");
+const { data, meta } = await res.json();
+
+for (const ward of data) {
+  console.log(ward.name, ward.coordinates); // { lat, lng } or null
+}`,
+    python: `import requests
+
+res = requests.get("${exampleUrl}", timeout=10)
+res.raise_for_status()
+
+for ward in res.json()["data"]:
+    print(ward["name"], ward["coordinates"])  # {"lat", "lng"} or None`,
+    php: `<?php
+$body = json_decode(file_get_contents("${exampleUrl}"), true);
+
+foreach ($body["data"] as $ward) {
+    echo $ward["name"] . " " . json_encode($ward["coordinates"]) . "\\n";
+}`,
+    curl: `curl "${exampleUrl}"`,
   };
 
   return (
-    <section id="api-docs" className="pt-6 border-t border-[var(--border-hairline)] space-y-5">
-      <div>
-        <h2 className="text-lg font-bold tracking-tight text-[var(--text-primary)] flex items-center gap-2">
-          <Server className="w-4 h-4 text-[#006600]" />
-          <span>API Keys, Endpoints & Filters</span>
-        </h2>
+    <main id="docs" className="flex-1 max-w-4xl w-full mx-auto px-4 py-8 space-y-10">
+      {/* Getting started */}
+      <section className="space-y-3">
+        <h2 className={H2}>Getting started</h2>
         <p className="text-sm text-[var(--text-secondary)]">
-          All endpoints below have your public free API keys prefilled and ready to test.
+          Add your key to every request as <code className="font-mono">?apiKey=KEY</code> or in the{" "}
+          <code className="font-mono">x-api-key</code> header. Every response looks like{" "}
+          <code className="font-mono">{"{ data, meta }"}</code>.
         </p>
-      </div>
-
-      {/* Public API Keys */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-        <div className="p-3.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] flex items-center justify-between gap-2">
-          <div className="min-w-0">
-            <div className="text-xs font-semibold text-[var(--text-muted)] flex items-center gap-1.5">
-              <KeyRound className="w-3.5 h-3.5 text-[#006600]" />
-              <span>Areas API Key</span>
-            </div>
-            <div className="mt-1 text-xs font-mono text-[var(--text-primary)] truncate">
-              {AREAS_API_KEY}
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={() => copyPublicKey("areas", AREAS_API_KEY)}
-            className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)] text-xs font-medium text-[var(--text-primary)] hover:bg-[var(--bg-hover)] shrink-0 cursor-pointer"
-          >
-            {copiedKey === "areas" ? (
-              <>
-                <Check className="w-3.5 h-3.5 text-emerald-600" />
-                <span>Copied</span>
-              </>
-            ) : (
-              <>
-                <Copy className="w-3.5 h-3.5" />
-                <span>Copy</span>
-              </>
-            )}
-          </button>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <KeyBox label="Areas key" value={AREAS_API_KEY} color="#006600" />
+          <KeyBox label="Institutions key" value={INSTITUTIONS_API_KEY} color="#BB0000" />
         </div>
+        <p className="text-sm text-[var(--text-secondary)]">
+          If we do not have coordinates for an area, its <code className="font-mono">coordinates</code> is{" "}
+          <code className="font-mono">null</code> and <code className="font-mono">meta.missing_coordinates</code> counts them.
+        </p>
+        <CodeBlock
+          language="json"
+          title="Example item"
+          code={`{ "name": "Kola", "constituency": "Machakos Town", "county": "Machakos",
+  "coordinates": { "lat": -1.66983, "lng": 37.3242 } }
 
-        <div className="p-3.5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] flex items-center justify-between gap-2">
-          <div className="min-w-0">
-            <div className="text-xs font-semibold text-[var(--text-muted)] flex items-center gap-1.5">
-              <KeyRound className="w-3.5 h-3.5 text-[#BB0000]" />
-              <span>Institutions API Key</span>
-            </div>
-            <div className="mt-1 text-xs font-mono text-[var(--text-primary)] truncate">
-              {INSTITUTIONS_API_KEY}
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={() => copyPublicKey("institutions", INSTITUTIONS_API_KEY)}
-            className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)] text-xs font-medium text-[var(--text-primary)] hover:bg-[var(--bg-hover)] shrink-0 cursor-pointer"
-          >
-            {copiedKey === "institutions" ? (
-              <>
-                <Check className="w-3.5 h-3.5 text-emerald-600" />
-                <span>Copied</span>
-              </>
-            ) : (
-              <>
-                <Copy className="w-3.5 h-3.5" />
-                <span>Copy</span>
-              </>
-            )}
-          </button>
-        </div>
-      </div>
+{ "name": "Marakwet West", "county": "Elgeyo/Marakwet",
+  "coordinates": null }`}
+        />
+      </section>
 
-      {/* Areas API: All Data + County / Constituency / Ward Filters */}
-      <div className="p-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] space-y-3.5">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-[var(--border-hairline)]">
-          <div className="min-w-0">
-            <div className="text-xs font-semibold text-[var(--text-muted)]">
-              All Areas Endpoint (Full Dataset)
-            </div>
-            <div className="mt-0.5 text-xs font-mono text-[var(--text-primary)] truncate">
-              {allAreasUrl}
-            </div>
-          </div>
-          <div className="flex items-center gap-2 shrink-0">
-            <CopyButton text={allAreasUrl} label="Copy" />
-            <button
-              type="button"
-              onClick={() => runLiveTest(allAreasUrl, AREAS_API_KEY)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--accent-primary)] text-[var(--accent-fg)] hover:opacity-90 cursor-pointer"
-            >
-              <Play className="w-3.5 h-3.5" />
-              <span>{loadingUrl === allAreasUrl ? "Testing..." : "Test All"}</span>
-            </button>
-          </div>
-        </div>
+      {/* Areas */}
+      <section id="areas" className="space-y-3 scroll-mt-20">
+        <h2 className={H2}>Areas (with coordinates)</h2>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div className="space-y-1">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              County
-            </label>
-            <input
-              type="text"
-              value={filterCounty}
-              onChange={(e) => setFilterCounty(e.target.value)}
-              placeholder="e.g. Machakos"
-              className="w-full px-3 py-1.5 text-sm rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)]"
-            />
-          </div>
-          <div className="space-y-1">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              Constituency
-            </label>
-            <input
-              type="text"
-              value={filterConstituency}
-              onChange={(e) => setFilterConstituency(e.target.value)}
-              placeholder="e.g. Machakos Town"
-              className="w-full px-3 py-1.5 text-sm rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)]"
-            />
-          </div>
-          <div className="space-y-1">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              Ward
-            </label>
-            <input
-              type="text"
-              value={filterWard}
-              onChange={(e) => setFilterWard(e.target.value)}
-              placeholder="e.g. Muvuti"
-              className="w-full px-3 py-1.5 text-sm rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)]"
-            />
-          </div>
-        </div>
+        <Endpoint
+          title="All counties"
+          path="/counties"
+          apiKey={AREAS_API_KEY}
+          query={{}}
+          description="All 47 counties, with their code and coordinates."
+        />
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-lg bg-[var(--bg-subtle)] text-xs font-mono">
-          <span className="text-[var(--text-primary)] break-all">{filteredAreasUrl}</span>
-          <div className="flex items-center gap-2 shrink-0 self-end sm:self-auto">
-            <CopyButton text={filteredAreasUrl} label="Copy URL" />
-            <button
-              type="button"
-              onClick={() => runLiveTest(filteredAreasUrl, AREAS_API_KEY)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer"
-            >
-              <Play className="w-3.5 h-3.5" />
-              <span>{loadingUrl === filteredAreasUrl ? "Testing..." : "Test Areas"}</span>
-            </button>
-          </div>
-        </div>
-      </div>
+        <Endpoint
+          title="Constituencies in a county"
+          path="/constituencies"
+          apiKey={AREAS_API_KEY}
+          query={{ county }}
+          description="The constituencies of the county you choose, with coordinates."
+          params={[{ name: "county", required: true, note: "County name, e.g. Machakos" }]}
+        >
+          <Select label="County" value={county} options={counties} onChange={setCounty} />
+        </Endpoint>
 
-      {/* Institutions API: All Data + County / Category / Ownership Filters */}
-      <div className="p-4 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] space-y-3.5">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-[var(--border-hairline)]">
-          <div className="min-w-0">
-            <div className="text-xs font-semibold text-[var(--text-muted)]">
-              All Institutions Endpoint
-            </div>
-            <div className="mt-0.5 text-xs font-mono text-[var(--text-primary)] truncate">
-              {allInstitutionsUrl}
-            </div>
-          </div>
-          <div className="flex items-center gap-2 shrink-0">
-            <CopyButton text={allInstitutionsUrl} label="Copy" />
-            <button
-              type="button"
-              onClick={() => runLiveTest(allInstitutionsUrl, INSTITUTIONS_API_KEY)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--accent-primary)] text-[var(--accent-fg)] hover:opacity-90 cursor-pointer"
-            >
-              <Play className="w-3.5 h-3.5" />
-              <span>{loadingUrl === allInstitutionsUrl ? "Testing..." : "Test All"}</span>
-            </button>
-          </div>
-        </div>
+        <Endpoint
+          title="Wards in a constituency"
+          path="/wards"
+          apiKey={AREAS_API_KEY}
+          query={{ county, constituency }}
+          description="The wards of one constituency, with coordinates. Both parameters are needed because ward names repeat across Kenya."
+          params={[
+            { name: "county", required: true, note: "County name" },
+            { name: "constituency", required: true, note: "Constituency name inside that county" },
+          ]}
+        >
+          <Select label="County" value={county} options={counties} onChange={setCounty} />
+          <Select label="Constituency" value={constituency} options={constituencies} onChange={setConstituency} />
+        </Endpoint>
+      </section>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div className="space-y-1">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              County
-            </label>
-            <input
-              type="text"
-              value={instCounty}
-              onChange={(e) => setInstCounty(e.target.value)}
-              placeholder="e.g. Machakos"
-              className="w-full px-3 py-1.5 text-sm rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)]"
-            />
-          </div>
-          <div className="space-y-1">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              University or College
-            </label>
-            <input
-              type="text"
-              value={instCategory}
-              onChange={(e) => setInstCategory(e.target.value)}
-              placeholder="University or College"
-              className="w-full px-3 py-1.5 text-sm rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)]"
-            />
-          </div>
-          <div className="space-y-1">
-            <label className="block text-xs font-semibold text-[var(--text-secondary)]">
-              Private or Public
-            </label>
-            <input
-              type="text"
-              value={instType}
-              onChange={(e) => setInstType(e.target.value)}
-              placeholder="Private or Public"
-              className="w-full px-3 py-1.5 text-sm rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-canvas)] text-[var(--text-primary)] focus:outline-none focus:border-[var(--text-primary)]"
-            />
-          </div>
-        </div>
+      {/* Institutions */}
+      <section id="institutions" className="space-y-3 scroll-mt-20">
+        <h2 className={H2}>Institutions (no coordinates)</h2>
 
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 p-2.5 rounded-lg bg-[var(--bg-subtle)] text-xs font-mono">
-          <span className="text-[var(--text-primary)] break-all">{filteredInstitutionsUrl}</span>
-          <div className="flex items-center gap-2 shrink-0 self-end sm:self-auto">
-            <CopyButton text={filteredInstitutionsUrl} label="Copy URL" />
-            <button
-              type="button"
-              onClick={() => runLiveTest(filteredInstitutionsUrl, INSTITUTIONS_API_KEY)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 cursor-pointer"
-            >
-              <Play className="w-3.5 h-3.5" />
-              <span>
-                {loadingUrl === filteredInstitutionsUrl ? "Testing..." : "Test Institutions"}
-              </span>
-            </button>
-          </div>
-        </div>
-      </div>
+        <Endpoint
+          title="All institutions"
+          path="/institutions"
+          apiKey={INSTITUTIONS_API_KEY}
+          query={{}}
+          description="Every university and college. Leave the filters out to get them all."
+        />
 
-      {/* Live Response Output */}
-      {liveResponse && (
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-xs">
-            <span className="font-mono text-[var(--text-muted)] truncate max-w-[80%]">
-              GET {liveUrlUsed}
-            </span>
-            <button
-              type="button"
-              onClick={() => setLiveResponse(null)}
-              className="text-xs text-[var(--text-muted)] hover:text-[var(--text-primary)] cursor-pointer"
-            >
-              Clear
-            </button>
-          </div>
-          <CodeBlock code={liveResponse} language="json" title="API Response" />
-        </div>
-      )}
+        <Endpoint
+          title="Filter institutions"
+          path="/institutions"
+          apiKey={INSTITUTIONS_API_KEY}
+          query={{ county: instCounty, category: instCategory, type: instType }}
+          description="Use any filter on its own or combine them."
+          params={[
+            { name: "county", note: "County name" },
+            { name: "category", note: "University or College" },
+            { name: "type", note: "Public or Private" },
+          ]}
+        >
+          <Select label="County" value={instCounty} options={filters.counties} onChange={setInstCounty} anyLabel="Any" />
+          <Select label="Category" value={instCategory} options={filters.categories} onChange={setInstCategory} anyLabel="Any" />
+          <Select label="Type" value={instType} options={filters.types} onChange={setInstType} anyLabel="Any" />
+        </Endpoint>
 
-      {/* Multi-Language Snippets */}
-      <div className="space-y-2">
+        <Endpoint
+          title="Available filters"
+          path="/institutions/filters"
+          apiKey={INSTITUTIONS_API_KEY}
+          query={{}}
+          description="Every value you can use for county, category and type."
+        />
+      </section>
+
+      {/* Code */}
+      <section className="space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--text-primary)]">
-            <Code2 className="w-4 h-4 text-[var(--text-secondary)]" />
-            <span>Code Examples ({dataset === "institutions" ? "Institutions" : "Areas"})</span>
-          </span>
-
+          <h2 className={H2}>Use it in code</h2>
           <div className="flex items-center gap-1 p-1 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)]">
-            {(["js", "ts", "php", "python", "go", "curl"] as const).map((lang) => (
+            {(["js", "python", "php", "curl"] as const).map((l) => (
               <button
-                key={lang}
+                key={l}
                 type="button"
-                onClick={() => setSelectedLang(lang)}
+                onClick={() => setLang(l)}
                 className={`px-2.5 py-1 text-xs font-mono uppercase rounded-md transition-colors cursor-pointer ${
-                  selectedLang === lang
+                  lang === l
                     ? "bg-[var(--bg-surface)] text-[var(--text-primary)] shadow-2xs"
                     : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
                 }`}
               >
-                {lang}
+                {l}
               </button>
             ))}
           </div>
         </div>
+        <CodeBlock code={examples[lang]} language={lang} />
+      </section>
 
-        <CodeBlock code={snippets[selectedLang]} language={selectedLang} />
-      </div>
-    </section>
+      {/* Errors */}
+      <section className="space-y-3">
+        <h2 className={H2}>Errors</h2>
+        <ul className="text-sm text-[var(--text-secondary)] space-y-1">
+          <li><code className="font-mono">401</code> · INVALID_API_KEY</li>
+          <li><code className="font-mono">400</code> · MISSING_PARAMETER or INVALID_PARAMETER</li>
+          <li><code className="font-mono">404</code> · COUNTY_NOT_FOUND or CONSTITUENCY_NOT_FOUND, with <code className="font-mono">did_you_mean</code> suggestions</li>
+        </ul>
+        <CodeBlock
+          language="json"
+          title="Example"
+          code={`{ "error": { "code": "COUNTY_NOT_FOUND", "message": "County \\"Machak\\" not found.", "did_you_mean": ["Machakos"] } }`}
+        />
+      </section>
+    </main>
   );
 }
 
